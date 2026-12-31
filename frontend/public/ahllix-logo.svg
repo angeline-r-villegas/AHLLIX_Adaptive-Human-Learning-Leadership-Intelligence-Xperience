@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="120" viewBox="0 0 520 120" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">AHLLIX logo</title>
+  <desc id="desc">Adaptive Human Leadership and Learning Intelligence Exchange</desc>
+  <rect width="520" height="120" rx="24" fill="#1B2822"/>
+  <rect x="18" y="18" width="84" height="84" rx="22" fill="#D4E7A9"/>
+  <path d="M60 78L60 78M60 34L36 78H84L60 34ZM46 62H74" stroke="#263629" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="78" r="7" fill="#263629"/>
+  <circle cx="60" cy="34" r="7" fill="#263629"/>
+  <circle cx="84" cy="78" r="7" fill="#263629"/>
+  <circle cx="60" cy="62" r="5" fill="#D4E7A9" stroke="#263629" stroke-width="3"/>
+  <text x="126" y="64" fill="#F7FAF6" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="-1">AHLLIX</text>
+  <text x="129" y="87" fill="#AAB8AF" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.7">ADAPTIVE HUMAN LEADERSHIP</text>
+</svg>

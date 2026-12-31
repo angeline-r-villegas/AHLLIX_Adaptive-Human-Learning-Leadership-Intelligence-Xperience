@@ -1,0 +1,31 @@
+{
+  "artifact": "manager_calibration_baseline.joblib",
+  "task": "regression",
+  "target": "Manager_Score",
+  "features": [
+    "Target_Score",
+    "Self_Score",
+    "Section",
+    "Competency",
+    "Track",
+    "Department"
+  ],
+  "selected_model": "Gradient boosting",
+  "random_seed": 42,
+  "holdout_size": 39,
+  "metrics": {
+    "cv_mae": 0.6840576809536352,
+    "cv_rmse": 0.7722130139917056,
+    "cv_r2": 0.6235820524781225,
+    "holdout_mae": 0.6138016051090572,
+    "holdout_rmse": 0.7098311987970414,
+    "holdout_r2": 0.738261078167703,
+    "best_parameters": {
+      "model__learning_rate": 0.03,
+      "model__max_depth": 2,
+      "model__n_estimators": 100
+    }
+  },
+  "fairness_status": "protected_attributes_unavailable",
+  "source": "synthetic_manager_mortgage_inputs_v3.xlsx"
+}

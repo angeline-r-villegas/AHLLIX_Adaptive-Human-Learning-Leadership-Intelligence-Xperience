@@ -1,0 +1,421 @@
+Employee_ID,Tenure_Band,Job_Grade,Work_Modality,Region_Hub,Industry_Segment,Pilot_Flag,High_Readiness_Label,Calibration_Risk_Label,Readiness_Composite_Score
+EMP-001,5+ yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,1,0,0,2.9035
+EMP-002,5+ yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Banking & Finance,1,0,0,2.9444
+EMP-003,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,2.1482
+EMP-004,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Banking & Finance,1,0,0,2.5067
+EMP-005,5+ yrs,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,1,0,0,1.0023
+EMP-006,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,0.5257
+EMP-007,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,0.9445
+EMP-008,3-5 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,1,0,0,1.2652
+EMP-009,1-3 yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,1,0,0,2.3457
+EMP-010,5+ yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,1,0,0,1.4699
+EMP-011,1-3 yrs,Analyst / Assoc,Remote,Clark / Pampanga,Banking & Finance,1,0,0,2.2925
+EMP-012,<1 yr,Lead / AVP,Hybrid,Cebu Hub,Banking & Finance,1,0,0,1.742
+EMP-013,3-5 yrs,Lead / AVP,Onsite,Clark / Pampanga,Banking & Finance,1,0,0,2.4221
+EMP-014,5+ yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,1,0,0,1.8651
+EMP-015,1-3 yrs,Lead / AVP,Onsite,NCR Manila,Banking & Finance,1,0,0,2.3682
+EMP-016,<1 yr,Lead / AVP,Hybrid,Cebu Hub,Banking & Finance,1,0,0,1.65
+EMP-017,5+ yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Banking & Finance,1,1,0,3.3043
+EMP-018,1-3 yrs,Analyst / Assoc,Remote,Clark / Pampanga,Banking & Finance,1,0,0,1.8618
+EMP-019,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.1974
+EMP-020,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,1,0,0,0.4121
+EMP-021,3-5 yrs,Manager / VP,Onsite,Clark / Pampanga,Banking & Finance,1,0,0,2.011
+EMP-022,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.7877
+EMP-023,<1 yr,Manager / VP,Onsite,NCR Manila,Banking & Finance,1,1,0,3.347
+EMP-024,1-3 yrs,Analyst / Assoc,Remote,Cebu Hub,Banking & Finance,1,0,0,1.8781
+EMP-025,5+ yrs,Senior / Specialist,Onsite,Davao / Regional,Banking & Finance,1,0,0,2.2274
+EMP-026,3-5 yrs,Lead / AVP,Hybrid,Davao / Regional,Banking & Finance,1,0,0,1.824
+EMP-027,1-3 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,1,0,0,2.1655
+EMP-028,3-5 yrs,Manager / VP,Onsite,NCR Manila,Banking & Finance,1,0,0,1.5605
+EMP-029,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,1,0,0,2.5125
+EMP-030,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.6545
+EMP-031,5+ yrs,Senior / Specialist,Remote,NCR Manila,Banking & Finance,1,0,0,0.6526
+EMP-032,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.4043
+EMP-033,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,1,0,1,2.9082
+EMP-034,<1 yr,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,1,0,0,1.394
+EMP-035,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.4639
+EMP-036,5+ yrs,Senior / Specialist,Remote,NCR Manila,Banking & Finance,1,1,0,3.1713
+EMP-037,3-5 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,1,0,0,2.6376
+EMP-038,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,1,0,0,2.374
+EMP-039,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.6928
+EMP-040,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,1,0,0,2.7874
+EMP-041,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Banking & Finance,1,0,0,1.5217
+EMP-042,<1 yr,Senior / Specialist,Hybrid,Davao / Regional,Banking & Finance,1,0,0,1.9177
+EMP-043,<1 yr,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,1,0,0,1.5202
+EMP-044,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.1718
+EMP-045,3-5 yrs,Manager / VP,Onsite,NCR Manila,Banking & Finance,1,0,0,1.5264
+EMP-046,5+ yrs,Analyst / Assoc,Remote,Clark / Pampanga,Banking & Finance,1,0,0,2.1811
+EMP-047,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,2.2996
+EMP-048,5+ yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,1,0,0,0.9507
+EMP-049,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,1,0,0,2.4527
+EMP-050,5+ yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Banking & Finance,1,0,0,2.5177
+EMP-051,5+ yrs,Manager / VP,Hybrid,NCR Manila,Banking & Finance,1,0,0,2.2933
+EMP-052,3-5 yrs,Lead / AVP,Onsite,NCR Manila,Banking & Finance,1,0,0,2.8447
+EMP-053,5+ yrs,Manager / VP,Onsite,Cebu Hub,Banking & Finance,1,0,0,2.6585
+EMP-054,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,3.0723
+EMP-055,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.2898
+EMP-056,1-3 yrs,Lead / AVP,Hybrid,Cebu Hub,Banking & Finance,1,0,0,2.5922
+EMP-057,3-5 yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Banking & Finance,1,0,0,1.3319
+EMP-058,3-5 yrs,Senior / Specialist,Remote,NCR Manila,Banking & Finance,1,0,0,1.6532
+EMP-059,1-3 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,1,0,0,1.4676
+EMP-060,3-5 yrs,Analyst / Assoc,Onsite,Cebu Hub,Banking & Finance,1,0,0,1.7836
+EMP-061,<1 yr,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,1,0,0,2.237
+EMP-062,<1 yr,Lead / AVP,Remote,NCR Manila,Banking & Finance,1,0,0,1.0819
+EMP-063,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.2576
+EMP-064,1-3 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Banking & Finance,1,0,0,2.9663
+EMP-065,3-5 yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,1,0,1,0.9523
+EMP-066,<1 yr,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,1,0,0,2.5213
+EMP-067,3-5 yrs,Lead / AVP,Onsite,Cebu Hub,Banking & Finance,1,0,0,1.6284
+EMP-068,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,1,0,0,0.328
+EMP-069,3-5 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Banking & Finance,1,0,0,1.1199
+EMP-070,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,1,0,0,1.0916
+EMP-071,3-5 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,2.4122
+EMP-072,3-5 yrs,Analyst / Assoc,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.0578
+EMP-073,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,1,2.4592
+EMP-074,<1 yr,Lead / AVP,Onsite,NCR Manila,Tech & SaaS,0,0,0,1.3222
+EMP-075,5+ yrs,Analyst / Assoc,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.5361
+EMP-076,3-5 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.9719
+EMP-077,5+ yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,0.872
+EMP-078,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.4414
+EMP-079,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,2.057
+EMP-080,5+ yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,1.2389
+EMP-081,3-5 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.143
+EMP-082,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.8547
+EMP-083,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Retail & Supply Chain,0,0,1,2.4244
+EMP-084,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.1435
+EMP-085,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,2.3587
+EMP-086,3-5 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.9006
+EMP-087,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.9823
+EMP-088,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Healthcare,0,0,0,3.1414
+EMP-089,<1 yr,Lead / AVP,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.3494
+EMP-090,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.0305
+EMP-091,3-5 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.1793
+EMP-092,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,1,0,3.6164
+EMP-093,1-3 yrs,Senior / Specialist,Remote,NCR Manila,Banking & Finance,0,0,0,1.5348
+EMP-094,<1 yr,Lead / AVP,Remote,NCR Manila,Banking & Finance,0,0,0,2.0554
+EMP-095,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.3153
+EMP-096,3-5 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.6533
+EMP-097,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,1,1.7986
+EMP-098,3-5 yrs,Analyst / Assoc,Remote,Clark / Pampanga,Banking & Finance,0,0,0,1.4873
+EMP-099,1-3 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Retail & Supply Chain,0,0,0,0.7951
+EMP-100,1-3 yrs,Senior / Specialist,Remote,NCR Manila,BPO & Shared Services,0,1,0,3.1773
+EMP-101,3-5 yrs,Lead / AVP,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,0,1.7983
+EMP-102,5+ yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.0612
+EMP-103,<1 yr,Lead / AVP,Onsite,NCR Manila,Banking & Finance,0,0,0,1.5664
+EMP-104,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Retail & Supply Chain,0,0,0,1.7324
+EMP-105,<1 yr,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.362
+EMP-106,3-5 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,1.2473
+EMP-107,3-5 yrs,Analyst / Assoc,Onsite,NCR Manila,Retail & Supply Chain,0,0,0,1.5324
+EMP-108,5+ yrs,Analyst / Assoc,Onsite,NCR Manila,Healthcare,0,0,0,1.4723
+EMP-109,1-3 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.4973
+EMP-110,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.5641
+EMP-111,5+ yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,1.8363
+EMP-112,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.2044
+EMP-113,5+ yrs,Lead / AVP,Onsite,NCR Manila,Retail & Supply Chain,0,0,1,2.7966
+EMP-114,5+ yrs,Senior / Specialist,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.9801
+EMP-115,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Retail & Supply Chain,0,0,0,1.1872
+EMP-116,5+ yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,2.6597
+EMP-117,1-3 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,0,2.0436
+EMP-118,5+ yrs,Lead / AVP,Remote,NCR Manila,Healthcare,0,0,0,1.5534
+EMP-119,<1 yr,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.8277
+EMP-120,1-3 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.6738
+EMP-121,5+ yrs,Senior / Specialist,Remote,Cebu Hub,BPO & Shared Services,0,0,0,0.6974
+EMP-122,1-3 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,1.4159
+EMP-123,<1 yr,Manager / VP,Hybrid,NCR Manila,Banking & Finance,0,0,0,3.0136
+EMP-124,5+ yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.8487
+EMP-125,5+ yrs,Lead / AVP,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,2.3363
+EMP-126,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.7751
+EMP-127,1-3 yrs,Manager / VP,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,1.4266
+EMP-128,<1 yr,Lead / AVP,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.7843
+EMP-129,5+ yrs,Manager / VP,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,2.2948
+EMP-130,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.578
+EMP-131,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.9141
+EMP-132,1-3 yrs,Manager / VP,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.5788
+EMP-133,5+ yrs,Manager / VP,Remote,Cebu Hub,Retail & Supply Chain,0,0,0,2.7697
+EMP-134,3-5 yrs,Lead / AVP,Hybrid,Cebu Hub,Banking & Finance,0,0,0,2.2868
+EMP-135,5+ yrs,Lead / AVP,Onsite,NCR Manila,BPO & Shared Services,0,0,0,0.2545
+EMP-136,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Tech & SaaS,0,0,0,2.6883
+EMP-137,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,2.2093
+EMP-138,3-5 yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,1.537
+EMP-139,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,1,1.7473
+EMP-140,3-5 yrs,Manager / VP,Hybrid,Cebu Hub,Healthcare,0,0,0,1.234
+EMP-141,1-3 yrs,Senior / Specialist,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,0,0.2501
+EMP-142,3-5 yrs,Senior / Specialist,Remote,NCR Manila,Retail & Supply Chain,0,0,0,2.2278
+EMP-143,3-5 yrs,Analyst / Assoc,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.6887
+EMP-144,<1 yr,Lead / AVP,Hybrid,NCR Manila,Tech & SaaS,0,0,0,1.4662
+EMP-145,<1 yr,Analyst / Assoc,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.5463
+EMP-146,1-3 yrs,Lead / AVP,Onsite,NCR Manila,Banking & Finance,0,0,0,1.2718
+EMP-147,1-3 yrs,Lead / AVP,Remote,NCR Manila,Retail & Supply Chain,0,0,0,2.5069
+EMP-148,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Tech & SaaS,0,0,0,1.443
+EMP-149,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,0,0,1.2432
+EMP-150,<1 yr,Senior / Specialist,Hybrid,Davao / Regional,Banking & Finance,0,0,0,0.7268
+EMP-151,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.5839
+EMP-152,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,1,1.9634
+EMP-153,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,1,2.1005
+EMP-154,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.6883
+EMP-155,1-3 yrs,Senior / Specialist,Onsite,Cebu Hub,Tech & SaaS,0,0,0,2.3039
+EMP-156,3-5 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,0.97
+EMP-157,1-3 yrs,Senior / Specialist,Onsite,Davao / Regional,Retail & Supply Chain,0,0,0,1.3518
+EMP-158,3-5 yrs,Lead / AVP,Hybrid,Cebu Hub,Retail & Supply Chain,0,0,0,1.3462
+EMP-159,<1 yr,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,1,2.0279
+EMP-160,5+ yrs,Senior / Specialist,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.1082
+EMP-161,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,0.3977
+EMP-162,<1 yr,Senior / Specialist,Remote,Davao / Regional,Banking & Finance,0,0,0,2.4538
+EMP-163,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.3723
+EMP-164,1-3 yrs,Lead / AVP,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.8783
+EMP-165,5+ yrs,Manager / VP,Onsite,NCR Manila,Banking & Finance,0,0,0,0.8847
+EMP-166,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.2115
+EMP-167,1-3 yrs,Manager / VP,Onsite,Cebu Hub,Tech & SaaS,0,0,0,1.6543
+EMP-168,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,2.7024
+EMP-169,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.542
+EMP-170,1-3 yrs,Lead / AVP,Hybrid,Cebu Hub,Healthcare,0,0,0,1.5241
+EMP-171,3-5 yrs,Lead / AVP,Onsite,Cebu Hub,Banking & Finance,0,0,0,2.2147
+EMP-172,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,0.3023
+EMP-173,5+ yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,1.8219
+EMP-174,1-3 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,0,0,0,2.8865
+EMP-175,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,0.7064
+EMP-176,<1 yr,Manager / VP,Hybrid,Cebu Hub,Retail & Supply Chain,0,0,0,1.3569
+EMP-177,3-5 yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,1.7851
+EMP-178,5+ yrs,Lead / AVP,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.2293
+EMP-179,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.77
+EMP-180,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,0.9464
+EMP-181,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.5669
+EMP-182,1-3 yrs,Analyst / Assoc,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.5834
+EMP-183,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,2.3077
+EMP-184,1-3 yrs,Lead / AVP,Onsite,NCR Manila,Tech & SaaS,0,0,0,1.9002
+EMP-185,1-3 yrs,Manager / VP,Hybrid,Davao / Regional,Banking & Finance,0,0,0,2.4149
+EMP-186,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Tech & SaaS,0,0,0,1.2092
+EMP-187,1-3 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Tech & SaaS,0,0,0,2.3463
+EMP-188,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Healthcare,0,0,0,1.5806
+EMP-189,3-5 yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,2.151
+EMP-190,3-5 yrs,Analyst / Assoc,Onsite,NCR Manila,Retail & Supply Chain,0,0,0,1.7719
+EMP-191,<1 yr,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,1.5921
+EMP-192,<1 yr,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.2069
+EMP-193,1-3 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,1,1.3056
+EMP-194,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.566
+EMP-195,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.0114
+EMP-196,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Healthcare,0,0,0,2.1989
+EMP-197,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.0445
+EMP-198,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.7172
+EMP-199,3-5 yrs,Senior / Specialist,Remote,Cebu Hub,Banking & Finance,0,0,0,2.1142
+EMP-200,<1 yr,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.5332
+EMP-201,1-3 yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,-0.2496
+EMP-202,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.8855
+EMP-203,<1 yr,Senior / Specialist,Remote,NCR Manila,Banking & Finance,0,0,0,1.4787
+EMP-204,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,BPO & Shared Services,0,1,0,3.1998
+EMP-205,5+ yrs,Lead / AVP,Remote,NCR Manila,Tech & SaaS,0,0,0,2.3398
+EMP-206,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.468
+EMP-207,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.0025
+EMP-208,1-3 yrs,Senior / Specialist,Remote,Cebu Hub,Retail & Supply Chain,0,0,0,1.6481
+EMP-209,1-3 yrs,Manager / VP,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.1294
+EMP-210,<1 yr,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.332
+EMP-211,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,2.008
+EMP-212,1-3 yrs,Lead / AVP,Remote,Cebu Hub,BPO & Shared Services,0,0,0,1.7512
+EMP-213,5+ yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,2.6221
+EMP-214,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,2.3987
+EMP-215,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.4041
+EMP-216,5+ yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,2.8114
+EMP-217,5+ yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Healthcare,0,0,0,1.3976
+EMP-218,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.5677
+EMP-219,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.0659
+EMP-220,3-5 yrs,Senior / Specialist,Remote,Davao / Regional,Banking & Finance,0,0,0,1.6638
+EMP-221,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,3.0417
+EMP-222,1-3 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,0,0,0,0.6345
+EMP-223,5+ yrs,Lead / AVP,Hybrid,NCR Manila,Retail & Supply Chain,0,1,0,3.1728
+EMP-224,1-3 yrs,Senior / Specialist,Onsite,Davao / Regional,Banking & Finance,0,0,0,1.1487
+EMP-225,3-5 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,1.85
+EMP-226,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Healthcare,0,0,0,1.9227
+EMP-227,5+ yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,1,1.7101
+EMP-228,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.4837
+EMP-229,<1 yr,Analyst / Assoc,Remote,NCR Manila,Retail & Supply Chain,0,0,0,1.832
+EMP-230,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.9162
+EMP-231,3-5 yrs,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,-0.0576
+EMP-232,1-3 yrs,Lead / AVP,Remote,Clark / Pampanga,Banking & Finance,0,0,0,1.7125
+EMP-233,1-3 yrs,Manager / VP,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,1.907
+EMP-234,1-3 yrs,Lead / AVP,Remote,NCR Manila,Healthcare,0,0,1,1.7339
+EMP-235,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Healthcare,0,0,0,1.6779
+EMP-236,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Healthcare,0,0,0,2.1387
+EMP-237,<1 yr,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,1.8647
+EMP-238,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.8377
+EMP-239,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Healthcare,0,0,0,2.1279
+EMP-240,3-5 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Tech & SaaS,0,0,0,1.4064
+EMP-241,<1 yr,Senior / Specialist,Remote,Cebu Hub,Healthcare,0,0,0,2.1761
+EMP-242,3-5 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Healthcare,0,0,0,1.648
+EMP-243,1-3 yrs,Lead / AVP,Onsite,Cebu Hub,Retail & Supply Chain,0,0,0,1.4328
+EMP-244,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.2
+EMP-245,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.4544
+EMP-246,3-5 yrs,Senior / Specialist,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,0,2.1049
+EMP-247,1-3 yrs,Lead / AVP,Onsite,Davao / Regional,Banking & Finance,0,0,0,0.8296
+EMP-248,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.0917
+EMP-249,<1 yr,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.0081
+EMP-250,<1 yr,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.8232
+EMP-251,1-3 yrs,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,2.1505
+EMP-252,<1 yr,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.2077
+EMP-253,5+ yrs,Lead / AVP,Hybrid,Davao / Regional,Tech & SaaS,0,0,0,0.9753
+EMP-254,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.2843
+EMP-255,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Tech & SaaS,0,0,1,1.437
+EMP-256,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.6268
+EMP-257,5+ yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.4927
+EMP-258,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.0652
+EMP-259,5+ yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,1,2.2644
+EMP-260,3-5 yrs,Senior / Specialist,Remote,Cebu Hub,Banking & Finance,0,0,0,1.2953
+EMP-261,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.462
+EMP-262,<1 yr,Senior / Specialist,Onsite,NCR Manila,BPO & Shared Services,0,0,0,1.2762
+EMP-263,<1 yr,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,3.0018
+EMP-264,1-3 yrs,Manager / VP,Remote,Cebu Hub,Tech & SaaS,0,0,0,1.609
+EMP-265,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.9683
+EMP-266,<1 yr,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,0.4558
+EMP-267,1-3 yrs,Analyst / Assoc,Remote,NCR Manila,Healthcare,0,0,0,2.0635
+EMP-268,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,1,0,3.6899
+EMP-269,<1 yr,Lead / AVP,Hybrid,Clark / Pampanga,Banking & Finance,0,0,1,1.4692
+EMP-270,1-3 yrs,Lead / AVP,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,1.6419
+EMP-271,3-5 yrs,Analyst / Assoc,Hybrid,Davao / Regional,BPO & Shared Services,0,0,0,0.5437
+EMP-272,5+ yrs,Manager / VP,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.847
+EMP-273,1-3 yrs,Senior / Specialist,Remote,Clark / Pampanga,BPO & Shared Services,0,0,0,1.0203
+EMP-274,3-5 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.9136
+EMP-275,1-3 yrs,Lead / AVP,Onsite,NCR Manila,Banking & Finance,0,0,0,1.9019
+EMP-276,3-5 yrs,Manager / VP,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.6358
+EMP-277,3-5 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,1.4122
+EMP-278,5+ yrs,Lead / AVP,Hybrid,NCR Manila,Tech & SaaS,0,0,1,1.2882
+EMP-279,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.47
+EMP-280,<1 yr,Senior / Specialist,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,2.4356
+EMP-281,1-3 yrs,Lead / AVP,Remote,NCR Manila,BPO & Shared Services,0,0,0,1.0824
+EMP-282,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.6712
+EMP-283,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.7633
+EMP-284,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.2349
+EMP-285,<1 yr,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,2.2666
+EMP-286,<1 yr,Senior / Specialist,Onsite,NCR Manila,Healthcare,0,0,0,1.7699
+EMP-287,3-5 yrs,Senior / Specialist,Remote,NCR Manila,BPO & Shared Services,0,0,0,1.9225
+EMP-288,<1 yr,Senior / Specialist,Remote,Clark / Pampanga,Tech & SaaS,0,0,0,1.4539
+EMP-289,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,1,0.5324
+EMP-290,1-3 yrs,Analyst / Assoc,Remote,Cebu Hub,Banking & Finance,0,0,0,0.6108
+EMP-291,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.803
+EMP-292,3-5 yrs,Lead / AVP,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.6236
+EMP-293,5+ yrs,Senior / Specialist,Hybrid,Davao / Regional,Healthcare,0,0,0,2.7768
+EMP-294,5+ yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.9912
+EMP-295,1-3 yrs,Lead / AVP,Hybrid,Davao / Regional,Healthcare,0,0,0,2.3026
+EMP-296,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Retail & Supply Chain,0,0,0,0.9313
+EMP-297,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.8276
+EMP-298,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.5435
+EMP-299,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.2483
+EMP-300,3-5 yrs,Senior / Specialist,Onsite,NCR Manila,Tech & SaaS,0,0,0,2.6674
+EMP-301,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.2347
+EMP-302,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.3223
+EMP-303,3-5 yrs,Senior / Specialist,Onsite,NCR Manila,Retail & Supply Chain,0,0,0,2.3301
+EMP-304,1-3 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Banking & Finance,0,0,1,2.6134
+EMP-305,1-3 yrs,Senior / Specialist,Onsite,Davao / Regional,Banking & Finance,0,0,0,1.2498
+EMP-306,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,0,0,1.7446
+EMP-307,3-5 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,1,2.435
+EMP-308,<1 yr,Senior / Specialist,Onsite,NCR Manila,Tech & SaaS,0,0,0,2.0283
+EMP-309,3-5 yrs,Senior / Specialist,Onsite,Davao / Regional,BPO & Shared Services,0,0,0,2.1196
+EMP-310,5+ yrs,Lead / AVP,Onsite,Cebu Hub,Banking & Finance,0,0,0,2.087
+EMP-311,1-3 yrs,Senior / Specialist,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,1.9168
+EMP-312,1-3 yrs,Analyst / Assoc,Onsite,Cebu Hub,Banking & Finance,0,0,0,2.222
+EMP-313,3-5 yrs,Manager / VP,Hybrid,NCR Manila,Banking & Finance,0,0,1,1.7679
+EMP-314,3-5 yrs,Senior / Specialist,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,2.9102
+EMP-315,5+ yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.7036
+EMP-316,1-3 yrs,Lead / AVP,Hybrid,Clark / Pampanga,Banking & Finance,0,0,0,2.3413
+EMP-317,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Healthcare,0,0,0,1.4087
+EMP-318,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,BPO & Shared Services,0,1,0,3.1797
+EMP-319,5+ yrs,Lead / AVP,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.8688
+EMP-320,5+ yrs,Manager / VP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.1242
+EMP-321,<1 yr,Analyst / Assoc,Remote,NCR Manila,Healthcare,0,0,0,2.6845
+EMP-322,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,BPO & Shared Services,0,0,0,1.0777
+EMP-323,3-5 yrs,Lead / AVP,Remote,NCR Manila,Banking & Finance,0,0,1,0.0882
+EMP-324,<1 yr,Senior / Specialist,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,0,2.3802
+EMP-325,1-3 yrs,Manager / VP,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.4885
+EMP-326,<1 yr,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.7322
+EMP-327,<1 yr,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.6817
+EMP-328,5+ yrs,Lead / AVP,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.0366
+EMP-329,3-5 yrs,Analyst / Assoc,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,0.6517
+EMP-330,<1 yr,Analyst / Assoc,Remote,NCR Manila,Healthcare,0,0,0,2.2906
+EMP-331,3-5 yrs,Lead / AVP,Hybrid,NCR Manila,Tech & SaaS,0,0,0,1.2485
+EMP-332,1-3 yrs,Senior / Specialist,Remote,Davao / Regional,BPO & Shared Services,0,0,0,2.5723
+EMP-333,1-3 yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,1.6637
+EMP-334,3-5 yrs,Senior / Specialist,Remote,Cebu Hub,Tech & SaaS,0,0,0,1.8319
+EMP-335,3-5 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Retail & Supply Chain,0,0,0,0.8362
+EMP-336,1-3 yrs,Analyst / Assoc,Remote,Cebu Hub,Banking & Finance,0,0,0,2.1944
+EMP-337,5+ yrs,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,1.6815
+EMP-338,3-5 yrs,Lead / AVP,Remote,Cebu Hub,Banking & Finance,0,0,0,1.4851
+EMP-339,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.6234
+EMP-340,5+ yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,1,2.1689
+EMP-341,1-3 yrs,Analyst / Assoc,Onsite,Clark / Pampanga,Banking & Finance,0,0,0,2.3422
+EMP-342,1-3 yrs,Lead / AVP,Hybrid,Davao / Regional,BPO & Shared Services,0,0,0,1.543
+EMP-343,5+ yrs,Analyst / Assoc,Hybrid,Cebu Hub,Healthcare,0,0,0,1.1091
+EMP-344,3-5 yrs,Senior / Specialist,Remote,Clark / Pampanga,Banking & Finance,0,0,0,1.1875
+EMP-345,1-3 yrs,Analyst / Assoc,Remote,Clark / Pampanga,Retail & Supply Chain,0,0,0,2.0053
+EMP-346,1-3 yrs,Senior / Specialist,Onsite,NCR Manila,Banking & Finance,0,0,0,1.5127
+EMP-347,1-3 yrs,Lead / AVP,Onsite,NCR Manila,Banking & Finance,0,0,0,2.4286
+EMP-348,3-5 yrs,Lead / AVP,Onsite,Cebu Hub,Banking & Finance,0,0,0,2.4038
+EMP-349,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.4454
+EMP-350,<1 yr,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.4061
+EMP-351,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Retail & Supply Chain,0,0,0,2.0389
+EMP-352,3-5 yrs,Manager / VP,Hybrid,NCR Manila,Retail & Supply Chain,0,0,0,1.5478
+EMP-353,<1 yr,Analyst / Assoc,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.7265
+EMP-354,<1 yr,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,1.3986
+EMP-355,<1 yr,Senior / Specialist,Onsite,Davao / Regional,Banking & Finance,0,0,0,1.3482
+EMP-356,3-5 yrs,Lead / AVP,Hybrid,Davao / Regional,BPO & Shared Services,0,0,0,2.4247
+EMP-357,3-5 yrs,Manager / VP,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.1751
+EMP-358,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Healthcare,0,0,0,1.7315
+EMP-359,3-5 yrs,Senior / Specialist,Onsite,Cebu Hub,Retail & Supply Chain,0,0,0,0.9944
+EMP-360,1-3 yrs,Analyst / Assoc,Remote,Cebu Hub,Banking & Finance,0,0,0,2.1097
+EMP-361,3-5 yrs,Lead / AVP,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,1.7652
+EMP-362,1-3 yrs,Lead / AVP,Onsite,Cebu Hub,BPO & Shared Services,0,0,0,1.5486
+EMP-363,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Tech & SaaS,0,1,0,3.4437
+EMP-364,1-3 yrs,Senior / Specialist,Remote,Clark / Pampanga,Banking & Finance,0,0,0,2.327
+EMP-365,<1 yr,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.6443
+EMP-366,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.4105
+EMP-367,5+ yrs,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,1.5715
+EMP-368,<1 yr,Manager / VP,Hybrid,NCR Manila,Healthcare,0,0,0,0.1766
+EMP-369,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.9864
+EMP-370,5+ yrs,Senior / Specialist,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.8341
+EMP-371,1-3 yrs,Analyst / Assoc,Onsite,Davao / Regional,Banking & Finance,0,0,0,2.0958
+EMP-372,<1 yr,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,1.1975
+EMP-373,<1 yr,Analyst / Assoc,Onsite,NCR Manila,Healthcare,0,0,0,1.1568
+EMP-374,3-5 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.196
+EMP-375,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.9196
+EMP-376,<1 yr,Senior / Specialist,Remote,NCR Manila,BPO & Shared Services,0,0,0,1.772
+EMP-377,1-3 yrs,Analyst / Assoc,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.2172
+EMP-378,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,0,1.8155
+EMP-379,5+ yrs,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,1.3841
+EMP-380,5+ yrs,Manager / VP,Hybrid,NCR Manila,Tech & SaaS,0,0,0,2.4183
+EMP-381,5+ yrs,Manager / VP,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,0,2.5775
+EMP-382,1-3 yrs,Lead / AVP,Hybrid,NCR Manila,Healthcare,0,0,1,1.3774
+EMP-383,3-5 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,1,2.0575
+EMP-384,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Healthcare,0,0,0,2.6417
+EMP-385,1-3 yrs,Manager / VP,Onsite,NCR Manila,Banking & Finance,0,0,0,1.7273
+EMP-386,5+ yrs,Senior / Specialist,Hybrid,Cebu Hub,BPO & Shared Services,0,0,0,1.8003
+EMP-387,<1 yr,Analyst / Assoc,Onsite,NCR Manila,Healthcare,0,0,0,0.7239
+EMP-388,1-3 yrs,Senior / Specialist,Onsite,Cebu Hub,Banking & Finance,0,0,0,1.2795
+EMP-389,<1 yr,Senior / Specialist,Hybrid,Clark / Pampanga,BPO & Shared Services,0,0,0,2.0061
+EMP-390,3-5 yrs,Analyst / Assoc,Remote,Clark / Pampanga,BPO & Shared Services,0,0,0,1.472
+EMP-391,1-3 yrs,Senior / Specialist,Hybrid,Cebu Hub,Banking & Finance,0,1,0,3.4692
+EMP-392,<1 yr,Analyst / Assoc,Remote,NCR Manila,Banking & Finance,0,0,0,1.077
+EMP-393,<1 yr,Lead / AVP,Onsite,Davao / Regional,Healthcare,0,0,0,2.0623
+EMP-394,1-3 yrs,Analyst / Assoc,Hybrid,NCR Manila,Healthcare,0,0,0,2.4827
+EMP-395,5+ yrs,Lead / AVP,Onsite,NCR Manila,Banking & Finance,0,0,1,3.1095
+EMP-396,3-5 yrs,Senior / Specialist,Remote,Cebu Hub,Banking & Finance,0,0,0,1.1804
+EMP-397,5+ yrs,Senior / Specialist,Onsite,NCR Manila,BPO & Shared Services,0,0,0,2.4512
+EMP-398,3-5 yrs,Analyst / Assoc,Hybrid,Cebu Hub,Retail & Supply Chain,0,0,0,1.6476
+EMP-399,3-5 yrs,Manager / VP,Remote,NCR Manila,Banking & Finance,0,0,0,2.2965
+EMP-400,1-3 yrs,Manager / VP,Hybrid,Cebu Hub,Banking & Finance,0,0,0,0.9915
+EMP-401,1-3 yrs,Analyst / Assoc,Remote,Clark / Pampanga,Banking & Finance,0,0,0,1.8142
+EMP-402,3-5 yrs,Senior / Specialist,Hybrid,Cebu Hub,Retail & Supply Chain,0,0,0,1.3422
+EMP-403,1-3 yrs,Lead / AVP,Hybrid,Cebu Hub,Banking & Finance,0,0,0,1.8446
+EMP-404,1-3 yrs,Analyst / Assoc,Onsite,Davao / Regional,Banking & Finance,0,0,0,0.8405
+EMP-405,5+ yrs,Analyst / Assoc,Onsite,NCR Manila,Retail & Supply Chain,0,0,0,1.4496
+EMP-406,5+ yrs,Manager / VP,Hybrid,Cebu Hub,Banking & Finance,0,0,0,2.222
+EMP-407,1-3 yrs,Senior / Specialist,Hybrid,NCR Manila,BPO & Shared Services,0,0,1,2.3908
+EMP-408,1-3 yrs,Analyst / Assoc,Hybrid,Clark / Pampanga,Healthcare,0,0,0,2.0908
+EMP-409,1-3 yrs,Analyst / Assoc,Hybrid,Davao / Regional,Banking & Finance,0,0,0,0.7384
+EMP-410,3-5 yrs,Senior / Specialist,Hybrid,NCR Manila,Banking & Finance,0,0,0,2.616
+EMP-411,5+ yrs,Manager / VP,Hybrid,Clark / Pampanga,Tech & SaaS,0,0,0,1.9909
+EMP-412,5+ yrs,Senior / Specialist,Remote,Cebu Hub,Tech & SaaS,0,0,0,1.6782
+EMP-413,<1 yr,Analyst / Assoc,Hybrid,Cebu Hub,Banking & Finance,0,0,1,1.0043
+EMP-414,1-3 yrs,Manager / VP,Onsite,Cebu Hub,Banking & Finance,0,0,0,0.4778
+EMP-415,3-5 yrs,Senior / Specialist,Onsite,Davao / Regional,Banking & Finance,0,0,0,2.6001
+EMP-416,<1 yr,Lead / AVP,Hybrid,Davao / Regional,Healthcare,0,0,0,1.747
+EMP-417,1-3 yrs,Analyst / Assoc,Onsite,NCR Manila,Banking & Finance,0,0,0,1.5339
+EMP-418,3-5 yrs,Analyst / Assoc,Onsite,Cebu Hub,Banking & Finance,0,0,0,2.7718
+EMP-419,1-3 yrs,Manager / VP,Remote,Clark / Pampanga,Banking & Finance,0,0,0,1.3596
+EMP-420,5+ yrs,Analyst / Assoc,Hybrid,NCR Manila,Banking & Finance,0,0,0,1.9185

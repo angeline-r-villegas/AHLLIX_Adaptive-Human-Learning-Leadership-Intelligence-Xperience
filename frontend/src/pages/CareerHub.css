@@ -1,0 +1,468 @@
+.hunter-hub {
+  --hunter-panel: #101827ed;
+  --hunter-panel-raised: #172237;
+  --hunter-border: #34445f;
+  --hunter-text: #e8ecf7;
+  --hunter-muted: #a0abc1;
+  --hunter-accent: var(--realm-accent, #62d9eb);
+  --hunter-gold: var(--realm-secondary, #e9c779);
+  display: grid;
+  gap: 18px;
+  color: var(--hunter-text);
+}
+
+.hunter-hero {
+  min-height: 380px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(270px, .88fr);
+  overflow: hidden;
+  border: 1px solid var(--hunter-border);
+  border-radius: 14px;
+  background:
+    radial-gradient(ellipse at 80% 48%, color-mix(in srgb, var(--hunter-accent) 15%, transparent), transparent 47%),
+    linear-gradient(128deg, #0c1423f2, #152039e8 68%, #211c39ed);
+  box-shadow: inset 0 1px #ffffff0c, 0 18px 45px #03060d66;
+}
+
+.hunter-hero-copy {
+  align-self: center;
+  padding: 38px 12px 38px 44px;
+}
+
+.hunter-eyebrow,
+.hunter-section-heading > div > span,
+.hunter-guild-note small {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--hunter-accent);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.hunter-eyebrow > span {
+  width: 18px;
+  height: 1px;
+  background: currentColor;
+}
+
+.hunter-hero-copy h1 {
+  max-width: 510px;
+  margin: 17px 0 12px;
+  color: #f2ead7;
+  font: 42px/1.08 Georgia, serif;
+  letter-spacing: -1.5px;
+}
+
+.hunter-hero-copy h1 em {
+  color: var(--hunter-accent);
+  font-weight: 400;
+}
+
+.hunter-hero-copy > p {
+  max-width: 430px;
+  margin: 0;
+  color: #adb8cb;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.hunter-primary-button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 21px;
+  padding: 0 15px;
+  border: 1px solid color-mix(in srgb, var(--hunter-gold) 65%, #ffffff);
+  border-radius: 6px;
+  background: linear-gradient(135deg, #efd58d, #b49351);
+  box-shadow: 0 5px 20px #d1b36726;
+  color: #201b1b;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.hunter-primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 24px #d1b36740;
+}
+
+.hunter-primary-button span { font-size: 14px; }
+
+.hunter-progress {
+  max-width: 350px;
+  margin-top: 28px;
+}
+
+.hunter-progress-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  color: #a1adc2;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .9px;
+}
+
+.hunter-progress-label strong { color: var(--hunter-gold); }
+
+.hunter-progress-track {
+  height: 5px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #2a3750;
+}
+
+.hunter-progress-track i {
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--hunter-accent), var(--hunter-gold));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--hunter-accent) 60%, transparent);
+  transition: width 400ms ease;
+}
+
+.hunter-progress > small {
+  display: block;
+  margin-top: 7px;
+  color: #8592aa;
+  font-size: 8px;
+}
+
+.hunter-hero-character {
+  position: relative;
+  min-height: 380px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 58%, color-mix(in srgb, var(--hunter-accent) 20%, transparent), transparent 47%),
+    linear-gradient(145deg, #ffffff04, #090e1b58);
+}
+
+.hunter-sigil {
+  position: absolute;
+  top: 49%;
+  left: 50%;
+  width: 275px;
+  height: 275px;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  border: 1px solid color-mix(in srgb, var(--hunter-accent) 27%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 21px #ffffff04, 0 0 0 48px #ffffff03, 0 0 60px color-mix(in srgb, var(--hunter-accent) 10%, transparent);
+  color: color-mix(in srgb, var(--hunter-accent) 27%, transparent);
+  font: 190px/1 Georgia, serif;
+  pointer-events: none;
+}
+
+.hunter-character-card {
+  position: relative;
+  z-index: 1;
+  width: 190px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--hunter-gold) 66%, #ffffff);
+  border-radius: 12px;
+  background: #111b2d;
+  box-shadow: 0 18px 44px #02040a9c, 0 0 25px color-mix(in srgb, var(--hunter-accent) 15%, transparent);
+}
+
+.hunter-character-topline {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 11px;
+  background: #141d2c;
+  color: #9ba9c0;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.hunter-character-topline strong { color: var(--hunter-gold); }
+.hunter-portrait.portrait { height: 204px; min-height: 0; }
+
+.hunter-character-name {
+  display: grid;
+  gap: 4px;
+  padding: 11px 12px 13px;
+  background: #111a2b;
+}
+
+.hunter-character-name > strong {
+  overflow: hidden;
+  color: #f0e8d5;
+  font: 14px Georgia, serif;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hunter-character-name > small,
+.hunter-character-name > span {
+  overflow: hidden;
+  color: #a0adc2;
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hunter-customize-button {
+  justify-self: start;
+  margin-top: 4px;
+  padding: 6px 8px;
+  border: 1px solid #42536a;
+  border-radius: 5px;
+  background: #1a2639;
+  color: var(--hunter-accent);
+  font-size: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hunter-customize-button:hover { border-color: var(--hunter-accent); }
+
+.hunter-float-chip {
+  position: absolute;
+  z-index: 2;
+  max-width: 155px;
+  overflow: hidden;
+  padding: 8px 10px;
+  border: 1px solid #40516a;
+  border-radius: 18px;
+  background: #111a2beF;
+  box-shadow: 0 7px 18px #02050a80;
+  color: var(--hunter-accent);
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hunter-chip-one { top: 19%; right: 8%; }
+.hunter-chip-two { bottom: 16%; left: 5%; color: var(--hunter-gold); }
+
+.hunter-missions {
+  padding: 20px 22px 15px;
+  border: 1px solid var(--hunter-border);
+  border-radius: 11px;
+  background:
+    radial-gradient(circle at 12% 20%, #8ce0e812 0 2px, transparent 3px),
+    linear-gradient(140deg, #121b2bee, #111827f2);
+  box-shadow: inset 0 1px #ffffff07, 0 10px 27px #03060d4d;
+}
+
+.hunter-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.hunter-section-heading > div > span { color: var(--hunter-gold); }
+
+.hunter-section-heading h2 {
+  margin: 5px 0 0;
+  color: #e9e8ef;
+  font: 22px Georgia, serif;
+}
+
+.hunter-section-heading > strong {
+  flex: 0 0 auto;
+  padding: 6px 8px;
+  border: 1px solid #3a485f;
+  border-radius: 4px;
+  color: #b8c4d7;
+  font-size: 7px;
+  letter-spacing: .7px;
+}
+
+.hunter-mission-list { display: grid; gap: 8px; }
+
+.hunter-mission {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 12px;
+  border: 1px solid #303d53;
+  border-radius: 7px;
+  background: linear-gradient(115deg, #182337, #131c2c);
+  transition: border-color 150ms ease, transform 150ms ease, background 150ms ease;
+}
+
+.hunter-mission.recommended {
+  border-color: color-mix(in srgb, var(--hunter-accent) 45%, #303d53);
+  background: linear-gradient(110deg, color-mix(in srgb, var(--hunter-accent) 9%, #182337), #131c2c 65%);
+}
+
+.hunter-mission:hover { transform: translateY(-1px); border-color: #60718b; }
+
+.hunter-mission.cleared { background: linear-gradient(110deg, #183139, #141e2d 70%); }
+
+.hunter-mission-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #4b586e;
+  border-radius: 50%;
+  background: #202c41;
+  color: var(--hunter-gold);
+  font-size: 13px;
+}
+
+.hunter-mission.cleared .hunter-mission-icon {
+  border-color: #51928a;
+  background: #215451;
+  color: #a1f0df;
+}
+
+.hunter-mission-copy { min-width: 0; }
+
+.hunter-mission-copy > span {
+  color: var(--hunter-accent);
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .9px;
+}
+
+.hunter-mission-copy h3 {
+  margin: 3px 0;
+  color: #e9e8ef;
+  font: 14px Georgia, serif;
+}
+
+.hunter-mission-copy p {
+  margin: 0;
+  color: #9ba8bd;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.hunter-mission-action {
+  display: grid;
+  justify-items: end;
+  gap: 7px;
+  padding-left: 7px;
+}
+
+.hunter-mission-action > strong {
+  color: var(--hunter-gold);
+  font-size: 8px;
+  letter-spacing: .6px;
+}
+
+.hunter-mission-action button {
+  padding: 6px 8px;
+  border: 1px solid #40516a;
+  border-radius: 4px;
+  background: #111a2b;
+  color: #dce5f2;
+  font-size: 8px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.hunter-mission-action button:hover {
+  border-color: var(--hunter-accent);
+  color: var(--hunter-accent);
+}
+
+.hunter-xp-note {
+  margin: 11px 0 0;
+  color: #8794ab;
+  font-size: 8px;
+  line-height: 1.6;
+}
+
+.hunter-guild-note {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 12px;
+  padding: 18px 21px;
+  border: 1px solid #524834;
+  border-radius: 9px;
+  background: linear-gradient(115deg, #211e22ef, #171b27ed 67%, #1e1c2a);
+}
+
+.hunter-guild-note > span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #756442;
+  border-radius: 50%;
+  background: #342f27;
+  color: var(--hunter-gold);
+  font-size: 14px;
+}
+
+.hunter-guild-note small { color: var(--hunter-gold); font-size: 7px; }
+.hunter-guild-note h2 { margin: 5px 0; color: #eee6d4; font: 18px Georgia, serif; }
+.hunter-guild-note p { max-width: 790px; margin: 0; color: #a9b2c3; font-size: 9px; line-height: 1.65; }
+
+.hunter-hub button:focus-visible {
+  outline: 2px solid var(--hunter-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 950px) {
+  .hunter-hero { grid-template-columns: minmax(0, 1fr) minmax(225px, .75fr); }
+  .hunter-hero-copy { padding-left: 28px; }
+  .hunter-hero-copy h1 { font-size: 35px; }
+  .hunter-hero-character { min-height: 350px; }
+}
+
+@media (max-width: 760px) {
+  .hunter-hub { gap: 12px; }
+  .hunter-hero { grid-template-columns: minmax(0, 1fr) 175px; min-height: 325px; }
+  .hunter-hero-copy { padding: 27px 4px 27px 18px; }
+  .hunter-hero-copy h1 { font-size: clamp(25px, 5.8vw, 34px); letter-spacing: -1px; }
+  .hunter-hero-copy > p { font-size: 10px; }
+  .hunter-hero-character { min-height: 325px; }
+  .hunter-character-card { width: 154px; }
+  .hunter-portrait.portrait { height: 165px; }
+  .hunter-sigil { width: 200px; height: 200px; font-size: 140px; }
+  .hunter-float-chip { max-width: 120px; padding: 6px 8px; font-size: 7px; }
+  .hunter-chip-one { right: 2%; }
+  .hunter-chip-two { left: 1%; }
+  .hunter-missions { padding: 16px 13px 12px; }
+  .hunter-section-heading h2 { font-size: 19px; }
+}
+
+@media (max-width: 520px) {
+  .hunter-hero { grid-template-columns: 1fr; }
+  .hunter-hero-copy { padding: 25px 20px 8px; }
+  .hunter-hero-copy h1 { max-width: 380px; font-size: 34px; }
+  .hunter-hero-character { min-height: 270px; }
+  .hunter-character-card { width: 145px; }
+  .hunter-portrait.portrait { height: 145px; }
+  .hunter-sigil { width: 190px; height: 190px; }
+  .hunter-chip-one { top: 14%; right: 13%; }
+  .hunter-chip-two { bottom: 12%; left: 9%; }
+  .hunter-section-heading { align-items: flex-start; }
+  .hunter-section-heading h2 { max-width: 245px; }
+  .hunter-section-heading > strong { margin-top: 3px; font-size: 6px; }
+  .hunter-mission { grid-template-columns: 32px minmax(0, 1fr); gap: 9px; padding: 10px 8px; }
+  .hunter-mission-icon { width: 30px; height: 30px; }
+  .hunter-mission-copy h3 { font-size: 13px; }
+  .hunter-mission-action { grid-column: 2; display: flex; justify-content: space-between; align-items: center; padding: 0; }
+  .hunter-mission-action button { margin-left: auto; }
+  .hunter-guild-note { padding: 15px 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hunter-primary-button,
+  .hunter-progress-track i,
+  .hunter-mission { transition: none; }
+}

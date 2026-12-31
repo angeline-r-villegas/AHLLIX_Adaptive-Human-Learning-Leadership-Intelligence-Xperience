@@ -1,0 +1,53 @@
+export const avatarImageExtensions = {
+  ENFJ: 'jpg',
+  ENFP: 'jpeg',
+  ENTJ: 'png',
+  ENTP: 'jpg',
+  ESFJ: 'jpg',
+  ESFP: 'jpg',
+  ESTJ: 'jpg',
+  ESTP: 'jpg',
+  INFJ: 'jpeg',
+  INFP: 'jpeg',
+  INTJ: 'jpg',
+  INTP: 'jpeg',
+  ISFJ: 'jpg',
+  ISFP: 'jpeg',
+  ISTJ: 'jpg',
+  ISTP: 'jpg',
+}
+
+export const avatarThemes = {
+  NT: {
+    title: 'Astral strategist',
+    hair: ['#f5eaff', '#c8b7e3', '#8d819e'],
+    coat: ['#b5a8d7', '#74708e'],
+    eyes: '#ad9cf4',
+    accent: '#e5c7ff',
+    emblem: 'm145 55 12 13-8 19-9-5 5-14-9-6 9-7Z',
+  },
+  NF: {
+    title: 'Verdant dreamer',
+    hair: ['#d3f4bd', '#75c59b', '#4b8e9b'],
+    coat: ['#83d0a6', '#427c89'],
+    eyes: '#72cda6',
+    accent: '#cbf28f',
+    emblem: 'M149 55c-13 9-14 20-2 31 12-10 13-21 2-31Zm-2 28c-1-9-5-15-12-19',
+  },
+  SJ: {
+    title: 'Aurora guardian',
+    hair: ['#d5f6ff', '#78c8e0', '#5574ba'],
+    coat: ['#82d5e0', '#4c68a6'],
+    eyes: '#70cce8',
+    accent: '#a9efff',
+    emblem: 'M149 55 163 63v13l-14 9-14-9V63l14-8Zm0 6v17',
+  },
+  SP: {
+    title: 'Ember wanderer',
+    hair: ['#ffe2a3', '#f3a277', '#b35e87'],
+    coat: ['#e8ae79', '#9d648b'],
+    eyes: '#e99581',
+    accent: '#ffdc86',
+    emblem: 'm149 54 4 11 12 1-9 7 3 12-10-6-10 6 3-12-9-7 12-1 4-11Z',
+  },
+}

@@ -1,0 +1,34 @@
+{
+  "artifact": "fow_composite_baseline_mortgage_demo.joblib",
+  "task": "regression",
+  "target": "fow_composite_score",
+  "features": [
+    "ai_fluency_1_5",
+    "systems_thinking_1_5",
+    "adaptability_1_5",
+    "collaboration_1_5",
+    "tenure_years",
+    "technical_skills_score_100",
+    "mortgage_compliance_score_100",
+    "career_level",
+    "department",
+    "work_setting"
+  ],
+  "selected_model": "Ridge",
+  "random_seed": 42,
+  "holdout_size": 38,
+  "metrics": {
+    "cv_mae": 0.005338305359520781,
+    "cv_rmse": 0.006884243937910978,
+    "cv_r2": 0.9997096338711442,
+    "holdout_mae": 0.005137826525429577,
+    "holdout_rmse": 0.006132949352742353,
+    "holdout_r2": 0.9997776893533887
+  },
+  "fairness_status": "unavailable_demographic_attributes",
+  "limitations": [
+    "Synthetic 150-record dataset",
+    "No gender, race, age, or socioeconomic protected attributes",
+    "Educational composite prediction, not employment decision"
+  ]
+}

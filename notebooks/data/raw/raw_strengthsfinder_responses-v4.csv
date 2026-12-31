@@ -1,0 +1,2521 @@
+Employee_ID,Employee_Name,Manager_Name,Department,Assessment_Date,Question_Num,Selected_Option
+EMP-001,Camille Mendoza,Rafael Santos,Engineering & Data,2026-11-10,1,A
+EMP-001,Camille Mendoza,Rafael Santos,Engineering & Data,2026-11-10,2,D
+EMP-001,Camille Mendoza,Rafael Santos,Engineering & Data,2026-11-10,3,D
+EMP-001,Camille Mendoza,Rafael Santos,Engineering & Data,2026-11-10,4,C
+EMP-001,Camille Mendoza,Rafael Santos,Engineering & Data,2026-11-10,5,B
+EMP-001,Camille Mendoza,Rafael Santos,Engineering & Data,2026-11-10,6,B
+EMP-002,Marco Villanueva,Patricia Lim,Operations & Automation,2026-11-11,1,D
+EMP-002,Marco Villanueva,Patricia Lim,Operations & Automation,2026-11-11,2,C
+EMP-002,Marco Villanueva,Patricia Lim,Operations & Automation,2026-11-11,3,C
+EMP-002,Marco Villanueva,Patricia Lim,Operations & Automation,2026-11-11,4,D
+EMP-002,Marco Villanueva,Patricia Lim,Operations & Automation,2026-11-11,5,A
+EMP-002,Marco Villanueva,Patricia Lim,Operations & Automation,2026-11-11,6,C
+EMP-003,Hannah Cruz,Daniel Reyes,Product & Strategy,2026-11-12,1,B
+EMP-003,Hannah Cruz,Daniel Reyes,Product & Strategy,2026-11-12,2,D
+EMP-003,Hannah Cruz,Daniel Reyes,Product & Strategy,2026-11-12,3,A
+EMP-003,Hannah Cruz,Daniel Reyes,Product & Strategy,2026-11-12,4,B
+EMP-003,Hannah Cruz,Daniel Reyes,Product & Strategy,2026-11-12,5,A
+EMP-003,Hannah Cruz,Daniel Reyes,Product & Strategy,2026-11-12,6,C
+EMP-004,Kevin Bautista,Rafael Santos,Engineering & Data,2026-11-12,1,B
+EMP-004,Kevin Bautista,Rafael Santos,Engineering & Data,2026-11-12,2,A
+EMP-004,Kevin Bautista,Rafael Santos,Engineering & Data,2026-11-12,3,B
+EMP-004,Kevin Bautista,Rafael Santos,Engineering & Data,2026-11-12,4,A
+EMP-004,Kevin Bautista,Rafael Santos,Engineering & Data,2026-11-12,5,A
+EMP-004,Kevin Bautista,Rafael Santos,Engineering & Data,2026-11-12,6,A
+EMP-005,Denise Aquino,Patricia Lim,Business Analysis,2026-11-14,1,A
+EMP-005,Denise Aquino,Patricia Lim,Business Analysis,2026-11-14,2,D
+EMP-005,Denise Aquino,Patricia Lim,Business Analysis,2026-11-14,3,D
+EMP-005,Denise Aquino,Patricia Lim,Business Analysis,2026-11-14,4,A
+EMP-005,Denise Aquino,Patricia Lim,Business Analysis,2026-11-14,5,C
+EMP-005,Denise Aquino,Patricia Lim,Business Analysis,2026-11-14,6,C
+EMP-006,Jerome Navarro,Rafael Santos,Engineering & Data,2026-11-15,1,D
+EMP-006,Jerome Navarro,Rafael Santos,Engineering & Data,2026-11-15,2,B
+EMP-006,Jerome Navarro,Rafael Santos,Engineering & Data,2026-11-15,3,A
+EMP-006,Jerome Navarro,Rafael Santos,Engineering & Data,2026-11-15,4,C
+EMP-006,Jerome Navarro,Rafael Santos,Engineering & Data,2026-11-15,5,D
+EMP-006,Jerome Navarro,Rafael Santos,Engineering & Data,2026-11-15,6,D
+EMP-007,Tricia Gonzales,Daniel Reyes,Operations & Automation,2026-11-16,1,D
+EMP-007,Tricia Gonzales,Daniel Reyes,Operations & Automation,2026-11-16,2,A
+EMP-007,Tricia Gonzales,Daniel Reyes,Operations & Automation,2026-11-16,3,A
+EMP-007,Tricia Gonzales,Daniel Reyes,Operations & Automation,2026-11-16,4,C
+EMP-007,Tricia Gonzales,Daniel Reyes,Operations & Automation,2026-11-16,5,A
+EMP-007,Tricia Gonzales,Daniel Reyes,Operations & Automation,2026-11-16,6,B
+EMP-008,Paolo Rivera,Patricia Lim,Engineering & Data,2026-11-18,1,A
+EMP-008,Paolo Rivera,Patricia Lim,Engineering & Data,2026-11-18,2,C
+EMP-008,Paolo Rivera,Patricia Lim,Engineering & Data,2026-11-18,3,A
+EMP-008,Paolo Rivera,Patricia Lim,Engineering & Data,2026-11-18,4,C
+EMP-008,Paolo Rivera,Patricia Lim,Engineering & Data,2026-11-18,5,C
+EMP-008,Paolo Rivera,Patricia Lim,Engineering & Data,2026-11-18,6,A
+EMP-009,Bianca Ramos,Daniel Reyes,Product & Strategy,2026-11-19,1,D
+EMP-009,Bianca Ramos,Daniel Reyes,Product & Strategy,2026-11-19,2,C
+EMP-009,Bianca Ramos,Daniel Reyes,Product & Strategy,2026-11-19,3,D
+EMP-009,Bianca Ramos,Daniel Reyes,Product & Strategy,2026-11-19,4,B
+EMP-009,Bianca Ramos,Daniel Reyes,Product & Strategy,2026-11-19,5,A
+EMP-009,Bianca Ramos,Daniel Reyes,Product & Strategy,2026-11-19,6,D
+EMP-010,Gabriel Flores,Rafael Santos,Engineering & Data,2026-11-20,1,B
+EMP-010,Gabriel Flores,Rafael Santos,Engineering & Data,2026-11-20,2,B
+EMP-010,Gabriel Flores,Rafael Santos,Engineering & Data,2026-11-20,3,C
+EMP-010,Gabriel Flores,Rafael Santos,Engineering & Data,2026-11-20,4,C
+EMP-010,Gabriel Flores,Rafael Santos,Engineering & Data,2026-11-20,5,A
+EMP-010,Gabriel Flores,Rafael Santos,Engineering & Data,2026-11-20,6,B
+EMP-011,Clarissa Morales,Daniel Reyes,Business Analysis,2026-11-21,1,A
+EMP-011,Clarissa Morales,Daniel Reyes,Business Analysis,2026-11-21,2,A
+EMP-011,Clarissa Morales,Daniel Reyes,Business Analysis,2026-11-21,3,B
+EMP-011,Clarissa Morales,Daniel Reyes,Business Analysis,2026-11-21,4,A
+EMP-011,Clarissa Morales,Daniel Reyes,Business Analysis,2026-11-21,5,A
+EMP-011,Clarissa Morales,Daniel Reyes,Business Analysis,2026-11-21,6,A
+EMP-012,Nathaniel Torres,Patricia Lim,Operations & Automation,2026-11-22,1,C
+EMP-012,Nathaniel Torres,Patricia Lim,Operations & Automation,2026-11-22,2,A
+EMP-012,Nathaniel Torres,Patricia Lim,Operations & Automation,2026-11-22,3,C
+EMP-012,Nathaniel Torres,Patricia Lim,Operations & Automation,2026-11-22,4,D
+EMP-012,Nathaniel Torres,Patricia Lim,Operations & Automation,2026-11-22,5,D
+EMP-012,Nathaniel Torres,Patricia Lim,Operations & Automation,2026-11-22,6,C
+EMP-013,Andrea Pascual,Rafael Santos,Engineering & Data,2026-11-23,1,A
+EMP-013,Andrea Pascual,Rafael Santos,Engineering & Data,2026-11-23,2,D
+EMP-013,Andrea Pascual,Rafael Santos,Engineering & Data,2026-11-23,3,B
+EMP-013,Andrea Pascual,Rafael Santos,Engineering & Data,2026-11-23,4,D
+EMP-013,Andrea Pascual,Rafael Santos,Engineering & Data,2026-11-23,5,A
+EMP-013,Andrea Pascual,Rafael Santos,Engineering & Data,2026-11-23,6,C
+EMP-014,Miguel Soriano,Rafael Santos,Engineering & Data,2026-11-24,1,B
+EMP-014,Miguel Soriano,Rafael Santos,Engineering & Data,2026-11-24,2,D
+EMP-014,Miguel Soriano,Rafael Santos,Engineering & Data,2026-11-24,3,A
+EMP-014,Miguel Soriano,Rafael Santos,Engineering & Data,2026-11-24,4,A
+EMP-014,Miguel Soriano,Rafael Santos,Engineering & Data,2026-11-24,5,C
+EMP-014,Miguel Soriano,Rafael Santos,Engineering & Data,2026-11-24,6,C
+EMP-015,Sofia Navarro,Rafael Santos,Engineering & Data,2026-11-25,1,D
+EMP-015,Sofia Navarro,Rafael Santos,Engineering & Data,2026-11-25,2,A
+EMP-015,Sofia Navarro,Rafael Santos,Engineering & Data,2026-11-25,3,A
+EMP-015,Sofia Navarro,Rafael Santos,Engineering & Data,2026-11-25,4,B
+EMP-015,Sofia Navarro,Rafael Santos,Engineering & Data,2026-11-25,5,D
+EMP-015,Sofia Navarro,Rafael Santos,Engineering & Data,2026-11-25,6,C
+EMP-016,Carlos Mercado,Patricia Lim,Engineering & Data,2026-11-26,1,C
+EMP-016,Carlos Mercado,Patricia Lim,Engineering & Data,2026-11-26,2,D
+EMP-016,Carlos Mercado,Patricia Lim,Engineering & Data,2026-11-26,3,D
+EMP-016,Carlos Mercado,Patricia Lim,Engineering & Data,2026-11-26,4,C
+EMP-016,Carlos Mercado,Patricia Lim,Engineering & Data,2026-11-26,5,C
+EMP-016,Carlos Mercado,Patricia Lim,Engineering & Data,2026-11-26,6,A
+EMP-017,Bea Castillo,Rafael Santos,Engineering & Data,2026-11-27,1,A
+EMP-017,Bea Castillo,Rafael Santos,Engineering & Data,2026-11-27,2,D
+EMP-017,Bea Castillo,Rafael Santos,Engineering & Data,2026-11-27,3,D
+EMP-017,Bea Castillo,Rafael Santos,Engineering & Data,2026-11-27,4,B
+EMP-017,Bea Castillo,Rafael Santos,Engineering & Data,2026-11-27,5,A
+EMP-017,Bea Castillo,Rafael Santos,Engineering & Data,2026-11-27,6,D
+EMP-018,Daniela Vergara,Daniel Reyes,Operations & Automation,2026-11-28,1,B
+EMP-018,Daniela Vergara,Daniel Reyes,Operations & Automation,2026-11-28,2,C
+EMP-018,Daniela Vergara,Daniel Reyes,Operations & Automation,2026-11-28,3,B
+EMP-018,Daniela Vergara,Daniel Reyes,Operations & Automation,2026-11-28,4,A
+EMP-018,Daniela Vergara,Daniel Reyes,Operations & Automation,2026-11-28,5,A
+EMP-018,Daniela Vergara,Daniel Reyes,Operations & Automation,2026-11-28,6,D
+EMP-019,Eduardo Salazar,Rafael Santos,Operations & Automation,2026-11-29,1,D
+EMP-019,Eduardo Salazar,Rafael Santos,Operations & Automation,2026-11-29,2,B
+EMP-019,Eduardo Salazar,Rafael Santos,Operations & Automation,2026-11-29,3,A
+EMP-019,Eduardo Salazar,Rafael Santos,Operations & Automation,2026-11-29,4,B
+EMP-019,Eduardo Salazar,Rafael Santos,Operations & Automation,2026-11-29,5,C
+EMP-019,Eduardo Salazar,Rafael Santos,Operations & Automation,2026-11-29,6,C
+EMP-020,Nicole Robles,Patricia Lim,Operations & Automation,2026-11-30,1,A
+EMP-020,Nicole Robles,Patricia Lim,Operations & Automation,2026-11-30,2,B
+EMP-020,Nicole Robles,Patricia Lim,Operations & Automation,2026-11-30,3,D
+EMP-020,Nicole Robles,Patricia Lim,Operations & Automation,2026-11-30,4,A
+EMP-020,Nicole Robles,Patricia Lim,Operations & Automation,2026-11-30,5,B
+EMP-020,Nicole Robles,Patricia Lim,Operations & Automation,2026-11-30,6,C
+EMP-021,Joaquin Delgado,Patricia Lim,Product & Strategy,2026-12-01,1,C
+EMP-021,Joaquin Delgado,Patricia Lim,Product & Strategy,2026-12-01,2,C
+EMP-021,Joaquin Delgado,Patricia Lim,Product & Strategy,2026-12-01,3,C
+EMP-021,Joaquin Delgado,Patricia Lim,Product & Strategy,2026-12-01,4,B
+EMP-021,Joaquin Delgado,Patricia Lim,Product & Strategy,2026-12-01,5,C
+EMP-021,Joaquin Delgado,Patricia Lim,Product & Strategy,2026-12-01,6,A
+EMP-022,Katrina Ocampo,Daniel Reyes,Product & Strategy,2026-12-02,1,A
+EMP-022,Katrina Ocampo,Daniel Reyes,Product & Strategy,2026-12-02,2,A
+EMP-022,Katrina Ocampo,Daniel Reyes,Product & Strategy,2026-12-02,3,A
+EMP-022,Katrina Ocampo,Daniel Reyes,Product & Strategy,2026-12-02,4,B
+EMP-022,Katrina Ocampo,Daniel Reyes,Product & Strategy,2026-12-02,5,C
+EMP-022,Katrina Ocampo,Daniel Reyes,Product & Strategy,2026-12-02,6,D
+EMP-023,Luis Valencia,Daniel Reyes,Business Analysis,2026-12-03,1,C
+EMP-023,Luis Valencia,Daniel Reyes,Business Analysis,2026-12-03,2,B
+EMP-023,Luis Valencia,Daniel Reyes,Business Analysis,2026-12-03,3,B
+EMP-023,Luis Valencia,Daniel Reyes,Business Analysis,2026-12-03,4,B
+EMP-023,Luis Valencia,Daniel Reyes,Business Analysis,2026-12-03,5,B
+EMP-023,Luis Valencia,Daniel Reyes,Business Analysis,2026-12-03,6,A
+EMP-024,Monica Estrada,Patricia Lim,Business Analysis,2026-12-04,1,B
+EMP-024,Monica Estrada,Patricia Lim,Business Analysis,2026-12-04,2,A
+EMP-024,Monica Estrada,Patricia Lim,Business Analysis,2026-12-04,3,A
+EMP-024,Monica Estrada,Patricia Lim,Business Analysis,2026-12-04,4,C
+EMP-024,Monica Estrada,Patricia Lim,Business Analysis,2026-12-04,5,D
+EMP-024,Monica Estrada,Patricia Lim,Business Analysis,2026-12-04,6,A
+EMP-025,Ramon Herrera,Rafael Santos,Engineering & Data,2026-12-05,1,A
+EMP-025,Ramon Herrera,Rafael Santos,Engineering & Data,2026-12-05,2,D
+EMP-025,Ramon Herrera,Rafael Santos,Engineering & Data,2026-12-05,3,A
+EMP-025,Ramon Herrera,Rafael Santos,Engineering & Data,2026-12-05,4,A
+EMP-025,Ramon Herrera,Rafael Santos,Engineering & Data,2026-12-05,5,C
+EMP-025,Ramon Herrera,Rafael Santos,Engineering & Data,2026-12-05,6,D
+EMP-026,Sabrina Guzman,Rafael Santos,Engineering & Data,2026-12-06,1,B
+EMP-026,Sabrina Guzman,Rafael Santos,Engineering & Data,2026-12-06,2,B
+EMP-026,Sabrina Guzman,Rafael Santos,Engineering & Data,2026-12-06,3,A
+EMP-026,Sabrina Guzman,Rafael Santos,Engineering & Data,2026-12-06,4,C
+EMP-026,Sabrina Guzman,Rafael Santos,Engineering & Data,2026-12-06,5,B
+EMP-026,Sabrina Guzman,Rafael Santos,Engineering & Data,2026-12-06,6,A
+EMP-027,Victor Aguilar,Rafael Santos,Engineering & Data,2026-12-07,1,C
+EMP-027,Victor Aguilar,Rafael Santos,Engineering & Data,2026-12-07,2,C
+EMP-027,Victor Aguilar,Rafael Santos,Engineering & Data,2026-12-07,3,D
+EMP-027,Victor Aguilar,Rafael Santos,Engineering & Data,2026-12-07,4,A
+EMP-027,Victor Aguilar,Rafael Santos,Engineering & Data,2026-12-07,5,C
+EMP-027,Victor Aguilar,Rafael Santos,Engineering & Data,2026-12-07,6,D
+EMP-028,Angela Padua,Patricia Lim,Engineering & Data,2026-12-08,1,C
+EMP-028,Angela Padua,Patricia Lim,Engineering & Data,2026-12-08,2,C
+EMP-028,Angela Padua,Patricia Lim,Engineering & Data,2026-12-08,3,D
+EMP-028,Angela Padua,Patricia Lim,Engineering & Data,2026-12-08,4,C
+EMP-028,Angela Padua,Patricia Lim,Engineering & Data,2026-12-08,5,A
+EMP-028,Angela Padua,Patricia Lim,Engineering & Data,2026-12-08,6,D
+EMP-029,Christian Lozano,Rafael Santos,Engineering & Data,2026-12-09,1,B
+EMP-029,Christian Lozano,Rafael Santos,Engineering & Data,2026-12-09,2,C
+EMP-029,Christian Lozano,Rafael Santos,Engineering & Data,2026-12-09,3,D
+EMP-029,Christian Lozano,Rafael Santos,Engineering & Data,2026-12-09,4,B
+EMP-029,Christian Lozano,Rafael Santos,Engineering & Data,2026-12-09,5,C
+EMP-029,Christian Lozano,Rafael Santos,Engineering & Data,2026-12-09,6,C
+EMP-030,Diana Cabrera,Daniel Reyes,Operations & Automation,2026-12-10,1,A
+EMP-030,Diana Cabrera,Daniel Reyes,Operations & Automation,2026-12-10,2,D
+EMP-030,Diana Cabrera,Daniel Reyes,Operations & Automation,2026-12-10,3,C
+EMP-030,Diana Cabrera,Daniel Reyes,Operations & Automation,2026-12-10,4,C
+EMP-030,Diana Cabrera,Daniel Reyes,Operations & Automation,2026-12-10,5,C
+EMP-030,Diana Cabrera,Daniel Reyes,Operations & Automation,2026-12-10,6,C
+EMP-031,Francis Sarmiento,Rafael Santos,Operations & Automation,2026-12-11,1,C
+EMP-031,Francis Sarmiento,Rafael Santos,Operations & Automation,2026-12-11,2,B
+EMP-031,Francis Sarmiento,Rafael Santos,Operations & Automation,2026-12-11,3,A
+EMP-031,Francis Sarmiento,Rafael Santos,Operations & Automation,2026-12-11,4,B
+EMP-031,Francis Sarmiento,Rafael Santos,Operations & Automation,2026-12-11,5,A
+EMP-031,Francis Sarmiento,Rafael Santos,Operations & Automation,2026-12-11,6,D
+EMP-032,Grace Trinidad,Patricia Lim,Operations & Automation,2026-12-12,1,B
+EMP-032,Grace Trinidad,Patricia Lim,Operations & Automation,2026-12-12,2,D
+EMP-032,Grace Trinidad,Patricia Lim,Operations & Automation,2026-12-12,3,B
+EMP-032,Grace Trinidad,Patricia Lim,Operations & Automation,2026-12-12,4,C
+EMP-032,Grace Trinidad,Patricia Lim,Operations & Automation,2026-12-12,5,C
+EMP-032,Grace Trinidad,Patricia Lim,Operations & Automation,2026-12-12,6,C
+EMP-033,Hector Morales,Patricia Lim,Product & Strategy,2026-12-13,1,B
+EMP-033,Hector Morales,Patricia Lim,Product & Strategy,2026-12-13,2,D
+EMP-033,Hector Morales,Patricia Lim,Product & Strategy,2026-12-13,3,D
+EMP-033,Hector Morales,Patricia Lim,Product & Strategy,2026-12-13,4,D
+EMP-033,Hector Morales,Patricia Lim,Product & Strategy,2026-12-13,5,D
+EMP-033,Hector Morales,Patricia Lim,Product & Strategy,2026-12-13,6,A
+EMP-034,Isabel David,Daniel Reyes,Product & Strategy,2026-12-14,1,D
+EMP-034,Isabel David,Daniel Reyes,Product & Strategy,2026-12-14,2,A
+EMP-034,Isabel David,Daniel Reyes,Product & Strategy,2026-12-14,3,B
+EMP-034,Isabel David,Daniel Reyes,Product & Strategy,2026-12-14,4,B
+EMP-034,Isabel David,Daniel Reyes,Product & Strategy,2026-12-14,5,C
+EMP-034,Isabel David,Daniel Reyes,Product & Strategy,2026-12-14,6,A
+EMP-035,Joshua Pangilinan,Daniel Reyes,Business Analysis,2026-12-15,1,D
+EMP-035,Joshua Pangilinan,Daniel Reyes,Business Analysis,2026-12-15,2,D
+EMP-035,Joshua Pangilinan,Daniel Reyes,Business Analysis,2026-12-15,3,D
+EMP-035,Joshua Pangilinan,Daniel Reyes,Business Analysis,2026-12-15,4,C
+EMP-035,Joshua Pangilinan,Daniel Reyes,Business Analysis,2026-12-15,5,C
+EMP-035,Joshua Pangilinan,Daniel Reyes,Business Analysis,2026-12-15,6,A
+EMP-036,Karen Tolentino,Patricia Lim,Business Analysis,2026-12-16,1,D
+EMP-036,Karen Tolentino,Patricia Lim,Business Analysis,2026-12-16,2,D
+EMP-036,Karen Tolentino,Patricia Lim,Business Analysis,2026-12-16,3,B
+EMP-036,Karen Tolentino,Patricia Lim,Business Analysis,2026-12-16,4,D
+EMP-036,Karen Tolentino,Patricia Lim,Business Analysis,2026-12-16,5,C
+EMP-036,Karen Tolentino,Patricia Lim,Business Analysis,2026-12-16,6,A
+EMP-037,Lawrence Miranda,Rafael Santos,Engineering & Data,2026-12-17,1,B
+EMP-037,Lawrence Miranda,Rafael Santos,Engineering & Data,2026-12-17,2,A
+EMP-037,Lawrence Miranda,Rafael Santos,Engineering & Data,2026-12-17,3,C
+EMP-037,Lawrence Miranda,Rafael Santos,Engineering & Data,2026-12-17,4,D
+EMP-037,Lawrence Miranda,Rafael Santos,Engineering & Data,2026-12-17,5,A
+EMP-037,Lawrence Miranda,Rafael Santos,Engineering & Data,2026-12-17,6,B
+EMP-038,Mae Alcantara,Rafael Santos,Engineering & Data,2026-12-18,1,B
+EMP-038,Mae Alcantara,Rafael Santos,Engineering & Data,2026-12-18,2,C
+EMP-038,Mae Alcantara,Rafael Santos,Engineering & Data,2026-12-18,3,C
+EMP-038,Mae Alcantara,Rafael Santos,Engineering & Data,2026-12-18,4,D
+EMP-038,Mae Alcantara,Rafael Santos,Engineering & Data,2026-12-18,5,B
+EMP-038,Mae Alcantara,Rafael Santos,Engineering & Data,2026-12-18,6,B
+EMP-039,Noel Dimaculangan,Rafael Santos,Engineering & Data,2026-12-19,1,A
+EMP-039,Noel Dimaculangan,Rafael Santos,Engineering & Data,2026-12-19,2,D
+EMP-039,Noel Dimaculangan,Rafael Santos,Engineering & Data,2026-12-19,3,D
+EMP-039,Noel Dimaculangan,Rafael Santos,Engineering & Data,2026-12-19,4,C
+EMP-039,Noel Dimaculangan,Rafael Santos,Engineering & Data,2026-12-19,5,D
+EMP-039,Noel Dimaculangan,Rafael Santos,Engineering & Data,2026-12-19,6,A
+EMP-040,Olivia Santos,Patricia Lim,Engineering & Data,2026-12-20,1,A
+EMP-040,Olivia Santos,Patricia Lim,Engineering & Data,2026-12-20,2,C
+EMP-040,Olivia Santos,Patricia Lim,Engineering & Data,2026-12-20,3,A
+EMP-040,Olivia Santos,Patricia Lim,Engineering & Data,2026-12-20,4,C
+EMP-040,Olivia Santos,Patricia Lim,Engineering & Data,2026-12-20,5,B
+EMP-040,Olivia Santos,Patricia Lim,Engineering & Data,2026-12-20,6,C
+EMP-041,Patrick Evangelista,Rafael Santos,Engineering & Data,2026-11-23,1,A
+EMP-041,Patrick Evangelista,Rafael Santos,Engineering & Data,2026-11-23,2,A
+EMP-041,Patrick Evangelista,Rafael Santos,Engineering & Data,2026-11-23,3,B
+EMP-041,Patrick Evangelista,Rafael Santos,Engineering & Data,2026-11-23,4,A
+EMP-041,Patrick Evangelista,Rafael Santos,Engineering & Data,2026-11-23,5,B
+EMP-041,Patrick Evangelista,Rafael Santos,Engineering & Data,2026-11-23,6,C
+EMP-042,Queenie Marquez,Daniel Reyes,Operations & Automation,2026-11-24,1,A
+EMP-042,Queenie Marquez,Daniel Reyes,Operations & Automation,2026-11-24,2,D
+EMP-042,Queenie Marquez,Daniel Reyes,Operations & Automation,2026-11-24,3,D
+EMP-042,Queenie Marquez,Daniel Reyes,Operations & Automation,2026-11-24,4,B
+EMP-042,Queenie Marquez,Daniel Reyes,Operations & Automation,2026-11-24,5,B
+EMP-042,Queenie Marquez,Daniel Reyes,Operations & Automation,2026-11-24,6,A
+EMP-043,Roderick Manalo,Rafael Santos,Operations & Automation,2026-11-25,1,C
+EMP-043,Roderick Manalo,Rafael Santos,Operations & Automation,2026-11-25,2,D
+EMP-043,Roderick Manalo,Rafael Santos,Operations & Automation,2026-11-25,3,D
+EMP-043,Roderick Manalo,Rafael Santos,Operations & Automation,2026-11-25,4,A
+EMP-043,Roderick Manalo,Rafael Santos,Operations & Automation,2026-11-25,5,C
+EMP-043,Roderick Manalo,Rafael Santos,Operations & Automation,2026-11-25,6,A
+EMP-044,Stephanie Reyes,Patricia Lim,Operations & Automation,2026-11-26,1,B
+EMP-044,Stephanie Reyes,Patricia Lim,Operations & Automation,2026-11-26,2,D
+EMP-044,Stephanie Reyes,Patricia Lim,Operations & Automation,2026-11-26,3,D
+EMP-044,Stephanie Reyes,Patricia Lim,Operations & Automation,2026-11-26,4,D
+EMP-044,Stephanie Reyes,Patricia Lim,Operations & Automation,2026-11-26,5,A
+EMP-044,Stephanie Reyes,Patricia Lim,Operations & Automation,2026-11-26,6,B
+EMP-045,Theodore Lim,Patricia Lim,Product & Strategy,2026-11-27,1,D
+EMP-045,Theodore Lim,Patricia Lim,Product & Strategy,2026-11-27,2,B
+EMP-045,Theodore Lim,Patricia Lim,Product & Strategy,2026-11-27,3,A
+EMP-045,Theodore Lim,Patricia Lim,Product & Strategy,2026-11-27,4,C
+EMP-045,Theodore Lim,Patricia Lim,Product & Strategy,2026-11-27,5,A
+EMP-045,Theodore Lim,Patricia Lim,Product & Strategy,2026-11-27,6,D
+EMP-046,Ursula Velasco,Daniel Reyes,Product & Strategy,2026-11-28,1,A
+EMP-046,Ursula Velasco,Daniel Reyes,Product & Strategy,2026-11-28,2,D
+EMP-046,Ursula Velasco,Daniel Reyes,Product & Strategy,2026-11-28,3,C
+EMP-046,Ursula Velasco,Daniel Reyes,Product & Strategy,2026-11-28,4,C
+EMP-046,Ursula Velasco,Daniel Reyes,Product & Strategy,2026-11-28,5,D
+EMP-046,Ursula Velasco,Daniel Reyes,Product & Strategy,2026-11-28,6,C
+EMP-047,Vincent De Leon,Daniel Reyes,Business Analysis,2026-11-29,1,A
+EMP-047,Vincent De Leon,Daniel Reyes,Business Analysis,2026-11-29,2,C
+EMP-047,Vincent De Leon,Daniel Reyes,Business Analysis,2026-11-29,3,B
+EMP-047,Vincent De Leon,Daniel Reyes,Business Analysis,2026-11-29,4,A
+EMP-047,Vincent De Leon,Daniel Reyes,Business Analysis,2026-11-29,5,D
+EMP-047,Vincent De Leon,Daniel Reyes,Business Analysis,2026-11-29,6,C
+EMP-048,Wendy Macapagal,Patricia Lim,Business Analysis,2026-11-30,1,A
+EMP-048,Wendy Macapagal,Patricia Lim,Business Analysis,2026-11-30,2,C
+EMP-048,Wendy Macapagal,Patricia Lim,Business Analysis,2026-11-30,3,D
+EMP-048,Wendy Macapagal,Patricia Lim,Business Analysis,2026-11-30,4,C
+EMP-048,Wendy Macapagal,Patricia Lim,Business Analysis,2026-11-30,5,D
+EMP-048,Wendy Macapagal,Patricia Lim,Business Analysis,2026-11-30,6,D
+EMP-049,Xavier Cruz,Rafael Santos,Engineering & Data,2026-12-01,1,B
+EMP-049,Xavier Cruz,Rafael Santos,Engineering & Data,2026-12-01,2,D
+EMP-049,Xavier Cruz,Rafael Santos,Engineering & Data,2026-12-01,3,C
+EMP-049,Xavier Cruz,Rafael Santos,Engineering & Data,2026-12-01,4,C
+EMP-049,Xavier Cruz,Rafael Santos,Engineering & Data,2026-12-01,5,B
+EMP-049,Xavier Cruz,Rafael Santos,Engineering & Data,2026-12-01,6,C
+EMP-050,Yvette Gonzales,Rafael Santos,Engineering & Data,2026-12-02,1,A
+EMP-050,Yvette Gonzales,Rafael Santos,Engineering & Data,2026-12-02,2,A
+EMP-050,Yvette Gonzales,Rafael Santos,Engineering & Data,2026-12-02,3,D
+EMP-050,Yvette Gonzales,Rafael Santos,Engineering & Data,2026-12-02,4,A
+EMP-050,Yvette Gonzales,Rafael Santos,Engineering & Data,2026-12-02,5,C
+EMP-050,Yvette Gonzales,Rafael Santos,Engineering & Data,2026-12-02,6,B
+EMP-051,Zachary Ramos,Rafael Santos,Engineering & Data,2026-12-03,1,A
+EMP-051,Zachary Ramos,Rafael Santos,Engineering & Data,2026-12-03,2,D
+EMP-051,Zachary Ramos,Rafael Santos,Engineering & Data,2026-12-03,3,D
+EMP-051,Zachary Ramos,Rafael Santos,Engineering & Data,2026-12-03,4,C
+EMP-051,Zachary Ramos,Rafael Santos,Engineering & Data,2026-12-03,5,C
+EMP-051,Zachary Ramos,Rafael Santos,Engineering & Data,2026-12-03,6,C
+EMP-052,Abigail Mendoza,Patricia Lim,Engineering & Data,2026-12-04,1,D
+EMP-052,Abigail Mendoza,Patricia Lim,Engineering & Data,2026-12-04,2,B
+EMP-052,Abigail Mendoza,Patricia Lim,Engineering & Data,2026-12-04,3,C
+EMP-052,Abigail Mendoza,Patricia Lim,Engineering & Data,2026-12-04,4,A
+EMP-052,Abigail Mendoza,Patricia Lim,Engineering & Data,2026-12-04,5,B
+EMP-052,Abigail Mendoza,Patricia Lim,Engineering & Data,2026-12-04,6,B
+EMP-053,Bryan Bautista,Rafael Santos,Engineering & Data,2026-12-05,1,D
+EMP-053,Bryan Bautista,Rafael Santos,Engineering & Data,2026-12-05,2,A
+EMP-053,Bryan Bautista,Rafael Santos,Engineering & Data,2026-12-05,3,A
+EMP-053,Bryan Bautista,Rafael Santos,Engineering & Data,2026-12-05,4,A
+EMP-053,Bryan Bautista,Rafael Santos,Engineering & Data,2026-12-05,5,D
+EMP-053,Bryan Bautista,Rafael Santos,Engineering & Data,2026-12-05,6,A
+EMP-054,Celine Aquino,Daniel Reyes,Operations & Automation,2026-12-06,1,B
+EMP-054,Celine Aquino,Daniel Reyes,Operations & Automation,2026-12-06,2,B
+EMP-054,Celine Aquino,Daniel Reyes,Operations & Automation,2026-12-06,3,C
+EMP-054,Celine Aquino,Daniel Reyes,Operations & Automation,2026-12-06,4,B
+EMP-054,Celine Aquino,Daniel Reyes,Operations & Automation,2026-12-06,5,C
+EMP-054,Celine Aquino,Daniel Reyes,Operations & Automation,2026-12-06,6,C
+EMP-055,Dominic Rivera,Rafael Santos,Operations & Automation,2026-12-07,1,C
+EMP-055,Dominic Rivera,Rafael Santos,Operations & Automation,2026-12-07,2,B
+EMP-055,Dominic Rivera,Rafael Santos,Operations & Automation,2026-12-07,3,D
+EMP-055,Dominic Rivera,Rafael Santos,Operations & Automation,2026-12-07,4,B
+EMP-055,Dominic Rivera,Rafael Santos,Operations & Automation,2026-12-07,5,D
+EMP-055,Dominic Rivera,Rafael Santos,Operations & Automation,2026-12-07,6,C
+EMP-056,Erica Flores,Patricia Lim,Operations & Automation,2026-12-08,1,D
+EMP-056,Erica Flores,Patricia Lim,Operations & Automation,2026-12-08,2,A
+EMP-056,Erica Flores,Patricia Lim,Operations & Automation,2026-12-08,3,C
+EMP-056,Erica Flores,Patricia Lim,Operations & Automation,2026-12-08,4,A
+EMP-056,Erica Flores,Patricia Lim,Operations & Automation,2026-12-08,5,D
+EMP-056,Erica Flores,Patricia Lim,Operations & Automation,2026-12-08,6,C
+EMP-057,Felix Torres,Patricia Lim,Product & Strategy,2026-12-09,1,B
+EMP-057,Felix Torres,Patricia Lim,Product & Strategy,2026-12-09,2,B
+EMP-057,Felix Torres,Patricia Lim,Product & Strategy,2026-12-09,3,A
+EMP-057,Felix Torres,Patricia Lim,Product & Strategy,2026-12-09,4,B
+EMP-057,Felix Torres,Patricia Lim,Product & Strategy,2026-12-09,5,D
+EMP-057,Felix Torres,Patricia Lim,Product & Strategy,2026-12-09,6,D
+EMP-058,Giselle Villanueva,Daniel Reyes,Product & Strategy,2026-12-10,1,C
+EMP-058,Giselle Villanueva,Daniel Reyes,Product & Strategy,2026-12-10,2,C
+EMP-058,Giselle Villanueva,Daniel Reyes,Product & Strategy,2026-12-10,3,A
+EMP-058,Giselle Villanueva,Daniel Reyes,Product & Strategy,2026-12-10,4,C
+EMP-058,Giselle Villanueva,Daniel Reyes,Product & Strategy,2026-12-10,5,A
+EMP-058,Giselle Villanueva,Daniel Reyes,Product & Strategy,2026-12-10,6,C
+EMP-059,Harold Navarro,Daniel Reyes,Business Analysis,2026-12-11,1,B
+EMP-059,Harold Navarro,Daniel Reyes,Business Analysis,2026-12-11,2,C
+EMP-059,Harold Navarro,Daniel Reyes,Business Analysis,2026-12-11,3,D
+EMP-059,Harold Navarro,Daniel Reyes,Business Analysis,2026-12-11,4,D
+EMP-059,Harold Navarro,Daniel Reyes,Business Analysis,2026-12-11,5,C
+EMP-059,Harold Navarro,Daniel Reyes,Business Analysis,2026-12-11,6,D
+EMP-060,Ivana Castillo,Patricia Lim,Business Analysis,2026-12-12,1,D
+EMP-060,Ivana Castillo,Patricia Lim,Business Analysis,2026-12-12,2,C
+EMP-060,Ivana Castillo,Patricia Lim,Business Analysis,2026-12-12,3,C
+EMP-060,Ivana Castillo,Patricia Lim,Business Analysis,2026-12-12,4,B
+EMP-060,Ivana Castillo,Patricia Lim,Business Analysis,2026-12-12,5,C
+EMP-060,Ivana Castillo,Patricia Lim,Business Analysis,2026-12-12,6,B
+EMP-061,Julian Soriano,Rafael Santos,Engineering & Data,2026-12-13,1,D
+EMP-061,Julian Soriano,Rafael Santos,Engineering & Data,2026-12-13,2,A
+EMP-061,Julian Soriano,Rafael Santos,Engineering & Data,2026-12-13,3,B
+EMP-061,Julian Soriano,Rafael Santos,Engineering & Data,2026-12-13,4,D
+EMP-061,Julian Soriano,Rafael Santos,Engineering & Data,2026-12-13,5,C
+EMP-061,Julian Soriano,Rafael Santos,Engineering & Data,2026-12-13,6,A
+EMP-062,Kristine Mercado,Rafael Santos,Engineering & Data,2026-12-14,1,D
+EMP-062,Kristine Mercado,Rafael Santos,Engineering & Data,2026-12-14,2,B
+EMP-062,Kristine Mercado,Rafael Santos,Engineering & Data,2026-12-14,3,B
+EMP-062,Kristine Mercado,Rafael Santos,Engineering & Data,2026-12-14,4,D
+EMP-062,Kristine Mercado,Rafael Santos,Engineering & Data,2026-12-14,5,C
+EMP-062,Kristine Mercado,Rafael Santos,Engineering & Data,2026-12-14,6,B
+EMP-063,Leonard Salazar,Rafael Santos,Engineering & Data,2026-12-15,1,C
+EMP-063,Leonard Salazar,Rafael Santos,Engineering & Data,2026-12-15,2,D
+EMP-063,Leonard Salazar,Rafael Santos,Engineering & Data,2026-12-15,3,B
+EMP-063,Leonard Salazar,Rafael Santos,Engineering & Data,2026-12-15,4,D
+EMP-063,Leonard Salazar,Rafael Santos,Engineering & Data,2026-12-15,5,A
+EMP-063,Leonard Salazar,Rafael Santos,Engineering & Data,2026-12-15,6,C
+EMP-064,Michelle Robles,Patricia Lim,Engineering & Data,2026-12-16,1,A
+EMP-064,Michelle Robles,Patricia Lim,Engineering & Data,2026-12-16,2,C
+EMP-064,Michelle Robles,Patricia Lim,Engineering & Data,2026-12-16,3,D
+EMP-064,Michelle Robles,Patricia Lim,Engineering & Data,2026-12-16,4,C
+EMP-064,Michelle Robles,Patricia Lim,Engineering & Data,2026-12-16,5,D
+EMP-064,Michelle Robles,Patricia Lim,Engineering & Data,2026-12-16,6,B
+EMP-065,Nathaniel Ocampo,Rafael Santos,Engineering & Data,2026-12-17,1,D
+EMP-065,Nathaniel Ocampo,Rafael Santos,Engineering & Data,2026-12-17,2,D
+EMP-065,Nathaniel Ocampo,Rafael Santos,Engineering & Data,2026-12-17,3,D
+EMP-065,Nathaniel Ocampo,Rafael Santos,Engineering & Data,2026-12-17,4,B
+EMP-065,Nathaniel Ocampo,Rafael Santos,Engineering & Data,2026-12-17,5,A
+EMP-065,Nathaniel Ocampo,Rafael Santos,Engineering & Data,2026-12-17,6,D
+EMP-066,Paige Valencia,Daniel Reyes,Operations & Automation,2026-12-18,1,D
+EMP-066,Paige Valencia,Daniel Reyes,Operations & Automation,2026-12-18,2,D
+EMP-066,Paige Valencia,Daniel Reyes,Operations & Automation,2026-12-18,3,D
+EMP-066,Paige Valencia,Daniel Reyes,Operations & Automation,2026-12-18,4,C
+EMP-066,Paige Valencia,Daniel Reyes,Operations & Automation,2026-12-18,5,B
+EMP-066,Paige Valencia,Daniel Reyes,Operations & Automation,2026-12-18,6,A
+EMP-067,Quentin Estrada,Rafael Santos,Operations & Automation,2026-12-19,1,B
+EMP-067,Quentin Estrada,Rafael Santos,Operations & Automation,2026-12-19,2,D
+EMP-067,Quentin Estrada,Rafael Santos,Operations & Automation,2026-12-19,3,C
+EMP-067,Quentin Estrada,Rafael Santos,Operations & Automation,2026-12-19,4,C
+EMP-067,Quentin Estrada,Rafael Santos,Operations & Automation,2026-12-19,5,C
+EMP-067,Quentin Estrada,Rafael Santos,Operations & Automation,2026-12-19,6,B
+EMP-068,Rachel Herrera,Patricia Lim,Operations & Automation,2026-12-20,1,B
+EMP-068,Rachel Herrera,Patricia Lim,Operations & Automation,2026-12-20,2,B
+EMP-068,Rachel Herrera,Patricia Lim,Operations & Automation,2026-12-20,3,B
+EMP-068,Rachel Herrera,Patricia Lim,Operations & Automation,2026-12-20,4,A
+EMP-068,Rachel Herrera,Patricia Lim,Operations & Automation,2026-12-20,5,A
+EMP-068,Rachel Herrera,Patricia Lim,Operations & Automation,2026-12-20,6,D
+EMP-069,Samuel Guzman,Patricia Lim,Product & Strategy,2026-11-23,1,D
+EMP-069,Samuel Guzman,Patricia Lim,Product & Strategy,2026-11-23,2,C
+EMP-069,Samuel Guzman,Patricia Lim,Product & Strategy,2026-11-23,3,C
+EMP-069,Samuel Guzman,Patricia Lim,Product & Strategy,2026-11-23,4,A
+EMP-069,Samuel Guzman,Patricia Lim,Product & Strategy,2026-11-23,5,D
+EMP-069,Samuel Guzman,Patricia Lim,Product & Strategy,2026-11-23,6,A
+EMP-070,Teresa Aguilar,Daniel Reyes,Product & Strategy,2026-11-24,1,C
+EMP-070,Teresa Aguilar,Daniel Reyes,Product & Strategy,2026-11-24,2,B
+EMP-070,Teresa Aguilar,Daniel Reyes,Product & Strategy,2026-11-24,3,A
+EMP-070,Teresa Aguilar,Daniel Reyes,Product & Strategy,2026-11-24,4,A
+EMP-070,Teresa Aguilar,Daniel Reyes,Product & Strategy,2026-11-24,5,B
+EMP-070,Teresa Aguilar,Daniel Reyes,Product & Strategy,2026-11-24,6,B
+EMP-071,Jerome Villanueva,Kevin Ong,Product & Strategy,2026-09-02,1,B
+EMP-071,Jerome Villanueva,Kevin Ong,Product & Strategy,2026-09-02,2,D
+EMP-071,Jerome Villanueva,Kevin Ong,Product & Strategy,2026-09-02,3,C
+EMP-071,Jerome Villanueva,Kevin Ong,Product & Strategy,2026-09-02,4,D
+EMP-071,Jerome Villanueva,Kevin Ong,Product & Strategy,2026-09-02,5,B
+EMP-071,Jerome Villanueva,Kevin Ong,Product & Strategy,2026-09-02,6,A
+EMP-072,Gabriel Torres,Hannah Torres,Operations & Automation,2026-06-20,1,D
+EMP-072,Gabriel Torres,Hannah Torres,Operations & Automation,2026-06-20,2,B
+EMP-072,Gabriel Torres,Hannah Torres,Operations & Automation,2026-06-20,3,C
+EMP-072,Gabriel Torres,Hannah Torres,Operations & Automation,2026-06-20,4,A
+EMP-072,Gabriel Torres,Hannah Torres,Operations & Automation,2026-06-20,5,C
+EMP-072,Gabriel Torres,Hannah Torres,Operations & Automation,2026-06-20,6,A
+EMP-073,Jerome Aquino,Rafael Mendoza,Business Analysis,2026-08-07,1,C
+EMP-073,Jerome Aquino,Rafael Mendoza,Business Analysis,2026-08-07,2,B
+EMP-073,Jerome Aquino,Rafael Mendoza,Business Analysis,2026-08-07,3,A
+EMP-073,Jerome Aquino,Rafael Mendoza,Business Analysis,2026-08-07,4,B
+EMP-073,Jerome Aquino,Rafael Mendoza,Business Analysis,2026-08-07,5,B
+EMP-073,Jerome Aquino,Rafael Mendoza,Business Analysis,2026-08-07,6,A
+EMP-074,Patricia Sy,Elena Cruz,Engineering & Data,2026-07-13,1,B
+EMP-074,Patricia Sy,Elena Cruz,Engineering & Data,2026-07-13,2,B
+EMP-074,Patricia Sy,Elena Cruz,Engineering & Data,2026-07-13,3,C
+EMP-074,Patricia Sy,Elena Cruz,Engineering & Data,2026-07-13,4,A
+EMP-074,Patricia Sy,Elena Cruz,Engineering & Data,2026-07-13,5,D
+EMP-074,Patricia Sy,Elena Cruz,Engineering & Data,2026-07-13,6,B
+EMP-075,Vincent Reyes,Hannah Torres,Business Analysis,2026-08-05,1,B
+EMP-075,Vincent Reyes,Hannah Torres,Business Analysis,2026-08-05,2,B
+EMP-075,Vincent Reyes,Hannah Torres,Business Analysis,2026-08-05,3,C
+EMP-075,Vincent Reyes,Hannah Torres,Business Analysis,2026-08-05,4,D
+EMP-075,Vincent Reyes,Hannah Torres,Business Analysis,2026-08-05,5,C
+EMP-075,Vincent Reyes,Hannah Torres,Business Analysis,2026-08-05,6,D
+EMP-076,Adrian Rivera,Marco Reyes,Business Analysis,2026-09-08,1,B
+EMP-076,Adrian Rivera,Marco Reyes,Business Analysis,2026-09-08,2,B
+EMP-076,Adrian Rivera,Marco Reyes,Business Analysis,2026-09-08,3,A
+EMP-076,Adrian Rivera,Marco Reyes,Business Analysis,2026-09-08,4,B
+EMP-076,Adrian Rivera,Marco Reyes,Business Analysis,2026-09-08,5,C
+EMP-076,Adrian Rivera,Marco Reyes,Business Analysis,2026-09-08,6,D
+EMP-077,Marco Torres,Clarissa Tan,Engineering & Data,2026-06-18,1,B
+EMP-077,Marco Torres,Clarissa Tan,Engineering & Data,2026-06-18,2,A
+EMP-077,Marco Torres,Clarissa Tan,Engineering & Data,2026-06-18,3,D
+EMP-077,Marco Torres,Clarissa Tan,Engineering & Data,2026-06-18,4,A
+EMP-077,Marco Torres,Clarissa Tan,Engineering & Data,2026-06-18,5,B
+EMP-077,Marco Torres,Clarissa Tan,Engineering & Data,2026-06-18,6,A
+EMP-078,Hannah Flores,Rafael Mendoza,Product & Strategy,2026-09-07,1,D
+EMP-078,Hannah Flores,Rafael Mendoza,Product & Strategy,2026-09-07,2,C
+EMP-078,Hannah Flores,Rafael Mendoza,Product & Strategy,2026-09-07,3,C
+EMP-078,Hannah Flores,Rafael Mendoza,Product & Strategy,2026-09-07,4,B
+EMP-078,Hannah Flores,Rafael Mendoza,Product & Strategy,2026-09-07,5,B
+EMP-078,Hannah Flores,Rafael Mendoza,Product & Strategy,2026-09-07,6,B
+EMP-079,Jillian Santos,Gabriel Navarro,Business Analysis,2026-08-29,1,C
+EMP-079,Jillian Santos,Gabriel Navarro,Business Analysis,2026-08-29,2,D
+EMP-079,Jillian Santos,Gabriel Navarro,Business Analysis,2026-08-29,3,D
+EMP-079,Jillian Santos,Gabriel Navarro,Business Analysis,2026-08-29,4,B
+EMP-079,Jillian Santos,Gabriel Navarro,Business Analysis,2026-08-29,5,C
+EMP-079,Jillian Santos,Gabriel Navarro,Business Analysis,2026-08-29,6,D
+EMP-080,Nathan Tan,Elena Cruz,Business Analysis,2026-06-22,1,C
+EMP-080,Nathan Tan,Elena Cruz,Business Analysis,2026-06-22,2,D
+EMP-080,Nathan Tan,Elena Cruz,Business Analysis,2026-06-22,3,D
+EMP-080,Nathan Tan,Elena Cruz,Business Analysis,2026-06-22,4,B
+EMP-080,Nathan Tan,Elena Cruz,Business Analysis,2026-06-22,5,D
+EMP-080,Nathan Tan,Elena Cruz,Business Analysis,2026-06-22,6,C
+EMP-081,Patricia Aquino,Kevin Ong,Operations & Automation,2026-08-25,1,C
+EMP-081,Patricia Aquino,Kevin Ong,Operations & Automation,2026-08-25,2,A
+EMP-081,Patricia Aquino,Kevin Ong,Operations & Automation,2026-08-25,3,B
+EMP-081,Patricia Aquino,Kevin Ong,Operations & Automation,2026-08-25,4,B
+EMP-081,Patricia Aquino,Kevin Ong,Operations & Automation,2026-08-25,5,C
+EMP-081,Patricia Aquino,Kevin Ong,Operations & Automation,2026-08-25,6,B
+EMP-082,Jillian Mendoza,Kevin Ong,Business Analysis,2026-06-21,1,D
+EMP-082,Jillian Mendoza,Kevin Ong,Business Analysis,2026-06-21,2,C
+EMP-082,Jillian Mendoza,Kevin Ong,Business Analysis,2026-06-21,3,A
+EMP-082,Jillian Mendoza,Kevin Ong,Business Analysis,2026-06-21,4,C
+EMP-082,Jillian Mendoza,Kevin Ong,Business Analysis,2026-06-21,5,C
+EMP-082,Jillian Mendoza,Kevin Ong,Business Analysis,2026-06-21,6,A
+EMP-083,Ramon Dela Cruz,Rafael Mendoza,Business Analysis,2026-06-09,1,D
+EMP-083,Ramon Dela Cruz,Rafael Mendoza,Business Analysis,2026-06-09,2,B
+EMP-083,Ramon Dela Cruz,Rafael Mendoza,Business Analysis,2026-06-09,3,A
+EMP-083,Ramon Dela Cruz,Rafael Mendoza,Business Analysis,2026-06-09,4,A
+EMP-083,Ramon Dela Cruz,Rafael Mendoza,Business Analysis,2026-06-09,5,C
+EMP-083,Ramon Dela Cruz,Rafael Mendoza,Business Analysis,2026-06-09,6,A
+EMP-084,Ramon Castro,Gabriel Navarro,Operations & Automation,2026-06-19,1,A
+EMP-084,Ramon Castro,Gabriel Navarro,Operations & Automation,2026-06-19,2,A
+EMP-084,Ramon Castro,Gabriel Navarro,Operations & Automation,2026-06-19,3,B
+EMP-084,Ramon Castro,Gabriel Navarro,Operations & Automation,2026-06-19,4,C
+EMP-084,Ramon Castro,Gabriel Navarro,Operations & Automation,2026-06-19,5,D
+EMP-084,Ramon Castro,Gabriel Navarro,Operations & Automation,2026-06-19,6,A
+EMP-085,Jillian Castro,Bianca Villanueva,Product & Strategy,2026-09-13,1,A
+EMP-085,Jillian Castro,Bianca Villanueva,Product & Strategy,2026-09-13,2,A
+EMP-085,Jillian Castro,Bianca Villanueva,Product & Strategy,2026-09-13,3,B
+EMP-085,Jillian Castro,Bianca Villanueva,Product & Strategy,2026-09-13,4,B
+EMP-085,Jillian Castro,Bianca Villanueva,Product & Strategy,2026-09-13,5,B
+EMP-085,Jillian Castro,Bianca Villanueva,Product & Strategy,2026-09-13,6,C
+EMP-086,Frances Cruz,David Santos,Operations & Automation,2026-06-14,1,D
+EMP-086,Frances Cruz,David Santos,Operations & Automation,2026-06-14,2,B
+EMP-086,Frances Cruz,David Santos,Operations & Automation,2026-06-14,3,B
+EMP-086,Frances Cruz,David Santos,Operations & Automation,2026-06-14,4,A
+EMP-086,Frances Cruz,David Santos,Operations & Automation,2026-06-14,5,D
+EMP-086,Frances Cruz,David Santos,Operations & Automation,2026-06-14,6,D
+EMP-087,Alden Ramos,Elena Cruz,Business Analysis,2026-07-01,1,C
+EMP-087,Alden Ramos,Elena Cruz,Business Analysis,2026-07-01,2,D
+EMP-087,Alden Ramos,Elena Cruz,Business Analysis,2026-07-01,3,B
+EMP-087,Alden Ramos,Elena Cruz,Business Analysis,2026-07-01,4,D
+EMP-087,Alden Ramos,Elena Cruz,Business Analysis,2026-07-01,5,A
+EMP-087,Alden Ramos,Elena Cruz,Business Analysis,2026-07-01,6,D
+EMP-088,Joshua Lim,David Santos,Engineering & Data,2026-08-15,1,A
+EMP-088,Joshua Lim,David Santos,Engineering & Data,2026-08-15,2,C
+EMP-088,Joshua Lim,David Santos,Engineering & Data,2026-08-15,3,A
+EMP-088,Joshua Lim,David Santos,Engineering & Data,2026-08-15,4,D
+EMP-088,Joshua Lim,David Santos,Engineering & Data,2026-08-15,5,B
+EMP-088,Joshua Lim,David Santos,Engineering & Data,2026-08-15,6,B
+EMP-089,Vincent Garcia,Gabriel Navarro,Operations & Automation,2026-08-23,1,D
+EMP-089,Vincent Garcia,Gabriel Navarro,Operations & Automation,2026-08-23,2,A
+EMP-089,Vincent Garcia,Gabriel Navarro,Operations & Automation,2026-08-23,3,D
+EMP-089,Vincent Garcia,Gabriel Navarro,Operations & Automation,2026-08-23,4,A
+EMP-089,Vincent Garcia,Gabriel Navarro,Operations & Automation,2026-08-23,5,C
+EMP-089,Vincent Garcia,Gabriel Navarro,Operations & Automation,2026-08-23,6,A
+EMP-090,Janine Castro,Bianca Villanueva,Business Analysis,2026-09-24,1,B
+EMP-090,Janine Castro,Bianca Villanueva,Business Analysis,2026-09-24,2,B
+EMP-090,Janine Castro,Bianca Villanueva,Business Analysis,2026-09-24,3,A
+EMP-090,Janine Castro,Bianca Villanueva,Business Analysis,2026-09-24,4,A
+EMP-090,Janine Castro,Bianca Villanueva,Business Analysis,2026-09-24,5,C
+EMP-090,Janine Castro,Bianca Villanueva,Business Analysis,2026-09-24,6,C
+EMP-091,Rhea Chua,Patricia Lim,Operations & Automation,2026-09-02,1,D
+EMP-091,Rhea Chua,Patricia Lim,Operations & Automation,2026-09-02,2,B
+EMP-091,Rhea Chua,Patricia Lim,Operations & Automation,2026-09-02,3,D
+EMP-091,Rhea Chua,Patricia Lim,Operations & Automation,2026-09-02,4,B
+EMP-091,Rhea Chua,Patricia Lim,Operations & Automation,2026-09-02,5,C
+EMP-091,Rhea Chua,Patricia Lim,Operations & Automation,2026-09-02,6,C
+EMP-092,Danica Torres,Rafael Mendoza,Operations & Automation,2026-07-29,1,C
+EMP-092,Danica Torres,Rafael Mendoza,Operations & Automation,2026-07-29,2,A
+EMP-092,Danica Torres,Rafael Mendoza,Operations & Automation,2026-07-29,3,B
+EMP-092,Danica Torres,Rafael Mendoza,Operations & Automation,2026-07-29,4,D
+EMP-092,Danica Torres,Rafael Mendoza,Operations & Automation,2026-07-29,5,B
+EMP-092,Danica Torres,Rafael Mendoza,Operations & Automation,2026-07-29,6,B
+EMP-093,Sofia Santos,Patricia Lim,Business Analysis,2026-08-18,1,B
+EMP-093,Sofia Santos,Patricia Lim,Business Analysis,2026-08-18,2,A
+EMP-093,Sofia Santos,Patricia Lim,Business Analysis,2026-08-18,3,D
+EMP-093,Sofia Santos,Patricia Lim,Business Analysis,2026-08-18,4,C
+EMP-093,Sofia Santos,Patricia Lim,Business Analysis,2026-08-18,5,B
+EMP-093,Sofia Santos,Patricia Lim,Business Analysis,2026-08-18,6,A
+EMP-094,Frances Pangilinan,Rafael Mendoza,Product & Strategy,2026-08-19,1,D
+EMP-094,Frances Pangilinan,Rafael Mendoza,Product & Strategy,2026-08-19,2,C
+EMP-094,Frances Pangilinan,Rafael Mendoza,Product & Strategy,2026-08-19,3,B
+EMP-094,Frances Pangilinan,Rafael Mendoza,Product & Strategy,2026-08-19,4,B
+EMP-094,Frances Pangilinan,Rafael Mendoza,Product & Strategy,2026-08-19,5,C
+EMP-094,Frances Pangilinan,Rafael Mendoza,Product & Strategy,2026-08-19,6,D
+EMP-095,Ivan Dizon,Gabriel Navarro,Business Analysis,2026-06-09,1,C
+EMP-095,Ivan Dizon,Gabriel Navarro,Business Analysis,2026-06-09,2,D
+EMP-095,Ivan Dizon,Gabriel Navarro,Business Analysis,2026-06-09,3,A
+EMP-095,Ivan Dizon,Gabriel Navarro,Business Analysis,2026-06-09,4,D
+EMP-095,Ivan Dizon,Gabriel Navarro,Business Analysis,2026-06-09,5,C
+EMP-095,Ivan Dizon,Gabriel Navarro,Business Analysis,2026-06-09,6,C
+EMP-096,Alyssa Santos,Gabriel Navarro,Engineering & Data,2026-06-25,1,B
+EMP-096,Alyssa Santos,Gabriel Navarro,Engineering & Data,2026-06-25,2,C
+EMP-096,Alyssa Santos,Gabriel Navarro,Engineering & Data,2026-06-25,3,A
+EMP-096,Alyssa Santos,Gabriel Navarro,Engineering & Data,2026-06-25,4,D
+EMP-096,Alyssa Santos,Gabriel Navarro,Engineering & Data,2026-06-25,5,A
+EMP-096,Alyssa Santos,Gabriel Navarro,Engineering & Data,2026-06-25,6,C
+EMP-097,Bianca Rivera,Clarissa Tan,Operations & Automation,2026-06-11,1,A
+EMP-097,Bianca Rivera,Clarissa Tan,Operations & Automation,2026-06-11,2,B
+EMP-097,Bianca Rivera,Clarissa Tan,Operations & Automation,2026-06-11,3,D
+EMP-097,Bianca Rivera,Clarissa Tan,Operations & Automation,2026-06-11,4,D
+EMP-097,Bianca Rivera,Clarissa Tan,Operations & Automation,2026-06-11,5,B
+EMP-097,Bianca Rivera,Clarissa Tan,Operations & Automation,2026-06-11,6,A
+EMP-098,Alyssa Flores,Clarissa Tan,Operations & Automation,2026-08-08,1,B
+EMP-098,Alyssa Flores,Clarissa Tan,Operations & Automation,2026-08-08,2,B
+EMP-098,Alyssa Flores,Clarissa Tan,Operations & Automation,2026-08-08,3,C
+EMP-098,Alyssa Flores,Clarissa Tan,Operations & Automation,2026-08-08,4,D
+EMP-098,Alyssa Flores,Clarissa Tan,Operations & Automation,2026-08-08,5,D
+EMP-098,Alyssa Flores,Clarissa Tan,Operations & Automation,2026-08-08,6,D
+EMP-099,Tanya Castillo,David Santos,Product & Strategy,2026-08-18,1,A
+EMP-099,Tanya Castillo,David Santos,Product & Strategy,2026-08-18,2,A
+EMP-099,Tanya Castillo,David Santos,Product & Strategy,2026-08-18,3,B
+EMP-099,Tanya Castillo,David Santos,Product & Strategy,2026-08-18,4,C
+EMP-099,Tanya Castillo,David Santos,Product & Strategy,2026-08-18,5,A
+EMP-099,Tanya Castillo,David Santos,Product & Strategy,2026-08-18,6,D
+EMP-100,Camille Cruz,David Santos,Business Analysis,2026-09-24,1,D
+EMP-100,Camille Cruz,David Santos,Business Analysis,2026-09-24,2,A
+EMP-100,Camille Cruz,David Santos,Business Analysis,2026-09-24,3,A
+EMP-100,Camille Cruz,David Santos,Business Analysis,2026-09-24,4,C
+EMP-100,Camille Cruz,David Santos,Business Analysis,2026-09-24,5,D
+EMP-100,Camille Cruz,David Santos,Business Analysis,2026-09-24,6,C
+EMP-101,Celine Valdez,Kevin Ong,Business Analysis,2026-08-12,1,A
+EMP-101,Celine Valdez,Kevin Ong,Business Analysis,2026-08-12,2,C
+EMP-101,Celine Valdez,Kevin Ong,Business Analysis,2026-08-12,3,B
+EMP-101,Celine Valdez,Kevin Ong,Business Analysis,2026-08-12,4,B
+EMP-101,Celine Valdez,Kevin Ong,Business Analysis,2026-08-12,5,C
+EMP-101,Celine Valdez,Kevin Ong,Business Analysis,2026-08-12,6,A
+EMP-102,Janine Pangilinan,Kevin Ong,Operations & Automation,2026-06-15,1,A
+EMP-102,Janine Pangilinan,Kevin Ong,Operations & Automation,2026-06-15,2,B
+EMP-102,Janine Pangilinan,Kevin Ong,Operations & Automation,2026-06-15,3,B
+EMP-102,Janine Pangilinan,Kevin Ong,Operations & Automation,2026-06-15,4,A
+EMP-102,Janine Pangilinan,Kevin Ong,Operations & Automation,2026-06-15,5,A
+EMP-102,Janine Pangilinan,Kevin Ong,Operations & Automation,2026-06-15,6,D
+EMP-103,Celine Castro,Patricia Lim,Operations & Automation,2026-08-08,1,D
+EMP-103,Celine Castro,Patricia Lim,Operations & Automation,2026-08-08,2,B
+EMP-103,Celine Castro,Patricia Lim,Operations & Automation,2026-08-08,3,A
+EMP-103,Celine Castro,Patricia Lim,Operations & Automation,2026-08-08,4,B
+EMP-103,Celine Castro,Patricia Lim,Operations & Automation,2026-08-08,5,A
+EMP-103,Celine Castro,Patricia Lim,Operations & Automation,2026-08-08,6,D
+EMP-104,Danica Soriano,Bianca Villanueva,Operations & Automation,2026-08-07,1,B
+EMP-104,Danica Soriano,Bianca Villanueva,Operations & Automation,2026-08-07,2,A
+EMP-104,Danica Soriano,Bianca Villanueva,Operations & Automation,2026-08-07,3,C
+EMP-104,Danica Soriano,Bianca Villanueva,Operations & Automation,2026-08-07,4,B
+EMP-104,Danica Soriano,Bianca Villanueva,Operations & Automation,2026-08-07,5,C
+EMP-104,Danica Soriano,Bianca Villanueva,Operations & Automation,2026-08-07,6,B
+EMP-105,Adrian Chua,Rafael Mendoza,Product & Strategy,2026-07-16,1,B
+EMP-105,Adrian Chua,Rafael Mendoza,Product & Strategy,2026-07-16,2,B
+EMP-105,Adrian Chua,Rafael Mendoza,Product & Strategy,2026-07-16,3,D
+EMP-105,Adrian Chua,Rafael Mendoza,Product & Strategy,2026-07-16,4,C
+EMP-105,Adrian Chua,Rafael Mendoza,Product & Strategy,2026-07-16,5,C
+EMP-105,Adrian Chua,Rafael Mendoza,Product & Strategy,2026-07-16,6,A
+EMP-106,Danica Villanueva,Gabriel Navarro,Operations & Automation,2026-09-14,1,C
+EMP-106,Danica Villanueva,Gabriel Navarro,Operations & Automation,2026-09-14,2,B
+EMP-106,Danica Villanueva,Gabriel Navarro,Operations & Automation,2026-09-14,3,B
+EMP-106,Danica Villanueva,Gabriel Navarro,Operations & Automation,2026-09-14,4,C
+EMP-106,Danica Villanueva,Gabriel Navarro,Operations & Automation,2026-09-14,5,D
+EMP-106,Danica Villanueva,Gabriel Navarro,Operations & Automation,2026-09-14,6,A
+EMP-107,Andre Flores,Clarissa Tan,Business Analysis,2026-08-04,1,B
+EMP-107,Andre Flores,Clarissa Tan,Business Analysis,2026-08-04,2,D
+EMP-107,Andre Flores,Clarissa Tan,Business Analysis,2026-08-04,3,B
+EMP-107,Andre Flores,Clarissa Tan,Business Analysis,2026-08-04,4,A
+EMP-107,Andre Flores,Clarissa Tan,Business Analysis,2026-08-04,5,D
+EMP-107,Andre Flores,Clarissa Tan,Business Analysis,2026-08-04,6,A
+EMP-108,Alden Dizon,Kevin Ong,Operations & Automation,2026-06-21,1,D
+EMP-108,Alden Dizon,Kevin Ong,Operations & Automation,2026-06-21,2,D
+EMP-108,Alden Dizon,Kevin Ong,Operations & Automation,2026-06-21,3,D
+EMP-108,Alden Dizon,Kevin Ong,Operations & Automation,2026-06-21,4,D
+EMP-108,Alden Dizon,Kevin Ong,Operations & Automation,2026-06-21,5,A
+EMP-108,Alden Dizon,Kevin Ong,Operations & Automation,2026-06-21,6,C
+EMP-109,Miguel Bautista,Rafael Mendoza,Engineering & Data,2026-08-31,1,A
+EMP-109,Miguel Bautista,Rafael Mendoza,Engineering & Data,2026-08-31,2,D
+EMP-109,Miguel Bautista,Rafael Mendoza,Engineering & Data,2026-08-31,3,D
+EMP-109,Miguel Bautista,Rafael Mendoza,Engineering & Data,2026-08-31,4,A
+EMP-109,Miguel Bautista,Rafael Mendoza,Engineering & Data,2026-08-31,5,A
+EMP-109,Miguel Bautista,Rafael Mendoza,Engineering & Data,2026-08-31,6,D
+EMP-110,Alden Garcia,Rafael Mendoza,Operations & Automation,2026-08-31,1,B
+EMP-110,Alden Garcia,Rafael Mendoza,Operations & Automation,2026-08-31,2,C
+EMP-110,Alden Garcia,Rafael Mendoza,Operations & Automation,2026-08-31,3,A
+EMP-110,Alden Garcia,Rafael Mendoza,Operations & Automation,2026-08-31,4,A
+EMP-110,Alden Garcia,Rafael Mendoza,Operations & Automation,2026-08-31,5,B
+EMP-110,Alden Garcia,Rafael Mendoza,Operations & Automation,2026-08-31,6,A
+EMP-111,Nathan Ong,Marco Reyes,Operations & Automation,2026-06-19,1,C
+EMP-111,Nathan Ong,Marco Reyes,Operations & Automation,2026-06-19,2,B
+EMP-111,Nathan Ong,Marco Reyes,Operations & Automation,2026-06-19,3,B
+EMP-111,Nathan Ong,Marco Reyes,Operations & Automation,2026-06-19,4,A
+EMP-111,Nathan Ong,Marco Reyes,Operations & Automation,2026-06-19,5,C
+EMP-111,Nathan Ong,Marco Reyes,Operations & Automation,2026-06-19,6,B
+EMP-112,Janine Valdez,Elena Cruz,Engineering & Data,2026-08-23,1,C
+EMP-112,Janine Valdez,Elena Cruz,Engineering & Data,2026-08-23,2,B
+EMP-112,Janine Valdez,Elena Cruz,Engineering & Data,2026-08-23,3,C
+EMP-112,Janine Valdez,Elena Cruz,Engineering & Data,2026-08-23,4,A
+EMP-112,Janine Valdez,Elena Cruz,Engineering & Data,2026-08-23,5,D
+EMP-112,Janine Valdez,Elena Cruz,Engineering & Data,2026-08-23,6,B
+EMP-113,Carlo Ramos,Rafael Mendoza,Engineering & Data,2026-06-09,1,C
+EMP-113,Carlo Ramos,Rafael Mendoza,Engineering & Data,2026-06-09,2,B
+EMP-113,Carlo Ramos,Rafael Mendoza,Engineering & Data,2026-06-09,3,A
+EMP-113,Carlo Ramos,Rafael Mendoza,Engineering & Data,2026-06-09,4,B
+EMP-113,Carlo Ramos,Rafael Mendoza,Engineering & Data,2026-06-09,5,B
+EMP-113,Carlo Ramos,Rafael Mendoza,Engineering & Data,2026-06-09,6,A
+EMP-114,Carlo Castillo,Gabriel Navarro,Operations & Automation,2026-09-23,1,A
+EMP-114,Carlo Castillo,Gabriel Navarro,Operations & Automation,2026-09-23,2,A
+EMP-114,Carlo Castillo,Gabriel Navarro,Operations & Automation,2026-09-23,3,A
+EMP-114,Carlo Castillo,Gabriel Navarro,Operations & Automation,2026-09-23,4,D
+EMP-114,Carlo Castillo,Gabriel Navarro,Operations & Automation,2026-09-23,5,C
+EMP-114,Carlo Castillo,Gabriel Navarro,Operations & Automation,2026-09-23,6,C
+EMP-115,Gabriel Gonzales,Marco Reyes,Business Analysis,2026-07-12,1,D
+EMP-115,Gabriel Gonzales,Marco Reyes,Business Analysis,2026-07-12,2,C
+EMP-115,Gabriel Gonzales,Marco Reyes,Business Analysis,2026-07-12,3,A
+EMP-115,Gabriel Gonzales,Marco Reyes,Business Analysis,2026-07-12,4,A
+EMP-115,Gabriel Gonzales,Marco Reyes,Business Analysis,2026-07-12,5,C
+EMP-115,Gabriel Gonzales,Marco Reyes,Business Analysis,2026-07-12,6,C
+EMP-116,Katrina Rivera,Rafael Mendoza,Operations & Automation,2026-08-09,1,B
+EMP-116,Katrina Rivera,Rafael Mendoza,Operations & Automation,2026-08-09,2,D
+EMP-116,Katrina Rivera,Rafael Mendoza,Operations & Automation,2026-08-09,3,A
+EMP-116,Katrina Rivera,Rafael Mendoza,Operations & Automation,2026-08-09,4,B
+EMP-116,Katrina Rivera,Rafael Mendoza,Operations & Automation,2026-08-09,5,C
+EMP-116,Katrina Rivera,Rafael Mendoza,Operations & Automation,2026-08-09,6,B
+EMP-117,Rhea Aquino,Hannah Torres,Product & Strategy,2026-08-10,1,A
+EMP-117,Rhea Aquino,Hannah Torres,Product & Strategy,2026-08-10,2,D
+EMP-117,Rhea Aquino,Hannah Torres,Product & Strategy,2026-08-10,3,D
+EMP-117,Rhea Aquino,Hannah Torres,Product & Strategy,2026-08-10,4,A
+EMP-117,Rhea Aquino,Hannah Torres,Product & Strategy,2026-08-10,5,D
+EMP-117,Rhea Aquino,Hannah Torres,Product & Strategy,2026-08-10,6,B
+EMP-118,Joshua Villanueva,Marco Reyes,Business Analysis,2026-07-19,1,B
+EMP-118,Joshua Villanueva,Marco Reyes,Business Analysis,2026-07-19,2,A
+EMP-118,Joshua Villanueva,Marco Reyes,Business Analysis,2026-07-19,3,B
+EMP-118,Joshua Villanueva,Marco Reyes,Business Analysis,2026-07-19,4,C
+EMP-118,Joshua Villanueva,Marco Reyes,Business Analysis,2026-07-19,5,B
+EMP-118,Joshua Villanueva,Marco Reyes,Business Analysis,2026-07-19,6,C
+EMP-119,Patricia Ong,Patricia Lim,Product & Strategy,2026-09-13,1,C
+EMP-119,Patricia Ong,Patricia Lim,Product & Strategy,2026-09-13,2,D
+EMP-119,Patricia Ong,Patricia Lim,Product & Strategy,2026-09-13,3,B
+EMP-119,Patricia Ong,Patricia Lim,Product & Strategy,2026-09-13,4,A
+EMP-119,Patricia Ong,Patricia Lim,Product & Strategy,2026-09-13,5,C
+EMP-119,Patricia Ong,Patricia Lim,Product & Strategy,2026-09-13,6,C
+EMP-120,Nicole Santos,Hannah Torres,Engineering & Data,2026-06-03,1,B
+EMP-120,Nicole Santos,Hannah Torres,Engineering & Data,2026-06-03,2,B
+EMP-120,Nicole Santos,Hannah Torres,Engineering & Data,2026-06-03,3,B
+EMP-120,Nicole Santos,Hannah Torres,Engineering & Data,2026-06-03,4,C
+EMP-120,Nicole Santos,Hannah Torres,Engineering & Data,2026-06-03,5,D
+EMP-120,Nicole Santos,Hannah Torres,Engineering & Data,2026-06-03,6,A
+EMP-121,Frances Torres,Marco Reyes,Business Analysis,2026-08-22,1,B
+EMP-121,Frances Torres,Marco Reyes,Business Analysis,2026-08-22,2,D
+EMP-121,Frances Torres,Marco Reyes,Business Analysis,2026-08-22,3,A
+EMP-121,Frances Torres,Marco Reyes,Business Analysis,2026-08-22,4,A
+EMP-121,Frances Torres,Marco Reyes,Business Analysis,2026-08-22,5,D
+EMP-121,Frances Torres,Marco Reyes,Business Analysis,2026-08-22,6,D
+EMP-122,Andre Gonzales,Clarissa Tan,Operations & Automation,2026-06-05,1,A
+EMP-122,Andre Gonzales,Clarissa Tan,Operations & Automation,2026-06-05,2,C
+EMP-122,Andre Gonzales,Clarissa Tan,Operations & Automation,2026-06-05,3,C
+EMP-122,Andre Gonzales,Clarissa Tan,Operations & Automation,2026-06-05,4,C
+EMP-122,Andre Gonzales,Clarissa Tan,Operations & Automation,2026-06-05,5,B
+EMP-122,Andre Gonzales,Clarissa Tan,Operations & Automation,2026-06-05,6,C
+EMP-123,Ramon Pangilinan,Bianca Villanueva,Business Analysis,2026-07-18,1,A
+EMP-123,Ramon Pangilinan,Bianca Villanueva,Business Analysis,2026-07-18,2,A
+EMP-123,Ramon Pangilinan,Bianca Villanueva,Business Analysis,2026-07-18,3,D
+EMP-123,Ramon Pangilinan,Bianca Villanueva,Business Analysis,2026-07-18,4,C
+EMP-123,Ramon Pangilinan,Bianca Villanueva,Business Analysis,2026-07-18,5,B
+EMP-123,Ramon Pangilinan,Bianca Villanueva,Business Analysis,2026-07-18,6,B
+EMP-124,Bea Sy,Gabriel Navarro,Business Analysis,2026-07-09,1,C
+EMP-124,Bea Sy,Gabriel Navarro,Business Analysis,2026-07-09,2,B
+EMP-124,Bea Sy,Gabriel Navarro,Business Analysis,2026-07-09,3,D
+EMP-124,Bea Sy,Gabriel Navarro,Business Analysis,2026-07-09,4,A
+EMP-124,Bea Sy,Gabriel Navarro,Business Analysis,2026-07-09,5,A
+EMP-124,Bea Sy,Gabriel Navarro,Business Analysis,2026-07-09,6,A
+EMP-125,Vincent Dela Cruz,Marco Reyes,Engineering & Data,2026-08-29,1,A
+EMP-125,Vincent Dela Cruz,Marco Reyes,Engineering & Data,2026-08-29,2,C
+EMP-125,Vincent Dela Cruz,Marco Reyes,Engineering & Data,2026-08-29,3,D
+EMP-125,Vincent Dela Cruz,Marco Reyes,Engineering & Data,2026-08-29,4,C
+EMP-125,Vincent Dela Cruz,Marco Reyes,Engineering & Data,2026-08-29,5,C
+EMP-125,Vincent Dela Cruz,Marco Reyes,Engineering & Data,2026-08-29,6,B
+EMP-126,Rhea Magno,Hannah Torres,Business Analysis,2026-07-24,1,A
+EMP-126,Rhea Magno,Hannah Torres,Business Analysis,2026-07-24,2,C
+EMP-126,Rhea Magno,Hannah Torres,Business Analysis,2026-07-24,3,C
+EMP-126,Rhea Magno,Hannah Torres,Business Analysis,2026-07-24,4,B
+EMP-126,Rhea Magno,Hannah Torres,Business Analysis,2026-07-24,5,C
+EMP-126,Rhea Magno,Hannah Torres,Business Analysis,2026-07-24,6,A
+EMP-127,Jillian Castillo,Marco Reyes,Operations & Automation,2026-09-27,1,B
+EMP-127,Jillian Castillo,Marco Reyes,Operations & Automation,2026-09-27,2,C
+EMP-127,Jillian Castillo,Marco Reyes,Operations & Automation,2026-09-27,3,A
+EMP-127,Jillian Castillo,Marco Reyes,Operations & Automation,2026-09-27,4,B
+EMP-127,Jillian Castillo,Marco Reyes,Operations & Automation,2026-09-27,5,C
+EMP-127,Jillian Castillo,Marco Reyes,Operations & Automation,2026-09-27,6,C
+EMP-128,Jerome Lim,David Santos,Operations & Automation,2026-08-07,1,A
+EMP-128,Jerome Lim,David Santos,Operations & Automation,2026-08-07,2,C
+EMP-128,Jerome Lim,David Santos,Operations & Automation,2026-08-07,3,B
+EMP-128,Jerome Lim,David Santos,Operations & Automation,2026-08-07,4,B
+EMP-128,Jerome Lim,David Santos,Operations & Automation,2026-08-07,5,A
+EMP-128,Jerome Lim,David Santos,Operations & Automation,2026-08-07,6,A
+EMP-129,Frances Ramos,Hannah Torres,Engineering & Data,2026-08-08,1,C
+EMP-129,Frances Ramos,Hannah Torres,Engineering & Data,2026-08-08,2,D
+EMP-129,Frances Ramos,Hannah Torres,Engineering & Data,2026-08-08,3,C
+EMP-129,Frances Ramos,Hannah Torres,Engineering & Data,2026-08-08,4,D
+EMP-129,Frances Ramos,Hannah Torres,Engineering & Data,2026-08-08,5,C
+EMP-129,Frances Ramos,Hannah Torres,Engineering & Data,2026-08-08,6,D
+EMP-130,Daniel Sy,Patricia Lim,Engineering & Data,2026-06-02,1,B
+EMP-130,Daniel Sy,Patricia Lim,Engineering & Data,2026-06-02,2,D
+EMP-130,Daniel Sy,Patricia Lim,Engineering & Data,2026-06-02,3,B
+EMP-130,Daniel Sy,Patricia Lim,Engineering & Data,2026-06-02,4,D
+EMP-130,Daniel Sy,Patricia Lim,Engineering & Data,2026-06-02,5,B
+EMP-130,Daniel Sy,Patricia Lim,Engineering & Data,2026-06-02,6,B
+EMP-131,Andre Lim,Rafael Mendoza,Engineering & Data,2026-06-25,1,C
+EMP-131,Andre Lim,Rafael Mendoza,Engineering & Data,2026-06-25,2,D
+EMP-131,Andre Lim,Rafael Mendoza,Engineering & Data,2026-06-25,3,C
+EMP-131,Andre Lim,Rafael Mendoza,Engineering & Data,2026-06-25,4,A
+EMP-131,Andre Lim,Rafael Mendoza,Engineering & Data,2026-06-25,5,A
+EMP-131,Andre Lim,Rafael Mendoza,Engineering & Data,2026-06-25,6,C
+EMP-132,Rafael Garcia,Clarissa Tan,Engineering & Data,2026-09-12,1,C
+EMP-132,Rafael Garcia,Clarissa Tan,Engineering & Data,2026-09-12,2,D
+EMP-132,Rafael Garcia,Clarissa Tan,Engineering & Data,2026-09-12,3,C
+EMP-132,Rafael Garcia,Clarissa Tan,Engineering & Data,2026-09-12,4,D
+EMP-132,Rafael Garcia,Clarissa Tan,Engineering & Data,2026-09-12,5,B
+EMP-132,Rafael Garcia,Clarissa Tan,Engineering & Data,2026-09-12,6,C
+EMP-133,Kevin Dizon,Elena Cruz,Engineering & Data,2026-07-02,1,D
+EMP-133,Kevin Dizon,Elena Cruz,Engineering & Data,2026-07-02,2,D
+EMP-133,Kevin Dizon,Elena Cruz,Engineering & Data,2026-07-02,3,C
+EMP-133,Kevin Dizon,Elena Cruz,Engineering & Data,2026-07-02,4,C
+EMP-133,Kevin Dizon,Elena Cruz,Engineering & Data,2026-07-02,5,A
+EMP-133,Kevin Dizon,Elena Cruz,Engineering & Data,2026-07-02,6,B
+EMP-134,Hannah Mercado,Bianca Villanueva,Operations & Automation,2026-06-18,1,C
+EMP-134,Hannah Mercado,Bianca Villanueva,Operations & Automation,2026-06-18,2,D
+EMP-134,Hannah Mercado,Bianca Villanueva,Operations & Automation,2026-06-18,3,A
+EMP-134,Hannah Mercado,Bianca Villanueva,Operations & Automation,2026-06-18,4,B
+EMP-134,Hannah Mercado,Bianca Villanueva,Operations & Automation,2026-06-18,5,B
+EMP-134,Hannah Mercado,Bianca Villanueva,Operations & Automation,2026-06-18,6,A
+EMP-135,Bea Bautista,David Santos,Operations & Automation,2026-09-19,1,A
+EMP-135,Bea Bautista,David Santos,Operations & Automation,2026-09-19,2,D
+EMP-135,Bea Bautista,David Santos,Operations & Automation,2026-09-19,3,C
+EMP-135,Bea Bautista,David Santos,Operations & Automation,2026-09-19,4,B
+EMP-135,Bea Bautista,David Santos,Operations & Automation,2026-09-19,5,B
+EMP-135,Bea Bautista,David Santos,Operations & Automation,2026-09-19,6,B
+EMP-136,Kevin Sy,Patricia Lim,Engineering & Data,2026-07-29,1,C
+EMP-136,Kevin Sy,Patricia Lim,Engineering & Data,2026-07-29,2,A
+EMP-136,Kevin Sy,Patricia Lim,Engineering & Data,2026-07-29,3,C
+EMP-136,Kevin Sy,Patricia Lim,Engineering & Data,2026-07-29,4,A
+EMP-136,Kevin Sy,Patricia Lim,Engineering & Data,2026-07-29,5,D
+EMP-136,Kevin Sy,Patricia Lim,Engineering & Data,2026-07-29,6,B
+EMP-137,Katrina Salazar,Patricia Lim,Operations & Automation,2026-06-18,1,C
+EMP-137,Katrina Salazar,Patricia Lim,Operations & Automation,2026-06-18,2,B
+EMP-137,Katrina Salazar,Patricia Lim,Operations & Automation,2026-06-18,3,B
+EMP-137,Katrina Salazar,Patricia Lim,Operations & Automation,2026-06-18,4,D
+EMP-137,Katrina Salazar,Patricia Lim,Operations & Automation,2026-06-18,5,C
+EMP-137,Katrina Salazar,Patricia Lim,Operations & Automation,2026-06-18,6,D
+EMP-138,Miguel Sy,Patricia Lim,Operations & Automation,2026-09-15,1,C
+EMP-138,Miguel Sy,Patricia Lim,Operations & Automation,2026-09-15,2,B
+EMP-138,Miguel Sy,Patricia Lim,Operations & Automation,2026-09-15,3,B
+EMP-138,Miguel Sy,Patricia Lim,Operations & Automation,2026-09-15,4,C
+EMP-138,Miguel Sy,Patricia Lim,Operations & Automation,2026-09-15,5,D
+EMP-138,Miguel Sy,Patricia Lim,Operations & Automation,2026-09-15,6,B
+EMP-139,Gavin Castro,Patricia Lim,Product & Strategy,2026-09-18,1,B
+EMP-139,Gavin Castro,Patricia Lim,Product & Strategy,2026-09-18,2,C
+EMP-139,Gavin Castro,Patricia Lim,Product & Strategy,2026-09-18,3,C
+EMP-139,Gavin Castro,Patricia Lim,Product & Strategy,2026-09-18,4,B
+EMP-139,Gavin Castro,Patricia Lim,Product & Strategy,2026-09-18,5,A
+EMP-139,Gavin Castro,Patricia Lim,Product & Strategy,2026-09-18,6,C
+EMP-140,Clarisse Pangilinan,Gabriel Navarro,Engineering & Data,2026-06-28,1,B
+EMP-140,Clarisse Pangilinan,Gabriel Navarro,Engineering & Data,2026-06-28,2,D
+EMP-140,Clarisse Pangilinan,Gabriel Navarro,Engineering & Data,2026-06-28,3,B
+EMP-140,Clarisse Pangilinan,Gabriel Navarro,Engineering & Data,2026-06-28,4,C
+EMP-140,Clarisse Pangilinan,Gabriel Navarro,Engineering & Data,2026-06-28,5,C
+EMP-140,Clarisse Pangilinan,Gabriel Navarro,Engineering & Data,2026-06-28,6,A
+EMP-141,Danica Santos,Marco Reyes,Operations & Automation,2026-09-12,1,D
+EMP-141,Danica Santos,Marco Reyes,Operations & Automation,2026-09-12,2,A
+EMP-141,Danica Santos,Marco Reyes,Operations & Automation,2026-09-12,3,D
+EMP-141,Danica Santos,Marco Reyes,Operations & Automation,2026-09-12,4,A
+EMP-141,Danica Santos,Marco Reyes,Operations & Automation,2026-09-12,5,D
+EMP-141,Danica Santos,Marco Reyes,Operations & Automation,2026-09-12,6,C
+EMP-142,Kevin Tan,Kevin Ong,Business Analysis,2026-06-22,1,A
+EMP-142,Kevin Tan,Kevin Ong,Business Analysis,2026-06-22,2,D
+EMP-142,Kevin Tan,Kevin Ong,Business Analysis,2026-06-22,3,D
+EMP-142,Kevin Tan,Kevin Ong,Business Analysis,2026-06-22,4,C
+EMP-142,Kevin Tan,Kevin Ong,Business Analysis,2026-06-22,5,C
+EMP-142,Kevin Tan,Kevin Ong,Business Analysis,2026-06-22,6,A
+EMP-143,Celine Valdez,Hannah Torres,Operations & Automation,2026-07-21,1,D
+EMP-143,Celine Valdez,Hannah Torres,Operations & Automation,2026-07-21,2,C
+EMP-143,Celine Valdez,Hannah Torres,Operations & Automation,2026-07-21,3,C
+EMP-143,Celine Valdez,Hannah Torres,Operations & Automation,2026-07-21,4,C
+EMP-143,Celine Valdez,Hannah Torres,Operations & Automation,2026-07-21,5,A
+EMP-143,Celine Valdez,Hannah Torres,Operations & Automation,2026-07-21,6,C
+EMP-144,Danica Santos,Hannah Torres,Product & Strategy,2026-07-20,1,B
+EMP-144,Danica Santos,Hannah Torres,Product & Strategy,2026-07-20,2,C
+EMP-144,Danica Santos,Hannah Torres,Product & Strategy,2026-07-20,3,B
+EMP-144,Danica Santos,Hannah Torres,Product & Strategy,2026-07-20,4,D
+EMP-144,Danica Santos,Hannah Torres,Product & Strategy,2026-07-20,5,A
+EMP-144,Danica Santos,Hannah Torres,Product & Strategy,2026-07-20,6,A
+EMP-145,Trisha Soriano,Kevin Ong,Business Analysis,2026-08-12,1,A
+EMP-145,Trisha Soriano,Kevin Ong,Business Analysis,2026-08-12,2,B
+EMP-145,Trisha Soriano,Kevin Ong,Business Analysis,2026-08-12,3,B
+EMP-145,Trisha Soriano,Kevin Ong,Business Analysis,2026-08-12,4,C
+EMP-145,Trisha Soriano,Kevin Ong,Business Analysis,2026-08-12,5,C
+EMP-145,Trisha Soriano,Kevin Ong,Business Analysis,2026-08-12,6,A
+EMP-146,Leo Chua,Rafael Mendoza,Business Analysis,2026-06-18,1,D
+EMP-146,Leo Chua,Rafael Mendoza,Business Analysis,2026-06-18,2,D
+EMP-146,Leo Chua,Rafael Mendoza,Business Analysis,2026-06-18,3,B
+EMP-146,Leo Chua,Rafael Mendoza,Business Analysis,2026-06-18,4,C
+EMP-146,Leo Chua,Rafael Mendoza,Business Analysis,2026-06-18,5,D
+EMP-146,Leo Chua,Rafael Mendoza,Business Analysis,2026-06-18,6,D
+EMP-147,Carlo Lim,Gabriel Navarro,Product & Strategy,2026-09-22,1,A
+EMP-147,Carlo Lim,Gabriel Navarro,Product & Strategy,2026-09-22,2,A
+EMP-147,Carlo Lim,Gabriel Navarro,Product & Strategy,2026-09-22,3,D
+EMP-147,Carlo Lim,Gabriel Navarro,Product & Strategy,2026-09-22,4,B
+EMP-147,Carlo Lim,Gabriel Navarro,Product & Strategy,2026-09-22,5,C
+EMP-147,Carlo Lim,Gabriel Navarro,Product & Strategy,2026-09-22,6,D
+EMP-148,Miguel Mercado,Patricia Lim,Operations & Automation,2026-07-30,1,D
+EMP-148,Miguel Mercado,Patricia Lim,Operations & Automation,2026-07-30,2,B
+EMP-148,Miguel Mercado,Patricia Lim,Operations & Automation,2026-07-30,3,B
+EMP-148,Miguel Mercado,Patricia Lim,Operations & Automation,2026-07-30,4,A
+EMP-148,Miguel Mercado,Patricia Lim,Operations & Automation,2026-07-30,5,D
+EMP-148,Miguel Mercado,Patricia Lim,Operations & Automation,2026-07-30,6,A
+EMP-149,Danica Mercado,Elena Cruz,Business Analysis,2026-08-08,1,B
+EMP-149,Danica Mercado,Elena Cruz,Business Analysis,2026-08-08,2,C
+EMP-149,Danica Mercado,Elena Cruz,Business Analysis,2026-08-08,3,B
+EMP-149,Danica Mercado,Elena Cruz,Business Analysis,2026-08-08,4,A
+EMP-149,Danica Mercado,Elena Cruz,Business Analysis,2026-08-08,5,D
+EMP-149,Danica Mercado,Elena Cruz,Business Analysis,2026-08-08,6,C
+EMP-150,Rafael Mercado,Bianca Villanueva,Engineering & Data,2026-06-10,1,C
+EMP-150,Rafael Mercado,Bianca Villanueva,Engineering & Data,2026-06-10,2,B
+EMP-150,Rafael Mercado,Bianca Villanueva,Engineering & Data,2026-06-10,3,B
+EMP-150,Rafael Mercado,Bianca Villanueva,Engineering & Data,2026-06-10,4,C
+EMP-150,Rafael Mercado,Bianca Villanueva,Engineering & Data,2026-06-10,5,A
+EMP-150,Rafael Mercado,Bianca Villanueva,Engineering & Data,2026-06-10,6,D
+EMP-151,Paolo Castro,Marco Reyes,Business Analysis,2026-08-08,1,B
+EMP-151,Paolo Castro,Marco Reyes,Business Analysis,2026-08-08,2,A
+EMP-151,Paolo Castro,Marco Reyes,Business Analysis,2026-08-08,3,A
+EMP-151,Paolo Castro,Marco Reyes,Business Analysis,2026-08-08,4,D
+EMP-151,Paolo Castro,Marco Reyes,Business Analysis,2026-08-08,5,B
+EMP-151,Paolo Castro,Marco Reyes,Business Analysis,2026-08-08,6,B
+EMP-152,Nathan Flores,Hannah Torres,Engineering & Data,2026-07-20,1,D
+EMP-152,Nathan Flores,Hannah Torres,Engineering & Data,2026-07-20,2,C
+EMP-152,Nathan Flores,Hannah Torres,Engineering & Data,2026-07-20,3,A
+EMP-152,Nathan Flores,Hannah Torres,Engineering & Data,2026-07-20,4,A
+EMP-152,Nathan Flores,Hannah Torres,Engineering & Data,2026-07-20,5,B
+EMP-152,Nathan Flores,Hannah Torres,Engineering & Data,2026-07-20,6,D
+EMP-153,Trisha Mendoza,Gabriel Navarro,Operations & Automation,2026-08-07,1,C
+EMP-153,Trisha Mendoza,Gabriel Navarro,Operations & Automation,2026-08-07,2,D
+EMP-153,Trisha Mendoza,Gabriel Navarro,Operations & Automation,2026-08-07,3,B
+EMP-153,Trisha Mendoza,Gabriel Navarro,Operations & Automation,2026-08-07,4,C
+EMP-153,Trisha Mendoza,Gabriel Navarro,Operations & Automation,2026-08-07,5,C
+EMP-153,Trisha Mendoza,Gabriel Navarro,Operations & Automation,2026-08-07,6,D
+EMP-154,Katrina Soriano,Patricia Lim,Operations & Automation,2026-09-09,1,B
+EMP-154,Katrina Soriano,Patricia Lim,Operations & Automation,2026-09-09,2,D
+EMP-154,Katrina Soriano,Patricia Lim,Operations & Automation,2026-09-09,3,D
+EMP-154,Katrina Soriano,Patricia Lim,Operations & Automation,2026-09-09,4,B
+EMP-154,Katrina Soriano,Patricia Lim,Operations & Automation,2026-09-09,5,A
+EMP-154,Katrina Soriano,Patricia Lim,Operations & Automation,2026-09-09,6,C
+EMP-155,Ramon Mercado,Patricia Lim,Operations & Automation,2026-07-28,1,B
+EMP-155,Ramon Mercado,Patricia Lim,Operations & Automation,2026-07-28,2,D
+EMP-155,Ramon Mercado,Patricia Lim,Operations & Automation,2026-07-28,3,A
+EMP-155,Ramon Mercado,Patricia Lim,Operations & Automation,2026-07-28,4,D
+EMP-155,Ramon Mercado,Patricia Lim,Operations & Automation,2026-07-28,5,D
+EMP-155,Ramon Mercado,Patricia Lim,Operations & Automation,2026-07-28,6,A
+EMP-156,Mikaela Ong,Marco Reyes,Product & Strategy,2026-07-14,1,B
+EMP-156,Mikaela Ong,Marco Reyes,Product & Strategy,2026-07-14,2,D
+EMP-156,Mikaela Ong,Marco Reyes,Product & Strategy,2026-07-14,3,C
+EMP-156,Mikaela Ong,Marco Reyes,Product & Strategy,2026-07-14,4,B
+EMP-156,Mikaela Ong,Marco Reyes,Product & Strategy,2026-07-14,5,C
+EMP-156,Mikaela Ong,Marco Reyes,Product & Strategy,2026-07-14,6,D
+EMP-157,Kevin Tan,Hannah Torres,Business Analysis,2026-06-13,1,A
+EMP-157,Kevin Tan,Hannah Torres,Business Analysis,2026-06-13,2,B
+EMP-157,Kevin Tan,Hannah Torres,Business Analysis,2026-06-13,3,A
+EMP-157,Kevin Tan,Hannah Torres,Business Analysis,2026-06-13,4,B
+EMP-157,Kevin Tan,Hannah Torres,Business Analysis,2026-06-13,5,B
+EMP-157,Kevin Tan,Hannah Torres,Business Analysis,2026-06-13,6,A
+EMP-158,Trisha Mercado,Rafael Mendoza,Engineering & Data,2026-09-09,1,A
+EMP-158,Trisha Mercado,Rafael Mendoza,Engineering & Data,2026-09-09,2,B
+EMP-158,Trisha Mercado,Rafael Mendoza,Engineering & Data,2026-09-09,3,B
+EMP-158,Trisha Mercado,Rafael Mendoza,Engineering & Data,2026-09-09,4,A
+EMP-158,Trisha Mercado,Rafael Mendoza,Engineering & Data,2026-09-09,5,D
+EMP-158,Trisha Mercado,Rafael Mendoza,Engineering & Data,2026-09-09,6,D
+EMP-159,Janine Villanueva,Elena Cruz,Business Analysis,2026-07-29,1,C
+EMP-159,Janine Villanueva,Elena Cruz,Business Analysis,2026-07-29,2,C
+EMP-159,Janine Villanueva,Elena Cruz,Business Analysis,2026-07-29,3,C
+EMP-159,Janine Villanueva,Elena Cruz,Business Analysis,2026-07-29,4,D
+EMP-159,Janine Villanueva,Elena Cruz,Business Analysis,2026-07-29,5,B
+EMP-159,Janine Villanueva,Elena Cruz,Business Analysis,2026-07-29,6,D
+EMP-160,Nicole Cortez,Hannah Torres,Business Analysis,2026-08-25,1,B
+EMP-160,Nicole Cortez,Hannah Torres,Business Analysis,2026-08-25,2,C
+EMP-160,Nicole Cortez,Hannah Torres,Business Analysis,2026-08-25,3,A
+EMP-160,Nicole Cortez,Hannah Torres,Business Analysis,2026-08-25,4,C
+EMP-160,Nicole Cortez,Hannah Torres,Business Analysis,2026-08-25,5,D
+EMP-160,Nicole Cortez,Hannah Torres,Business Analysis,2026-08-25,6,C
+EMP-161,Rafael Villanueva,Patricia Lim,Product & Strategy,2026-07-27,1,B
+EMP-161,Rafael Villanueva,Patricia Lim,Product & Strategy,2026-07-27,2,C
+EMP-161,Rafael Villanueva,Patricia Lim,Product & Strategy,2026-07-27,3,A
+EMP-161,Rafael Villanueva,Patricia Lim,Product & Strategy,2026-07-27,4,D
+EMP-161,Rafael Villanueva,Patricia Lim,Product & Strategy,2026-07-27,5,A
+EMP-161,Rafael Villanueva,Patricia Lim,Product & Strategy,2026-07-27,6,A
+EMP-162,Bianca Lim,Patricia Lim,Operations & Automation,2026-08-06,1,C
+EMP-162,Bianca Lim,Patricia Lim,Operations & Automation,2026-08-06,2,B
+EMP-162,Bianca Lim,Patricia Lim,Operations & Automation,2026-08-06,3,B
+EMP-162,Bianca Lim,Patricia Lim,Operations & Automation,2026-08-06,4,C
+EMP-162,Bianca Lim,Patricia Lim,Operations & Automation,2026-08-06,5,C
+EMP-162,Bianca Lim,Patricia Lim,Operations & Automation,2026-08-06,6,B
+EMP-163,Carlo Rivera,David Santos,Business Analysis,2026-06-24,1,C
+EMP-163,Carlo Rivera,David Santos,Business Analysis,2026-06-24,2,D
+EMP-163,Carlo Rivera,David Santos,Business Analysis,2026-06-24,3,C
+EMP-163,Carlo Rivera,David Santos,Business Analysis,2026-06-24,4,C
+EMP-163,Carlo Rivera,David Santos,Business Analysis,2026-06-24,5,A
+EMP-163,Carlo Rivera,David Santos,Business Analysis,2026-06-24,6,B
+EMP-164,Bianca Bautista,Patricia Lim,Business Analysis,2026-07-02,1,D
+EMP-164,Bianca Bautista,Patricia Lim,Business Analysis,2026-07-02,2,B
+EMP-164,Bianca Bautista,Patricia Lim,Business Analysis,2026-07-02,3,A
+EMP-164,Bianca Bautista,Patricia Lim,Business Analysis,2026-07-02,4,B
+EMP-164,Bianca Bautista,Patricia Lim,Business Analysis,2026-07-02,5,C
+EMP-164,Bianca Bautista,Patricia Lim,Business Analysis,2026-07-02,6,B
+EMP-165,Alyssa Dizon,Gabriel Navarro,Operations & Automation,2026-07-10,1,D
+EMP-165,Alyssa Dizon,Gabriel Navarro,Operations & Automation,2026-07-10,2,D
+EMP-165,Alyssa Dizon,Gabriel Navarro,Operations & Automation,2026-07-10,3,C
+EMP-165,Alyssa Dizon,Gabriel Navarro,Operations & Automation,2026-07-10,4,D
+EMP-165,Alyssa Dizon,Gabriel Navarro,Operations & Automation,2026-07-10,5,D
+EMP-165,Alyssa Dizon,Gabriel Navarro,Operations & Automation,2026-07-10,6,A
+EMP-166,Paolo Santos,Bianca Villanueva,Product & Strategy,2026-06-01,1,C
+EMP-166,Paolo Santos,Bianca Villanueva,Product & Strategy,2026-06-01,2,D
+EMP-166,Paolo Santos,Bianca Villanueva,Product & Strategy,2026-06-01,3,B
+EMP-166,Paolo Santos,Bianca Villanueva,Product & Strategy,2026-06-01,4,D
+EMP-166,Paolo Santos,Bianca Villanueva,Product & Strategy,2026-06-01,5,B
+EMP-166,Paolo Santos,Bianca Villanueva,Product & Strategy,2026-06-01,6,C
+EMP-167,Jerome Valdez,Gabriel Navarro,Engineering & Data,2026-07-25,1,A
+EMP-167,Jerome Valdez,Gabriel Navarro,Engineering & Data,2026-07-25,2,C
+EMP-167,Jerome Valdez,Gabriel Navarro,Engineering & Data,2026-07-25,3,B
+EMP-167,Jerome Valdez,Gabriel Navarro,Engineering & Data,2026-07-25,4,A
+EMP-167,Jerome Valdez,Gabriel Navarro,Engineering & Data,2026-07-25,5,A
+EMP-167,Jerome Valdez,Gabriel Navarro,Engineering & Data,2026-07-25,6,C
+EMP-168,Nathan Lim,Bianca Villanueva,Business Analysis,2026-09-05,1,D
+EMP-168,Nathan Lim,Bianca Villanueva,Business Analysis,2026-09-05,2,C
+EMP-168,Nathan Lim,Bianca Villanueva,Business Analysis,2026-09-05,3,B
+EMP-168,Nathan Lim,Bianca Villanueva,Business Analysis,2026-09-05,4,D
+EMP-168,Nathan Lim,Bianca Villanueva,Business Analysis,2026-09-05,5,B
+EMP-168,Nathan Lim,Bianca Villanueva,Business Analysis,2026-09-05,6,D
+EMP-169,Clarisse Aquino,Elena Cruz,Operations & Automation,2026-09-17,1,D
+EMP-169,Clarisse Aquino,Elena Cruz,Operations & Automation,2026-09-17,2,B
+EMP-169,Clarisse Aquino,Elena Cruz,Operations & Automation,2026-09-17,3,A
+EMP-169,Clarisse Aquino,Elena Cruz,Operations & Automation,2026-09-17,4,C
+EMP-169,Clarisse Aquino,Elena Cruz,Operations & Automation,2026-09-17,5,C
+EMP-169,Clarisse Aquino,Elena Cruz,Operations & Automation,2026-09-17,6,C
+EMP-170,Jillian Castillo,Hannah Torres,Operations & Automation,2026-09-25,1,D
+EMP-170,Jillian Castillo,Hannah Torres,Operations & Automation,2026-09-25,2,C
+EMP-170,Jillian Castillo,Hannah Torres,Operations & Automation,2026-09-25,3,C
+EMP-170,Jillian Castillo,Hannah Torres,Operations & Automation,2026-09-25,4,D
+EMP-170,Jillian Castillo,Hannah Torres,Operations & Automation,2026-09-25,5,C
+EMP-170,Jillian Castillo,Hannah Torres,Operations & Automation,2026-09-25,6,A
+EMP-171,Mikaela Ong,Bianca Villanueva,Engineering & Data,2026-08-20,1,B
+EMP-171,Mikaela Ong,Bianca Villanueva,Engineering & Data,2026-08-20,2,D
+EMP-171,Mikaela Ong,Bianca Villanueva,Engineering & Data,2026-08-20,3,C
+EMP-171,Mikaela Ong,Bianca Villanueva,Engineering & Data,2026-08-20,4,B
+EMP-171,Mikaela Ong,Bianca Villanueva,Engineering & Data,2026-08-20,5,B
+EMP-171,Mikaela Ong,Bianca Villanueva,Engineering & Data,2026-08-20,6,D
+EMP-172,Ivan Reyes,Gabriel Navarro,Business Analysis,2026-08-23,1,B
+EMP-172,Ivan Reyes,Gabriel Navarro,Business Analysis,2026-08-23,2,B
+EMP-172,Ivan Reyes,Gabriel Navarro,Business Analysis,2026-08-23,3,A
+EMP-172,Ivan Reyes,Gabriel Navarro,Business Analysis,2026-08-23,4,A
+EMP-172,Ivan Reyes,Gabriel Navarro,Business Analysis,2026-08-23,5,D
+EMP-172,Ivan Reyes,Gabriel Navarro,Business Analysis,2026-08-23,6,C
+EMP-173,Alyssa Rivera,Kevin Ong,Engineering & Data,2026-07-09,1,A
+EMP-173,Alyssa Rivera,Kevin Ong,Engineering & Data,2026-07-09,2,D
+EMP-173,Alyssa Rivera,Kevin Ong,Engineering & Data,2026-07-09,3,A
+EMP-173,Alyssa Rivera,Kevin Ong,Engineering & Data,2026-07-09,4,A
+EMP-173,Alyssa Rivera,Kevin Ong,Engineering & Data,2026-07-09,5,C
+EMP-173,Alyssa Rivera,Kevin Ong,Engineering & Data,2026-07-09,6,C
+EMP-174,Joshua Ramos,David Santos,Engineering & Data,2026-07-02,1,D
+EMP-174,Joshua Ramos,David Santos,Engineering & Data,2026-07-02,2,B
+EMP-174,Joshua Ramos,David Santos,Engineering & Data,2026-07-02,3,C
+EMP-174,Joshua Ramos,David Santos,Engineering & Data,2026-07-02,4,B
+EMP-174,Joshua Ramos,David Santos,Engineering & Data,2026-07-02,5,D
+EMP-174,Joshua Ramos,David Santos,Engineering & Data,2026-07-02,6,D
+EMP-175,Ivan Soriano,Marco Reyes,Operations & Automation,2026-07-28,1,D
+EMP-175,Ivan Soriano,Marco Reyes,Operations & Automation,2026-07-28,2,D
+EMP-175,Ivan Soriano,Marco Reyes,Operations & Automation,2026-07-28,3,B
+EMP-175,Ivan Soriano,Marco Reyes,Operations & Automation,2026-07-28,4,C
+EMP-175,Ivan Soriano,Marco Reyes,Operations & Automation,2026-07-28,5,A
+EMP-175,Ivan Soriano,Marco Reyes,Operations & Automation,2026-07-28,6,C
+EMP-176,Janine Lim,Marco Reyes,Product & Strategy,2026-06-05,1,C
+EMP-176,Janine Lim,Marco Reyes,Product & Strategy,2026-06-05,2,D
+EMP-176,Janine Lim,Marco Reyes,Product & Strategy,2026-06-05,3,B
+EMP-176,Janine Lim,Marco Reyes,Product & Strategy,2026-06-05,4,A
+EMP-176,Janine Lim,Marco Reyes,Product & Strategy,2026-06-05,5,B
+EMP-176,Janine Lim,Marco Reyes,Product & Strategy,2026-06-05,6,A
+EMP-177,Celine Santos,Marco Reyes,Operations & Automation,2026-08-01,1,D
+EMP-177,Celine Santos,Marco Reyes,Operations & Automation,2026-08-01,2,C
+EMP-177,Celine Santos,Marco Reyes,Operations & Automation,2026-08-01,3,B
+EMP-177,Celine Santos,Marco Reyes,Operations & Automation,2026-08-01,4,A
+EMP-177,Celine Santos,Marco Reyes,Operations & Automation,2026-08-01,5,D
+EMP-177,Celine Santos,Marco Reyes,Operations & Automation,2026-08-01,6,D
+EMP-178,Nathan Pangilinan,Patricia Lim,Business Analysis,2026-06-29,1,D
+EMP-178,Nathan Pangilinan,Patricia Lim,Business Analysis,2026-06-29,2,C
+EMP-178,Nathan Pangilinan,Patricia Lim,Business Analysis,2026-06-29,3,B
+EMP-178,Nathan Pangilinan,Patricia Lim,Business Analysis,2026-06-29,4,A
+EMP-178,Nathan Pangilinan,Patricia Lim,Business Analysis,2026-06-29,5,D
+EMP-178,Nathan Pangilinan,Patricia Lim,Business Analysis,2026-06-29,6,D
+EMP-179,Daniel Dizon,David Santos,Operations & Automation,2026-07-25,1,B
+EMP-179,Daniel Dizon,David Santos,Operations & Automation,2026-07-25,2,C
+EMP-179,Daniel Dizon,David Santos,Operations & Automation,2026-07-25,3,C
+EMP-179,Daniel Dizon,David Santos,Operations & Automation,2026-07-25,4,C
+EMP-179,Daniel Dizon,David Santos,Operations & Automation,2026-07-25,5,A
+EMP-179,Daniel Dizon,David Santos,Operations & Automation,2026-07-25,6,D
+EMP-180,Sofia Mendoza,Kevin Ong,Operations & Automation,2026-08-05,1,C
+EMP-180,Sofia Mendoza,Kevin Ong,Operations & Automation,2026-08-05,2,B
+EMP-180,Sofia Mendoza,Kevin Ong,Operations & Automation,2026-08-05,3,B
+EMP-180,Sofia Mendoza,Kevin Ong,Operations & Automation,2026-08-05,4,C
+EMP-180,Sofia Mendoza,Kevin Ong,Operations & Automation,2026-08-05,5,B
+EMP-180,Sofia Mendoza,Kevin Ong,Operations & Automation,2026-08-05,6,A
+EMP-181,Alyssa Dizon,Rafael Mendoza,Product & Strategy,2026-06-24,1,B
+EMP-181,Alyssa Dizon,Rafael Mendoza,Product & Strategy,2026-06-24,2,B
+EMP-181,Alyssa Dizon,Rafael Mendoza,Product & Strategy,2026-06-24,3,D
+EMP-181,Alyssa Dizon,Rafael Mendoza,Product & Strategy,2026-06-24,4,B
+EMP-181,Alyssa Dizon,Rafael Mendoza,Product & Strategy,2026-06-24,5,B
+EMP-181,Alyssa Dizon,Rafael Mendoza,Product & Strategy,2026-06-24,6,D
+EMP-182,Trisha Cortez,Gabriel Navarro,Business Analysis,2026-06-26,1,B
+EMP-182,Trisha Cortez,Gabriel Navarro,Business Analysis,2026-06-26,2,B
+EMP-182,Trisha Cortez,Gabriel Navarro,Business Analysis,2026-06-26,3,A
+EMP-182,Trisha Cortez,Gabriel Navarro,Business Analysis,2026-06-26,4,C
+EMP-182,Trisha Cortez,Gabriel Navarro,Business Analysis,2026-06-26,5,A
+EMP-182,Trisha Cortez,Gabriel Navarro,Business Analysis,2026-06-26,6,A
+EMP-183,Ramon Dela Cruz,Kevin Ong,Business Analysis,2026-08-12,1,B
+EMP-183,Ramon Dela Cruz,Kevin Ong,Business Analysis,2026-08-12,2,C
+EMP-183,Ramon Dela Cruz,Kevin Ong,Business Analysis,2026-08-12,3,D
+EMP-183,Ramon Dela Cruz,Kevin Ong,Business Analysis,2026-08-12,4,D
+EMP-183,Ramon Dela Cruz,Kevin Ong,Business Analysis,2026-08-12,5,B
+EMP-183,Ramon Dela Cruz,Kevin Ong,Business Analysis,2026-08-12,6,A
+EMP-184,Alden Mercado,Clarissa Tan,Operations & Automation,2026-06-15,1,D
+EMP-184,Alden Mercado,Clarissa Tan,Operations & Automation,2026-06-15,2,B
+EMP-184,Alden Mercado,Clarissa Tan,Operations & Automation,2026-06-15,3,B
+EMP-184,Alden Mercado,Clarissa Tan,Operations & Automation,2026-06-15,4,B
+EMP-184,Alden Mercado,Clarissa Tan,Operations & Automation,2026-06-15,5,B
+EMP-184,Alden Mercado,Clarissa Tan,Operations & Automation,2026-06-15,6,C
+EMP-185,Paolo Dizon,Elena Cruz,Business Analysis,2026-07-17,1,B
+EMP-185,Paolo Dizon,Elena Cruz,Business Analysis,2026-07-17,2,C
+EMP-185,Paolo Dizon,Elena Cruz,Business Analysis,2026-07-17,3,C
+EMP-185,Paolo Dizon,Elena Cruz,Business Analysis,2026-07-17,4,B
+EMP-185,Paolo Dizon,Elena Cruz,Business Analysis,2026-07-17,5,B
+EMP-185,Paolo Dizon,Elena Cruz,Business Analysis,2026-07-17,6,D
+EMP-186,Gabriel Ramos,Bianca Villanueva,Business Analysis,2026-06-22,1,C
+EMP-186,Gabriel Ramos,Bianca Villanueva,Business Analysis,2026-06-22,2,B
+EMP-186,Gabriel Ramos,Bianca Villanueva,Business Analysis,2026-06-22,3,B
+EMP-186,Gabriel Ramos,Bianca Villanueva,Business Analysis,2026-06-22,4,B
+EMP-186,Gabriel Ramos,Bianca Villanueva,Business Analysis,2026-06-22,5,D
+EMP-186,Gabriel Ramos,Bianca Villanueva,Business Analysis,2026-06-22,6,B
+EMP-187,Jillian Castillo,David Santos,Product & Strategy,2026-06-12,1,B
+EMP-187,Jillian Castillo,David Santos,Product & Strategy,2026-06-12,2,C
+EMP-187,Jillian Castillo,David Santos,Product & Strategy,2026-06-12,3,D
+EMP-187,Jillian Castillo,David Santos,Product & Strategy,2026-06-12,4,D
+EMP-187,Jillian Castillo,David Santos,Product & Strategy,2026-06-12,5,C
+EMP-187,Jillian Castillo,David Santos,Product & Strategy,2026-06-12,6,D
+EMP-188,Carlo Navarro,Bianca Villanueva,Operations & Automation,2026-09-19,1,C
+EMP-188,Carlo Navarro,Bianca Villanueva,Operations & Automation,2026-09-19,2,A
+EMP-188,Carlo Navarro,Bianca Villanueva,Operations & Automation,2026-09-19,3,A
+EMP-188,Carlo Navarro,Bianca Villanueva,Operations & Automation,2026-09-19,4,A
+EMP-188,Carlo Navarro,Bianca Villanueva,Operations & Automation,2026-09-19,5,A
+EMP-188,Carlo Navarro,Bianca Villanueva,Operations & Automation,2026-09-19,6,B
+EMP-189,Miguel Tan,Gabriel Navarro,Operations & Automation,2026-08-12,1,A
+EMP-189,Miguel Tan,Gabriel Navarro,Operations & Automation,2026-08-12,2,B
+EMP-189,Miguel Tan,Gabriel Navarro,Operations & Automation,2026-08-12,3,B
+EMP-189,Miguel Tan,Gabriel Navarro,Operations & Automation,2026-08-12,4,C
+EMP-189,Miguel Tan,Gabriel Navarro,Operations & Automation,2026-08-12,5,B
+EMP-189,Miguel Tan,Gabriel Navarro,Operations & Automation,2026-08-12,6,D
+EMP-190,Hannah Cruz,David Santos,Operations & Automation,2026-07-26,1,A
+EMP-190,Hannah Cruz,David Santos,Operations & Automation,2026-07-26,2,B
+EMP-190,Hannah Cruz,David Santos,Operations & Automation,2026-07-26,3,D
+EMP-190,Hannah Cruz,David Santos,Operations & Automation,2026-07-26,4,C
+EMP-190,Hannah Cruz,David Santos,Operations & Automation,2026-07-26,5,B
+EMP-190,Hannah Cruz,David Santos,Operations & Automation,2026-07-26,6,A
+EMP-191,Denise Pangilinan,Gabriel Navarro,Operations & Automation,2026-06-12,1,D
+EMP-191,Denise Pangilinan,Gabriel Navarro,Operations & Automation,2026-06-12,2,A
+EMP-191,Denise Pangilinan,Gabriel Navarro,Operations & Automation,2026-06-12,3,D
+EMP-191,Denise Pangilinan,Gabriel Navarro,Operations & Automation,2026-06-12,4,C
+EMP-191,Denise Pangilinan,Gabriel Navarro,Operations & Automation,2026-06-12,5,C
+EMP-191,Denise Pangilinan,Gabriel Navarro,Operations & Automation,2026-06-12,6,A
+EMP-192,Sofia Aquino,Patricia Lim,Engineering & Data,2026-09-22,1,D
+EMP-192,Sofia Aquino,Patricia Lim,Engineering & Data,2026-09-22,2,C
+EMP-192,Sofia Aquino,Patricia Lim,Engineering & Data,2026-09-22,3,C
+EMP-192,Sofia Aquino,Patricia Lim,Engineering & Data,2026-09-22,4,D
+EMP-192,Sofia Aquino,Patricia Lim,Engineering & Data,2026-09-22,5,A
+EMP-192,Sofia Aquino,Patricia Lim,Engineering & Data,2026-09-22,6,D
+EMP-193,Joshua Torres,Gabriel Navarro,Business Analysis,2026-09-19,1,A
+EMP-193,Joshua Torres,Gabriel Navarro,Business Analysis,2026-09-19,2,D
+EMP-193,Joshua Torres,Gabriel Navarro,Business Analysis,2026-09-19,3,D
+EMP-193,Joshua Torres,Gabriel Navarro,Business Analysis,2026-09-19,4,C
+EMP-193,Joshua Torres,Gabriel Navarro,Business Analysis,2026-09-19,5,B
+EMP-193,Joshua Torres,Gabriel Navarro,Business Analysis,2026-09-19,6,C
+EMP-194,Hannah Navarro,Marco Reyes,Operations & Automation,2026-08-15,1,D
+EMP-194,Hannah Navarro,Marco Reyes,Operations & Automation,2026-08-15,2,C
+EMP-194,Hannah Navarro,Marco Reyes,Operations & Automation,2026-08-15,3,D
+EMP-194,Hannah Navarro,Marco Reyes,Operations & Automation,2026-08-15,4,B
+EMP-194,Hannah Navarro,Marco Reyes,Operations & Automation,2026-08-15,5,B
+EMP-194,Hannah Navarro,Marco Reyes,Operations & Automation,2026-08-15,6,C
+EMP-195,Carlo Lim,Gabriel Navarro,Business Analysis,2026-09-01,1,C
+EMP-195,Carlo Lim,Gabriel Navarro,Business Analysis,2026-09-01,2,A
+EMP-195,Carlo Lim,Gabriel Navarro,Business Analysis,2026-09-01,3,C
+EMP-195,Carlo Lim,Gabriel Navarro,Business Analysis,2026-09-01,4,B
+EMP-195,Carlo Lim,Gabriel Navarro,Business Analysis,2026-09-01,5,B
+EMP-195,Carlo Lim,Gabriel Navarro,Business Analysis,2026-09-01,6,C
+EMP-196,Trisha Gonzales,Gabriel Navarro,Business Analysis,2026-07-13,1,C
+EMP-196,Trisha Gonzales,Gabriel Navarro,Business Analysis,2026-07-13,2,A
+EMP-196,Trisha Gonzales,Gabriel Navarro,Business Analysis,2026-07-13,3,A
+EMP-196,Trisha Gonzales,Gabriel Navarro,Business Analysis,2026-07-13,4,B
+EMP-196,Trisha Gonzales,Gabriel Navarro,Business Analysis,2026-07-13,5,B
+EMP-196,Trisha Gonzales,Gabriel Navarro,Business Analysis,2026-07-13,6,D
+EMP-197,Hannah Cortez,David Santos,Engineering & Data,2026-07-28,1,D
+EMP-197,Hannah Cortez,David Santos,Engineering & Data,2026-07-28,2,D
+EMP-197,Hannah Cortez,David Santos,Engineering & Data,2026-07-28,3,C
+EMP-197,Hannah Cortez,David Santos,Engineering & Data,2026-07-28,4,A
+EMP-197,Hannah Cortez,David Santos,Engineering & Data,2026-07-28,5,B
+EMP-197,Hannah Cortez,David Santos,Engineering & Data,2026-07-28,6,A
+EMP-198,Clarisse Gonzales,Rafael Mendoza,Operations & Automation,2026-07-19,1,D
+EMP-198,Clarisse Gonzales,Rafael Mendoza,Operations & Automation,2026-07-19,2,D
+EMP-198,Clarisse Gonzales,Rafael Mendoza,Operations & Automation,2026-07-19,3,A
+EMP-198,Clarisse Gonzales,Rafael Mendoza,Operations & Automation,2026-07-19,4,A
+EMP-198,Clarisse Gonzales,Rafael Mendoza,Operations & Automation,2026-07-19,5,C
+EMP-198,Clarisse Gonzales,Rafael Mendoza,Operations & Automation,2026-07-19,6,D
+EMP-199,Patricia Chua,Gabriel Navarro,Engineering & Data,2026-07-26,1,D
+EMP-199,Patricia Chua,Gabriel Navarro,Engineering & Data,2026-07-26,2,C
+EMP-199,Patricia Chua,Gabriel Navarro,Engineering & Data,2026-07-26,3,B
+EMP-199,Patricia Chua,Gabriel Navarro,Engineering & Data,2026-07-26,4,B
+EMP-199,Patricia Chua,Gabriel Navarro,Engineering & Data,2026-07-26,5,D
+EMP-199,Patricia Chua,Gabriel Navarro,Engineering & Data,2026-07-26,6,C
+EMP-200,Alden Dizon,Rafael Mendoza,Operations & Automation,2026-06-05,1,D
+EMP-200,Alden Dizon,Rafael Mendoza,Operations & Automation,2026-06-05,2,C
+EMP-200,Alden Dizon,Rafael Mendoza,Operations & Automation,2026-06-05,3,A
+EMP-200,Alden Dizon,Rafael Mendoza,Operations & Automation,2026-06-05,4,B
+EMP-200,Alden Dizon,Rafael Mendoza,Operations & Automation,2026-06-05,5,C
+EMP-200,Alden Dizon,Rafael Mendoza,Operations & Automation,2026-06-05,6,C
+EMP-201,Alden Rivera,Bianca Villanueva,Business Analysis,2026-07-05,1,D
+EMP-201,Alden Rivera,Bianca Villanueva,Business Analysis,2026-07-05,2,D
+EMP-201,Alden Rivera,Bianca Villanueva,Business Analysis,2026-07-05,3,C
+EMP-201,Alden Rivera,Bianca Villanueva,Business Analysis,2026-07-05,4,A
+EMP-201,Alden Rivera,Bianca Villanueva,Business Analysis,2026-07-05,5,D
+EMP-201,Alden Rivera,Bianca Villanueva,Business Analysis,2026-07-05,6,C
+EMP-202,Danica Pangilinan,Rafael Mendoza,Operations & Automation,2026-06-29,1,A
+EMP-202,Danica Pangilinan,Rafael Mendoza,Operations & Automation,2026-06-29,2,D
+EMP-202,Danica Pangilinan,Rafael Mendoza,Operations & Automation,2026-06-29,3,C
+EMP-202,Danica Pangilinan,Rafael Mendoza,Operations & Automation,2026-06-29,4,B
+EMP-202,Danica Pangilinan,Rafael Mendoza,Operations & Automation,2026-06-29,5,C
+EMP-202,Danica Pangilinan,Rafael Mendoza,Operations & Automation,2026-06-29,6,A
+EMP-203,Alyssa Pangilinan,Kevin Ong,Product & Strategy,2026-09-21,1,C
+EMP-203,Alyssa Pangilinan,Kevin Ong,Product & Strategy,2026-09-21,2,B
+EMP-203,Alyssa Pangilinan,Kevin Ong,Product & Strategy,2026-09-21,3,D
+EMP-203,Alyssa Pangilinan,Kevin Ong,Product & Strategy,2026-09-21,4,B
+EMP-203,Alyssa Pangilinan,Kevin Ong,Product & Strategy,2026-09-21,5,C
+EMP-203,Alyssa Pangilinan,Kevin Ong,Product & Strategy,2026-09-21,6,D
+EMP-204,Bianca Cruz,Bianca Villanueva,Engineering & Data,2026-07-20,1,C
+EMP-204,Bianca Cruz,Bianca Villanueva,Engineering & Data,2026-07-20,2,B
+EMP-204,Bianca Cruz,Bianca Villanueva,Engineering & Data,2026-07-20,3,C
+EMP-204,Bianca Cruz,Bianca Villanueva,Engineering & Data,2026-07-20,4,B
+EMP-204,Bianca Cruz,Bianca Villanueva,Engineering & Data,2026-07-20,5,B
+EMP-204,Bianca Cruz,Bianca Villanueva,Engineering & Data,2026-07-20,6,A
+EMP-205,Leo Tan,Clarissa Tan,Operations & Automation,2026-06-23,1,A
+EMP-205,Leo Tan,Clarissa Tan,Operations & Automation,2026-06-23,2,A
+EMP-205,Leo Tan,Clarissa Tan,Operations & Automation,2026-06-23,3,C
+EMP-205,Leo Tan,Clarissa Tan,Operations & Automation,2026-06-23,4,C
+EMP-205,Leo Tan,Clarissa Tan,Operations & Automation,2026-06-23,5,A
+EMP-205,Leo Tan,Clarissa Tan,Operations & Automation,2026-06-23,6,C
+EMP-206,Alyssa Navarro,Rafael Mendoza,Operations & Automation,2026-06-12,1,A
+EMP-206,Alyssa Navarro,Rafael Mendoza,Operations & Automation,2026-06-12,2,C
+EMP-206,Alyssa Navarro,Rafael Mendoza,Operations & Automation,2026-06-12,3,A
+EMP-206,Alyssa Navarro,Rafael Mendoza,Operations & Automation,2026-06-12,4,C
+EMP-206,Alyssa Navarro,Rafael Mendoza,Operations & Automation,2026-06-12,5,B
+EMP-206,Alyssa Navarro,Rafael Mendoza,Operations & Automation,2026-06-12,6,A
+EMP-207,Carlo Cruz,Rafael Mendoza,Operations & Automation,2026-09-18,1,C
+EMP-207,Carlo Cruz,Rafael Mendoza,Operations & Automation,2026-09-18,2,B
+EMP-207,Carlo Cruz,Rafael Mendoza,Operations & Automation,2026-09-18,3,A
+EMP-207,Carlo Cruz,Rafael Mendoza,Operations & Automation,2026-09-18,4,A
+EMP-207,Carlo Cruz,Rafael Mendoza,Operations & Automation,2026-09-18,5,D
+EMP-207,Carlo Cruz,Rafael Mendoza,Operations & Automation,2026-09-18,6,A
+EMP-208,Kevin Aquino,Bianca Villanueva,Operations & Automation,2026-07-07,1,D
+EMP-208,Kevin Aquino,Bianca Villanueva,Operations & Automation,2026-07-07,2,C
+EMP-208,Kevin Aquino,Bianca Villanueva,Operations & Automation,2026-07-07,3,B
+EMP-208,Kevin Aquino,Bianca Villanueva,Operations & Automation,2026-07-07,4,B
+EMP-208,Kevin Aquino,Bianca Villanueva,Operations & Automation,2026-07-07,5,A
+EMP-208,Kevin Aquino,Bianca Villanueva,Operations & Automation,2026-07-07,6,B
+EMP-209,Mikaela Torres,Clarissa Tan,Operations & Automation,2026-09-20,1,C
+EMP-209,Mikaela Torres,Clarissa Tan,Operations & Automation,2026-09-20,2,D
+EMP-209,Mikaela Torres,Clarissa Tan,Operations & Automation,2026-09-20,3,B
+EMP-209,Mikaela Torres,Clarissa Tan,Operations & Automation,2026-09-20,4,B
+EMP-209,Mikaela Torres,Clarissa Tan,Operations & Automation,2026-09-20,5,D
+EMP-209,Mikaela Torres,Clarissa Tan,Operations & Automation,2026-09-20,6,D
+EMP-210,Gabriel Aquino,Marco Reyes,Business Analysis,2026-08-05,1,A
+EMP-210,Gabriel Aquino,Marco Reyes,Business Analysis,2026-08-05,2,D
+EMP-210,Gabriel Aquino,Marco Reyes,Business Analysis,2026-08-05,3,A
+EMP-210,Gabriel Aquino,Marco Reyes,Business Analysis,2026-08-05,4,B
+EMP-210,Gabriel Aquino,Marco Reyes,Business Analysis,2026-08-05,5,B
+EMP-210,Gabriel Aquino,Marco Reyes,Business Analysis,2026-08-05,6,C
+EMP-211,Leo Cruz,Kevin Ong,Engineering & Data,2026-06-24,1,D
+EMP-211,Leo Cruz,Kevin Ong,Engineering & Data,2026-06-24,2,D
+EMP-211,Leo Cruz,Kevin Ong,Engineering & Data,2026-06-24,3,A
+EMP-211,Leo Cruz,Kevin Ong,Engineering & Data,2026-06-24,4,A
+EMP-211,Leo Cruz,Kevin Ong,Engineering & Data,2026-06-24,5,A
+EMP-211,Leo Cruz,Kevin Ong,Engineering & Data,2026-06-24,6,C
+EMP-212,Danica Flores,Kevin Ong,Operations & Automation,2026-09-10,1,C
+EMP-212,Danica Flores,Kevin Ong,Operations & Automation,2026-09-10,2,D
+EMP-212,Danica Flores,Kevin Ong,Operations & Automation,2026-09-10,3,C
+EMP-212,Danica Flores,Kevin Ong,Operations & Automation,2026-09-10,4,B
+EMP-212,Danica Flores,Kevin Ong,Operations & Automation,2026-09-10,5,D
+EMP-212,Danica Flores,Kevin Ong,Operations & Automation,2026-09-10,6,C
+EMP-213,Bianca Salazar,Clarissa Tan,Engineering & Data,2026-09-11,1,D
+EMP-213,Bianca Salazar,Clarissa Tan,Engineering & Data,2026-09-11,2,C
+EMP-213,Bianca Salazar,Clarissa Tan,Engineering & Data,2026-09-11,3,C
+EMP-213,Bianca Salazar,Clarissa Tan,Engineering & Data,2026-09-11,4,D
+EMP-213,Bianca Salazar,Clarissa Tan,Engineering & Data,2026-09-11,5,D
+EMP-213,Bianca Salazar,Clarissa Tan,Engineering & Data,2026-09-11,6,B
+EMP-214,Ramon Aquino,Patricia Lim,Engineering & Data,2026-07-14,1,A
+EMP-214,Ramon Aquino,Patricia Lim,Engineering & Data,2026-07-14,2,C
+EMP-214,Ramon Aquino,Patricia Lim,Engineering & Data,2026-07-14,3,B
+EMP-214,Ramon Aquino,Patricia Lim,Engineering & Data,2026-07-14,4,D
+EMP-214,Ramon Aquino,Patricia Lim,Engineering & Data,2026-07-14,5,A
+EMP-214,Ramon Aquino,Patricia Lim,Engineering & Data,2026-07-14,6,D
+EMP-215,Leo Tan,Elena Cruz,Operations & Automation,2026-07-02,1,B
+EMP-215,Leo Tan,Elena Cruz,Operations & Automation,2026-07-02,2,A
+EMP-215,Leo Tan,Elena Cruz,Operations & Automation,2026-07-02,3,B
+EMP-215,Leo Tan,Elena Cruz,Operations & Automation,2026-07-02,4,C
+EMP-215,Leo Tan,Elena Cruz,Operations & Automation,2026-07-02,5,A
+EMP-215,Leo Tan,Elena Cruz,Operations & Automation,2026-07-02,6,C
+EMP-216,Denise Torres,Clarissa Tan,Operations & Automation,2026-07-28,1,C
+EMP-216,Denise Torres,Clarissa Tan,Operations & Automation,2026-07-28,2,C
+EMP-216,Denise Torres,Clarissa Tan,Operations & Automation,2026-07-28,3,C
+EMP-216,Denise Torres,Clarissa Tan,Operations & Automation,2026-07-28,4,A
+EMP-216,Denise Torres,Clarissa Tan,Operations & Automation,2026-07-28,5,B
+EMP-216,Denise Torres,Clarissa Tan,Operations & Automation,2026-07-28,6,A
+EMP-217,Frances Chua,Hannah Torres,Business Analysis,2026-09-13,1,C
+EMP-217,Frances Chua,Hannah Torres,Business Analysis,2026-09-13,2,A
+EMP-217,Frances Chua,Hannah Torres,Business Analysis,2026-09-13,3,A
+EMP-217,Frances Chua,Hannah Torres,Business Analysis,2026-09-13,4,C
+EMP-217,Frances Chua,Hannah Torres,Business Analysis,2026-09-13,5,D
+EMP-217,Frances Chua,Hannah Torres,Business Analysis,2026-09-13,6,B
+EMP-218,Paolo Gonzales,Patricia Lim,Engineering & Data,2026-08-23,1,A
+EMP-218,Paolo Gonzales,Patricia Lim,Engineering & Data,2026-08-23,2,D
+EMP-218,Paolo Gonzales,Patricia Lim,Engineering & Data,2026-08-23,3,B
+EMP-218,Paolo Gonzales,Patricia Lim,Engineering & Data,2026-08-23,4,B
+EMP-218,Paolo Gonzales,Patricia Lim,Engineering & Data,2026-08-23,5,B
+EMP-218,Paolo Gonzales,Patricia Lim,Engineering & Data,2026-08-23,6,B
+EMP-219,Jerome Reyes,Hannah Torres,Engineering & Data,2026-09-13,1,C
+EMP-219,Jerome Reyes,Hannah Torres,Engineering & Data,2026-09-13,2,A
+EMP-219,Jerome Reyes,Hannah Torres,Engineering & Data,2026-09-13,3,B
+EMP-219,Jerome Reyes,Hannah Torres,Engineering & Data,2026-09-13,4,D
+EMP-219,Jerome Reyes,Hannah Torres,Engineering & Data,2026-09-13,5,B
+EMP-219,Jerome Reyes,Hannah Torres,Engineering & Data,2026-09-13,6,C
+EMP-220,Miguel Sy,Rafael Mendoza,Engineering & Data,2026-06-26,1,A
+EMP-220,Miguel Sy,Rafael Mendoza,Engineering & Data,2026-06-26,2,C
+EMP-220,Miguel Sy,Rafael Mendoza,Engineering & Data,2026-06-26,3,D
+EMP-220,Miguel Sy,Rafael Mendoza,Engineering & Data,2026-06-26,4,A
+EMP-220,Miguel Sy,Rafael Mendoza,Engineering & Data,2026-06-26,5,A
+EMP-220,Miguel Sy,Rafael Mendoza,Engineering & Data,2026-06-26,6,B
+EMP-221,Adrian Flores,Patricia Lim,Engineering & Data,2026-09-20,1,D
+EMP-221,Adrian Flores,Patricia Lim,Engineering & Data,2026-09-20,2,C
+EMP-221,Adrian Flores,Patricia Lim,Engineering & Data,2026-09-20,3,D
+EMP-221,Adrian Flores,Patricia Lim,Engineering & Data,2026-09-20,4,A
+EMP-221,Adrian Flores,Patricia Lim,Engineering & Data,2026-09-20,5,C
+EMP-221,Adrian Flores,Patricia Lim,Engineering & Data,2026-09-20,6,B
+EMP-222,Danica Flores,David Santos,Engineering & Data,2026-08-17,1,A
+EMP-222,Danica Flores,David Santos,Engineering & Data,2026-08-17,2,B
+EMP-222,Danica Flores,David Santos,Engineering & Data,2026-08-17,3,A
+EMP-222,Danica Flores,David Santos,Engineering & Data,2026-08-17,4,B
+EMP-222,Danica Flores,David Santos,Engineering & Data,2026-08-17,5,A
+EMP-222,Danica Flores,David Santos,Engineering & Data,2026-08-17,6,B
+EMP-223,Nicole Gonzales,Clarissa Tan,Operations & Automation,2026-07-19,1,C
+EMP-223,Nicole Gonzales,Clarissa Tan,Operations & Automation,2026-07-19,2,B
+EMP-223,Nicole Gonzales,Clarissa Tan,Operations & Automation,2026-07-19,3,D
+EMP-223,Nicole Gonzales,Clarissa Tan,Operations & Automation,2026-07-19,4,B
+EMP-223,Nicole Gonzales,Clarissa Tan,Operations & Automation,2026-07-19,5,A
+EMP-223,Nicole Gonzales,Clarissa Tan,Operations & Automation,2026-07-19,6,C
+EMP-224,Jerome Santos,Hannah Torres,Operations & Automation,2026-09-01,1,C
+EMP-224,Jerome Santos,Hannah Torres,Operations & Automation,2026-09-01,2,C
+EMP-224,Jerome Santos,Hannah Torres,Operations & Automation,2026-09-01,3,D
+EMP-224,Jerome Santos,Hannah Torres,Operations & Automation,2026-09-01,4,A
+EMP-224,Jerome Santos,Hannah Torres,Operations & Automation,2026-09-01,5,B
+EMP-224,Jerome Santos,Hannah Torres,Operations & Automation,2026-09-01,6,B
+EMP-225,Rafael Torres,Bianca Villanueva,Business Analysis,2026-09-20,1,D
+EMP-225,Rafael Torres,Bianca Villanueva,Business Analysis,2026-09-20,2,B
+EMP-225,Rafael Torres,Bianca Villanueva,Business Analysis,2026-09-20,3,C
+EMP-225,Rafael Torres,Bianca Villanueva,Business Analysis,2026-09-20,4,D
+EMP-225,Rafael Torres,Bianca Villanueva,Business Analysis,2026-09-20,5,C
+EMP-225,Rafael Torres,Bianca Villanueva,Business Analysis,2026-09-20,6,C
+EMP-226,Tanya Cortez,Patricia Lim,Product & Strategy,2026-06-27,1,D
+EMP-226,Tanya Cortez,Patricia Lim,Product & Strategy,2026-06-27,2,D
+EMP-226,Tanya Cortez,Patricia Lim,Product & Strategy,2026-06-27,3,B
+EMP-226,Tanya Cortez,Patricia Lim,Product & Strategy,2026-06-27,4,A
+EMP-226,Tanya Cortez,Patricia Lim,Product & Strategy,2026-06-27,5,D
+EMP-226,Tanya Cortez,Patricia Lim,Product & Strategy,2026-06-27,6,D
+EMP-227,Bianca Rivera,Gabriel Navarro,Business Analysis,2026-07-03,1,D
+EMP-227,Bianca Rivera,Gabriel Navarro,Business Analysis,2026-07-03,2,D
+EMP-227,Bianca Rivera,Gabriel Navarro,Business Analysis,2026-07-03,3,A
+EMP-227,Bianca Rivera,Gabriel Navarro,Business Analysis,2026-07-03,4,A
+EMP-227,Bianca Rivera,Gabriel Navarro,Business Analysis,2026-07-03,5,A
+EMP-227,Bianca Rivera,Gabriel Navarro,Business Analysis,2026-07-03,6,C
+EMP-228,Joshua Valdez,Marco Reyes,Operations & Automation,2026-07-15,1,A
+EMP-228,Joshua Valdez,Marco Reyes,Operations & Automation,2026-07-15,2,A
+EMP-228,Joshua Valdez,Marco Reyes,Operations & Automation,2026-07-15,3,B
+EMP-228,Joshua Valdez,Marco Reyes,Operations & Automation,2026-07-15,4,A
+EMP-228,Joshua Valdez,Marco Reyes,Operations & Automation,2026-07-15,5,A
+EMP-228,Joshua Valdez,Marco Reyes,Operations & Automation,2026-07-15,6,B
+EMP-229,Nicole Bautista,Gabriel Navarro,Business Analysis,2026-06-15,1,D
+EMP-229,Nicole Bautista,Gabriel Navarro,Business Analysis,2026-06-15,2,B
+EMP-229,Nicole Bautista,Gabriel Navarro,Business Analysis,2026-06-15,3,C
+EMP-229,Nicole Bautista,Gabriel Navarro,Business Analysis,2026-06-15,4,D
+EMP-229,Nicole Bautista,Gabriel Navarro,Business Analysis,2026-06-15,5,D
+EMP-229,Nicole Bautista,Gabriel Navarro,Business Analysis,2026-06-15,6,C
+EMP-230,Mikaela Soriano,Clarissa Tan,Operations & Automation,2026-09-08,1,A
+EMP-230,Mikaela Soriano,Clarissa Tan,Operations & Automation,2026-09-08,2,C
+EMP-230,Mikaela Soriano,Clarissa Tan,Operations & Automation,2026-09-08,3,B
+EMP-230,Mikaela Soriano,Clarissa Tan,Operations & Automation,2026-09-08,4,B
+EMP-230,Mikaela Soriano,Clarissa Tan,Operations & Automation,2026-09-08,5,A
+EMP-230,Mikaela Soriano,Clarissa Tan,Operations & Automation,2026-09-08,6,C
+EMP-231,Patricia Reyes,Hannah Torres,Product & Strategy,2026-06-04,1,B
+EMP-231,Patricia Reyes,Hannah Torres,Product & Strategy,2026-06-04,2,D
+EMP-231,Patricia Reyes,Hannah Torres,Product & Strategy,2026-06-04,3,A
+EMP-231,Patricia Reyes,Hannah Torres,Product & Strategy,2026-06-04,4,B
+EMP-231,Patricia Reyes,Hannah Torres,Product & Strategy,2026-06-04,5,B
+EMP-231,Patricia Reyes,Hannah Torres,Product & Strategy,2026-06-04,6,D
+EMP-232,Alden Bautista,Patricia Lim,Engineering & Data,2026-09-15,1,D
+EMP-232,Alden Bautista,Patricia Lim,Engineering & Data,2026-09-15,2,C
+EMP-232,Alden Bautista,Patricia Lim,Engineering & Data,2026-09-15,3,B
+EMP-232,Alden Bautista,Patricia Lim,Engineering & Data,2026-09-15,4,A
+EMP-232,Alden Bautista,Patricia Lim,Engineering & Data,2026-09-15,5,A
+EMP-232,Alden Bautista,Patricia Lim,Engineering & Data,2026-09-15,6,D
+EMP-233,Patricia Castro,Hannah Torres,Operations & Automation,2026-07-27,1,B
+EMP-233,Patricia Castro,Hannah Torres,Operations & Automation,2026-07-27,2,D
+EMP-233,Patricia Castro,Hannah Torres,Operations & Automation,2026-07-27,3,C
+EMP-233,Patricia Castro,Hannah Torres,Operations & Automation,2026-07-27,4,A
+EMP-233,Patricia Castro,Hannah Torres,Operations & Automation,2026-07-27,5,B
+EMP-233,Patricia Castro,Hannah Torres,Operations & Automation,2026-07-27,6,B
+EMP-234,Mikaela Magno,Marco Reyes,Engineering & Data,2026-09-19,1,A
+EMP-234,Mikaela Magno,Marco Reyes,Engineering & Data,2026-09-19,2,B
+EMP-234,Mikaela Magno,Marco Reyes,Engineering & Data,2026-09-19,3,A
+EMP-234,Mikaela Magno,Marco Reyes,Engineering & Data,2026-09-19,4,C
+EMP-234,Mikaela Magno,Marco Reyes,Engineering & Data,2026-09-19,5,A
+EMP-234,Mikaela Magno,Marco Reyes,Engineering & Data,2026-09-19,6,D
+EMP-235,Paolo Castro,Elena Cruz,Business Analysis,2026-09-03,1,A
+EMP-235,Paolo Castro,Elena Cruz,Business Analysis,2026-09-03,2,B
+EMP-235,Paolo Castro,Elena Cruz,Business Analysis,2026-09-03,3,C
+EMP-235,Paolo Castro,Elena Cruz,Business Analysis,2026-09-03,4,D
+EMP-235,Paolo Castro,Elena Cruz,Business Analysis,2026-09-03,5,C
+EMP-235,Paolo Castro,Elena Cruz,Business Analysis,2026-09-03,6,B
+EMP-236,Ramon Chua,Hannah Torres,Product & Strategy,2026-09-03,1,A
+EMP-236,Ramon Chua,Hannah Torres,Product & Strategy,2026-09-03,2,C
+EMP-236,Ramon Chua,Hannah Torres,Product & Strategy,2026-09-03,3,B
+EMP-236,Ramon Chua,Hannah Torres,Product & Strategy,2026-09-03,4,C
+EMP-236,Ramon Chua,Hannah Torres,Product & Strategy,2026-09-03,5,D
+EMP-236,Ramon Chua,Hannah Torres,Product & Strategy,2026-09-03,6,A
+EMP-237,Paolo Flores,Patricia Lim,Product & Strategy,2026-09-27,1,D
+EMP-237,Paolo Flores,Patricia Lim,Product & Strategy,2026-09-27,2,D
+EMP-237,Paolo Flores,Patricia Lim,Product & Strategy,2026-09-27,3,C
+EMP-237,Paolo Flores,Patricia Lim,Product & Strategy,2026-09-27,4,A
+EMP-237,Paolo Flores,Patricia Lim,Product & Strategy,2026-09-27,5,B
+EMP-237,Paolo Flores,Patricia Lim,Product & Strategy,2026-09-27,6,A
+EMP-238,Hannah Torres,David Santos,Product & Strategy,2026-07-13,1,D
+EMP-238,Hannah Torres,David Santos,Product & Strategy,2026-07-13,2,A
+EMP-238,Hannah Torres,David Santos,Product & Strategy,2026-07-13,3,C
+EMP-238,Hannah Torres,David Santos,Product & Strategy,2026-07-13,4,B
+EMP-238,Hannah Torres,David Santos,Product & Strategy,2026-07-13,5,B
+EMP-238,Hannah Torres,David Santos,Product & Strategy,2026-07-13,6,B
+EMP-239,Andre Valdez,Patricia Lim,Engineering & Data,2026-09-17,1,D
+EMP-239,Andre Valdez,Patricia Lim,Engineering & Data,2026-09-17,2,B
+EMP-239,Andre Valdez,Patricia Lim,Engineering & Data,2026-09-17,3,B
+EMP-239,Andre Valdez,Patricia Lim,Engineering & Data,2026-09-17,4,B
+EMP-239,Andre Valdez,Patricia Lim,Engineering & Data,2026-09-17,5,B
+EMP-239,Andre Valdez,Patricia Lim,Engineering & Data,2026-09-17,6,D
+EMP-240,Janine Cortez,Clarissa Tan,Operations & Automation,2026-08-04,1,B
+EMP-240,Janine Cortez,Clarissa Tan,Operations & Automation,2026-08-04,2,A
+EMP-240,Janine Cortez,Clarissa Tan,Operations & Automation,2026-08-04,3,B
+EMP-240,Janine Cortez,Clarissa Tan,Operations & Automation,2026-08-04,4,D
+EMP-240,Janine Cortez,Clarissa Tan,Operations & Automation,2026-08-04,5,C
+EMP-240,Janine Cortez,Clarissa Tan,Operations & Automation,2026-08-04,6,A
+EMP-241,Sofia Aquino,Clarissa Tan,Business Analysis,2026-09-28,1,D
+EMP-241,Sofia Aquino,Clarissa Tan,Business Analysis,2026-09-28,2,A
+EMP-241,Sofia Aquino,Clarissa Tan,Business Analysis,2026-09-28,3,B
+EMP-241,Sofia Aquino,Clarissa Tan,Business Analysis,2026-09-28,4,B
+EMP-241,Sofia Aquino,Clarissa Tan,Business Analysis,2026-09-28,5,B
+EMP-241,Sofia Aquino,Clarissa Tan,Business Analysis,2026-09-28,6,C
+EMP-242,Gabriel Salazar,Patricia Lim,Operations & Automation,2026-06-26,1,B
+EMP-242,Gabriel Salazar,Patricia Lim,Operations & Automation,2026-06-26,2,A
+EMP-242,Gabriel Salazar,Patricia Lim,Operations & Automation,2026-06-26,3,C
+EMP-242,Gabriel Salazar,Patricia Lim,Operations & Automation,2026-06-26,4,A
+EMP-242,Gabriel Salazar,Patricia Lim,Operations & Automation,2026-06-26,5,C
+EMP-242,Gabriel Salazar,Patricia Lim,Operations & Automation,2026-06-26,6,C
+EMP-243,Bea Reyes,Kevin Ong,Business Analysis,2026-06-21,1,B
+EMP-243,Bea Reyes,Kevin Ong,Business Analysis,2026-06-21,2,D
+EMP-243,Bea Reyes,Kevin Ong,Business Analysis,2026-06-21,3,D
+EMP-243,Bea Reyes,Kevin Ong,Business Analysis,2026-06-21,4,B
+EMP-243,Bea Reyes,Kevin Ong,Business Analysis,2026-06-21,5,B
+EMP-243,Bea Reyes,Kevin Ong,Business Analysis,2026-06-21,6,D
+EMP-244,Enzo Bautista,Gabriel Navarro,Operations & Automation,2026-07-14,1,D
+EMP-244,Enzo Bautista,Gabriel Navarro,Operations & Automation,2026-07-14,2,A
+EMP-244,Enzo Bautista,Gabriel Navarro,Operations & Automation,2026-07-14,3,C
+EMP-244,Enzo Bautista,Gabriel Navarro,Operations & Automation,2026-07-14,4,D
+EMP-244,Enzo Bautista,Gabriel Navarro,Operations & Automation,2026-07-14,5,B
+EMP-244,Enzo Bautista,Gabriel Navarro,Operations & Automation,2026-07-14,6,B
+EMP-245,Katrina Ong,Gabriel Navarro,Product & Strategy,2026-07-21,1,A
+EMP-245,Katrina Ong,Gabriel Navarro,Product & Strategy,2026-07-21,2,C
+EMP-245,Katrina Ong,Gabriel Navarro,Product & Strategy,2026-07-21,3,C
+EMP-245,Katrina Ong,Gabriel Navarro,Product & Strategy,2026-07-21,4,B
+EMP-245,Katrina Ong,Gabriel Navarro,Product & Strategy,2026-07-21,5,A
+EMP-245,Katrina Ong,Gabriel Navarro,Product & Strategy,2026-07-21,6,A
+EMP-246,Vincent Mercado,Bianca Villanueva,Engineering & Data,2026-09-24,1,D
+EMP-246,Vincent Mercado,Bianca Villanueva,Engineering & Data,2026-09-24,2,A
+EMP-246,Vincent Mercado,Bianca Villanueva,Engineering & Data,2026-09-24,3,C
+EMP-246,Vincent Mercado,Bianca Villanueva,Engineering & Data,2026-09-24,4,B
+EMP-246,Vincent Mercado,Bianca Villanueva,Engineering & Data,2026-09-24,5,D
+EMP-246,Vincent Mercado,Bianca Villanueva,Engineering & Data,2026-09-24,6,A
+EMP-247,Joshua Castro,Kevin Ong,Operations & Automation,2026-07-15,1,C
+EMP-247,Joshua Castro,Kevin Ong,Operations & Automation,2026-07-15,2,A
+EMP-247,Joshua Castro,Kevin Ong,Operations & Automation,2026-07-15,3,B
+EMP-247,Joshua Castro,Kevin Ong,Operations & Automation,2026-07-15,4,C
+EMP-247,Joshua Castro,Kevin Ong,Operations & Automation,2026-07-15,5,A
+EMP-247,Joshua Castro,Kevin Ong,Operations & Automation,2026-07-15,6,A
+EMP-248,Denise Chua,Patricia Lim,Operations & Automation,2026-08-16,1,D
+EMP-248,Denise Chua,Patricia Lim,Operations & Automation,2026-08-16,2,A
+EMP-248,Denise Chua,Patricia Lim,Operations & Automation,2026-08-16,3,A
+EMP-248,Denise Chua,Patricia Lim,Operations & Automation,2026-08-16,4,D
+EMP-248,Denise Chua,Patricia Lim,Operations & Automation,2026-08-16,5,A
+EMP-248,Denise Chua,Patricia Lim,Operations & Automation,2026-08-16,6,D
+EMP-249,Andre Garcia,Gabriel Navarro,Operations & Automation,2026-08-13,1,D
+EMP-249,Andre Garcia,Gabriel Navarro,Operations & Automation,2026-08-13,2,D
+EMP-249,Andre Garcia,Gabriel Navarro,Operations & Automation,2026-08-13,3,A
+EMP-249,Andre Garcia,Gabriel Navarro,Operations & Automation,2026-08-13,4,D
+EMP-249,Andre Garcia,Gabriel Navarro,Operations & Automation,2026-08-13,5,B
+EMP-249,Andre Garcia,Gabriel Navarro,Operations & Automation,2026-08-13,6,D
+EMP-250,Carlo Lim,Patricia Lim,Product & Strategy,2026-07-29,1,C
+EMP-250,Carlo Lim,Patricia Lim,Product & Strategy,2026-07-29,2,D
+EMP-250,Carlo Lim,Patricia Lim,Product & Strategy,2026-07-29,3,D
+EMP-250,Carlo Lim,Patricia Lim,Product & Strategy,2026-07-29,4,C
+EMP-250,Carlo Lim,Patricia Lim,Product & Strategy,2026-07-29,5,B
+EMP-250,Carlo Lim,Patricia Lim,Product & Strategy,2026-07-29,6,C
+EMP-251,Alyssa Tan,Patricia Lim,Operations & Automation,2026-07-02,1,A
+EMP-251,Alyssa Tan,Patricia Lim,Operations & Automation,2026-07-02,2,B
+EMP-251,Alyssa Tan,Patricia Lim,Operations & Automation,2026-07-02,3,C
+EMP-251,Alyssa Tan,Patricia Lim,Operations & Automation,2026-07-02,4,B
+EMP-251,Alyssa Tan,Patricia Lim,Operations & Automation,2026-07-02,5,B
+EMP-251,Alyssa Tan,Patricia Lim,Operations & Automation,2026-07-02,6,A
+EMP-252,Kevin Ong,Patricia Lim,Product & Strategy,2026-09-21,1,A
+EMP-252,Kevin Ong,Patricia Lim,Product & Strategy,2026-09-21,2,D
+EMP-252,Kevin Ong,Patricia Lim,Product & Strategy,2026-09-21,3,A
+EMP-252,Kevin Ong,Patricia Lim,Product & Strategy,2026-09-21,4,C
+EMP-252,Kevin Ong,Patricia Lim,Product & Strategy,2026-09-21,5,C
+EMP-252,Kevin Ong,Patricia Lim,Product & Strategy,2026-09-21,6,B
+EMP-253,Ramon Soriano,Kevin Ong,Engineering & Data,2026-07-10,1,C
+EMP-253,Ramon Soriano,Kevin Ong,Engineering & Data,2026-07-10,2,B
+EMP-253,Ramon Soriano,Kevin Ong,Engineering & Data,2026-07-10,3,D
+EMP-253,Ramon Soriano,Kevin Ong,Engineering & Data,2026-07-10,4,D
+EMP-253,Ramon Soriano,Kevin Ong,Engineering & Data,2026-07-10,5,D
+EMP-253,Ramon Soriano,Kevin Ong,Engineering & Data,2026-07-10,6,A
+EMP-254,Kevin Dizon,Bianca Villanueva,Business Analysis,2026-07-31,1,C
+EMP-254,Kevin Dizon,Bianca Villanueva,Business Analysis,2026-07-31,2,D
+EMP-254,Kevin Dizon,Bianca Villanueva,Business Analysis,2026-07-31,3,B
+EMP-254,Kevin Dizon,Bianca Villanueva,Business Analysis,2026-07-31,4,D
+EMP-254,Kevin Dizon,Bianca Villanueva,Business Analysis,2026-07-31,5,A
+EMP-254,Kevin Dizon,Bianca Villanueva,Business Analysis,2026-07-31,6,D
+EMP-255,Camille Lim,Marco Reyes,Product & Strategy,2026-06-05,1,C
+EMP-255,Camille Lim,Marco Reyes,Product & Strategy,2026-06-05,2,A
+EMP-255,Camille Lim,Marco Reyes,Product & Strategy,2026-06-05,3,A
+EMP-255,Camille Lim,Marco Reyes,Product & Strategy,2026-06-05,4,D
+EMP-255,Camille Lim,Marco Reyes,Product & Strategy,2026-06-05,5,C
+EMP-255,Camille Lim,Marco Reyes,Product & Strategy,2026-06-05,6,B
+EMP-256,Bea Cortez,Elena Cruz,Business Analysis,2026-09-28,1,D
+EMP-256,Bea Cortez,Elena Cruz,Business Analysis,2026-09-28,2,B
+EMP-256,Bea Cortez,Elena Cruz,Business Analysis,2026-09-28,3,D
+EMP-256,Bea Cortez,Elena Cruz,Business Analysis,2026-09-28,4,A
+EMP-256,Bea Cortez,Elena Cruz,Business Analysis,2026-09-28,5,C
+EMP-256,Bea Cortez,Elena Cruz,Business Analysis,2026-09-28,6,B
+EMP-257,Jerome Tan,Patricia Lim,Operations & Automation,2026-07-27,1,D
+EMP-257,Jerome Tan,Patricia Lim,Operations & Automation,2026-07-27,2,C
+EMP-257,Jerome Tan,Patricia Lim,Operations & Automation,2026-07-27,3,B
+EMP-257,Jerome Tan,Patricia Lim,Operations & Automation,2026-07-27,4,C
+EMP-257,Jerome Tan,Patricia Lim,Operations & Automation,2026-07-27,5,B
+EMP-257,Jerome Tan,Patricia Lim,Operations & Automation,2026-07-27,6,B
+EMP-258,Vincent Dela Cruz,Hannah Torres,Business Analysis,2026-09-13,1,B
+EMP-258,Vincent Dela Cruz,Hannah Torres,Business Analysis,2026-09-13,2,B
+EMP-258,Vincent Dela Cruz,Hannah Torres,Business Analysis,2026-09-13,3,C
+EMP-258,Vincent Dela Cruz,Hannah Torres,Business Analysis,2026-09-13,4,D
+EMP-258,Vincent Dela Cruz,Hannah Torres,Business Analysis,2026-09-13,5,D
+EMP-258,Vincent Dela Cruz,Hannah Torres,Business Analysis,2026-09-13,6,D
+EMP-259,Paolo Reyes,Patricia Lim,Operations & Automation,2026-08-28,1,A
+EMP-259,Paolo Reyes,Patricia Lim,Operations & Automation,2026-08-28,2,A
+EMP-259,Paolo Reyes,Patricia Lim,Operations & Automation,2026-08-28,3,D
+EMP-259,Paolo Reyes,Patricia Lim,Operations & Automation,2026-08-28,4,C
+EMP-259,Paolo Reyes,Patricia Lim,Operations & Automation,2026-08-28,5,A
+EMP-259,Paolo Reyes,Patricia Lim,Operations & Automation,2026-08-28,6,B
+EMP-260,Mikaela Navarro,David Santos,Operations & Automation,2026-07-13,1,B
+EMP-260,Mikaela Navarro,David Santos,Operations & Automation,2026-07-13,2,D
+EMP-260,Mikaela Navarro,David Santos,Operations & Automation,2026-07-13,3,B
+EMP-260,Mikaela Navarro,David Santos,Operations & Automation,2026-07-13,4,C
+EMP-260,Mikaela Navarro,David Santos,Operations & Automation,2026-07-13,5,C
+EMP-260,Mikaela Navarro,David Santos,Operations & Automation,2026-07-13,6,D
+EMP-261,Miguel Tan,Patricia Lim,Engineering & Data,2026-08-24,1,C
+EMP-261,Miguel Tan,Patricia Lim,Engineering & Data,2026-08-24,2,D
+EMP-261,Miguel Tan,Patricia Lim,Engineering & Data,2026-08-24,3,C
+EMP-261,Miguel Tan,Patricia Lim,Engineering & Data,2026-08-24,4,B
+EMP-261,Miguel Tan,Patricia Lim,Engineering & Data,2026-08-24,5,C
+EMP-261,Miguel Tan,Patricia Lim,Engineering & Data,2026-08-24,6,A
+EMP-262,Trisha Rivera,Marco Reyes,Business Analysis,2026-07-21,1,D
+EMP-262,Trisha Rivera,Marco Reyes,Business Analysis,2026-07-21,2,B
+EMP-262,Trisha Rivera,Marco Reyes,Business Analysis,2026-07-21,3,C
+EMP-262,Trisha Rivera,Marco Reyes,Business Analysis,2026-07-21,4,B
+EMP-262,Trisha Rivera,Marco Reyes,Business Analysis,2026-07-21,5,B
+EMP-262,Trisha Rivera,Marco Reyes,Business Analysis,2026-07-21,6,A
+EMP-263,Gavin Sy,Bianca Villanueva,Operations & Automation,2026-08-28,1,D
+EMP-263,Gavin Sy,Bianca Villanueva,Operations & Automation,2026-08-28,2,C
+EMP-263,Gavin Sy,Bianca Villanueva,Operations & Automation,2026-08-28,3,C
+EMP-263,Gavin Sy,Bianca Villanueva,Operations & Automation,2026-08-28,4,A
+EMP-263,Gavin Sy,Bianca Villanueva,Operations & Automation,2026-08-28,5,C
+EMP-263,Gavin Sy,Bianca Villanueva,Operations & Automation,2026-08-28,6,C
+EMP-264,Kevin Dela Cruz,Patricia Lim,Engineering & Data,2026-08-30,1,A
+EMP-264,Kevin Dela Cruz,Patricia Lim,Engineering & Data,2026-08-30,2,A
+EMP-264,Kevin Dela Cruz,Patricia Lim,Engineering & Data,2026-08-30,3,D
+EMP-264,Kevin Dela Cruz,Patricia Lim,Engineering & Data,2026-08-30,4,B
+EMP-264,Kevin Dela Cruz,Patricia Lim,Engineering & Data,2026-08-30,5,C
+EMP-264,Kevin Dela Cruz,Patricia Lim,Engineering & Data,2026-08-30,6,D
+EMP-265,Jerome Navarro,Marco Reyes,Business Analysis,2026-08-28,1,D
+EMP-265,Jerome Navarro,Marco Reyes,Business Analysis,2026-08-28,2,C
+EMP-265,Jerome Navarro,Marco Reyes,Business Analysis,2026-08-28,3,D
+EMP-265,Jerome Navarro,Marco Reyes,Business Analysis,2026-08-28,4,B
+EMP-265,Jerome Navarro,Marco Reyes,Business Analysis,2026-08-28,5,C
+EMP-265,Jerome Navarro,Marco Reyes,Business Analysis,2026-08-28,6,B
+EMP-266,Vincent Dizon,Kevin Ong,Business Analysis,2026-06-29,1,D
+EMP-266,Vincent Dizon,Kevin Ong,Business Analysis,2026-06-29,2,C
+EMP-266,Vincent Dizon,Kevin Ong,Business Analysis,2026-06-29,3,B
+EMP-266,Vincent Dizon,Kevin Ong,Business Analysis,2026-06-29,4,D
+EMP-266,Vincent Dizon,Kevin Ong,Business Analysis,2026-06-29,5,A
+EMP-266,Vincent Dizon,Kevin Ong,Business Analysis,2026-06-29,6,C
+EMP-267,Joshua Santos,Gabriel Navarro,Operations & Automation,2026-07-31,1,A
+EMP-267,Joshua Santos,Gabriel Navarro,Operations & Automation,2026-07-31,2,C
+EMP-267,Joshua Santos,Gabriel Navarro,Operations & Automation,2026-07-31,3,C
+EMP-267,Joshua Santos,Gabriel Navarro,Operations & Automation,2026-07-31,4,D
+EMP-267,Joshua Santos,Gabriel Navarro,Operations & Automation,2026-07-31,5,C
+EMP-267,Joshua Santos,Gabriel Navarro,Operations & Automation,2026-07-31,6,D
+EMP-268,Vincent Flores,Elena Cruz,Business Analysis,2026-06-16,1,D
+EMP-268,Vincent Flores,Elena Cruz,Business Analysis,2026-06-16,2,C
+EMP-268,Vincent Flores,Elena Cruz,Business Analysis,2026-06-16,3,C
+EMP-268,Vincent Flores,Elena Cruz,Business Analysis,2026-06-16,4,D
+EMP-268,Vincent Flores,Elena Cruz,Business Analysis,2026-06-16,5,C
+EMP-268,Vincent Flores,Elena Cruz,Business Analysis,2026-06-16,6,B
+EMP-269,Tanya Ramos,Clarissa Tan,Business Analysis,2026-06-04,1,D
+EMP-269,Tanya Ramos,Clarissa Tan,Business Analysis,2026-06-04,2,B
+EMP-269,Tanya Ramos,Clarissa Tan,Business Analysis,2026-06-04,3,C
+EMP-269,Tanya Ramos,Clarissa Tan,Business Analysis,2026-06-04,4,D
+EMP-269,Tanya Ramos,Clarissa Tan,Business Analysis,2026-06-04,5,C
+EMP-269,Tanya Ramos,Clarissa Tan,Business Analysis,2026-06-04,6,A
+EMP-270,Tanya Gonzales,Bianca Villanueva,Engineering & Data,2026-08-13,1,A
+EMP-270,Tanya Gonzales,Bianca Villanueva,Engineering & Data,2026-08-13,2,B
+EMP-270,Tanya Gonzales,Bianca Villanueva,Engineering & Data,2026-08-13,3,D
+EMP-270,Tanya Gonzales,Bianca Villanueva,Engineering & Data,2026-08-13,4,B
+EMP-270,Tanya Gonzales,Bianca Villanueva,Engineering & Data,2026-08-13,5,A
+EMP-270,Tanya Gonzales,Bianca Villanueva,Engineering & Data,2026-08-13,6,D
+EMP-271,Mikaela Mercado,Gabriel Navarro,Product & Strategy,2026-08-26,1,C
+EMP-271,Mikaela Mercado,Gabriel Navarro,Product & Strategy,2026-08-26,2,C
+EMP-271,Mikaela Mercado,Gabriel Navarro,Product & Strategy,2026-08-26,3,C
+EMP-271,Mikaela Mercado,Gabriel Navarro,Product & Strategy,2026-08-26,4,C
+EMP-271,Mikaela Mercado,Gabriel Navarro,Product & Strategy,2026-08-26,5,B
+EMP-271,Mikaela Mercado,Gabriel Navarro,Product & Strategy,2026-08-26,6,D
+EMP-272,Andre Castro,Clarissa Tan,Business Analysis,2026-06-01,1,C
+EMP-272,Andre Castro,Clarissa Tan,Business Analysis,2026-06-01,2,C
+EMP-272,Andre Castro,Clarissa Tan,Business Analysis,2026-06-01,3,A
+EMP-272,Andre Castro,Clarissa Tan,Business Analysis,2026-06-01,4,D
+EMP-272,Andre Castro,Clarissa Tan,Business Analysis,2026-06-01,5,C
+EMP-272,Andre Castro,Clarissa Tan,Business Analysis,2026-06-01,6,D
+EMP-273,Clarisse Tan,Hannah Torres,Engineering & Data,2026-06-04,1,C
+EMP-273,Clarisse Tan,Hannah Torres,Engineering & Data,2026-06-04,2,C
+EMP-273,Clarisse Tan,Hannah Torres,Engineering & Data,2026-06-04,3,D
+EMP-273,Clarisse Tan,Hannah Torres,Engineering & Data,2026-06-04,4,C
+EMP-273,Clarisse Tan,Hannah Torres,Engineering & Data,2026-06-04,5,A
+EMP-273,Clarisse Tan,Hannah Torres,Engineering & Data,2026-06-04,6,D
+EMP-274,Clarisse Gonzales,Clarissa Tan,Business Analysis,2026-08-08,1,B
+EMP-274,Clarisse Gonzales,Clarissa Tan,Business Analysis,2026-08-08,2,A
+EMP-274,Clarisse Gonzales,Clarissa Tan,Business Analysis,2026-08-08,3,B
+EMP-274,Clarisse Gonzales,Clarissa Tan,Business Analysis,2026-08-08,4,B
+EMP-274,Clarisse Gonzales,Clarissa Tan,Business Analysis,2026-08-08,5,C
+EMP-274,Clarisse Gonzales,Clarissa Tan,Business Analysis,2026-08-08,6,A
+EMP-275,Alden Castro,Marco Reyes,Engineering & Data,2026-09-21,1,D
+EMP-275,Alden Castro,Marco Reyes,Engineering & Data,2026-09-21,2,A
+EMP-275,Alden Castro,Marco Reyes,Engineering & Data,2026-09-21,3,D
+EMP-275,Alden Castro,Marco Reyes,Engineering & Data,2026-09-21,4,C
+EMP-275,Alden Castro,Marco Reyes,Engineering & Data,2026-09-21,5,D
+EMP-275,Alden Castro,Marco Reyes,Engineering & Data,2026-09-21,6,A
+EMP-276,Celine Reyes,Marco Reyes,Business Analysis,2026-09-25,1,C
+EMP-276,Celine Reyes,Marco Reyes,Business Analysis,2026-09-25,2,C
+EMP-276,Celine Reyes,Marco Reyes,Business Analysis,2026-09-25,3,A
+EMP-276,Celine Reyes,Marco Reyes,Business Analysis,2026-09-25,4,A
+EMP-276,Celine Reyes,Marco Reyes,Business Analysis,2026-09-25,5,D
+EMP-276,Celine Reyes,Marco Reyes,Business Analysis,2026-09-25,6,D
+EMP-277,Jerome Flores,David Santos,Business Analysis,2026-08-19,1,B
+EMP-277,Jerome Flores,David Santos,Business Analysis,2026-08-19,2,B
+EMP-277,Jerome Flores,David Santos,Business Analysis,2026-08-19,3,B
+EMP-277,Jerome Flores,David Santos,Business Analysis,2026-08-19,4,A
+EMP-277,Jerome Flores,David Santos,Business Analysis,2026-08-19,5,A
+EMP-277,Jerome Flores,David Santos,Business Analysis,2026-08-19,6,C
+EMP-278,Bianca Reyes,Clarissa Tan,Operations & Automation,2026-08-02,1,D
+EMP-278,Bianca Reyes,Clarissa Tan,Operations & Automation,2026-08-02,2,B
+EMP-278,Bianca Reyes,Clarissa Tan,Operations & Automation,2026-08-02,3,C
+EMP-278,Bianca Reyes,Clarissa Tan,Operations & Automation,2026-08-02,4,D
+EMP-278,Bianca Reyes,Clarissa Tan,Operations & Automation,2026-08-02,5,C
+EMP-278,Bianca Reyes,Clarissa Tan,Operations & Automation,2026-08-02,6,D
+EMP-279,Danica Bautista,Hannah Torres,Operations & Automation,2026-07-26,1,D
+EMP-279,Danica Bautista,Hannah Torres,Operations & Automation,2026-07-26,2,D
+EMP-279,Danica Bautista,Hannah Torres,Operations & Automation,2026-07-26,3,B
+EMP-279,Danica Bautista,Hannah Torres,Operations & Automation,2026-07-26,4,A
+EMP-279,Danica Bautista,Hannah Torres,Operations & Automation,2026-07-26,5,B
+EMP-279,Danica Bautista,Hannah Torres,Operations & Automation,2026-07-26,6,D
+EMP-280,Leo Villanueva,Rafael Mendoza,Business Analysis,2026-08-25,1,D
+EMP-280,Leo Villanueva,Rafael Mendoza,Business Analysis,2026-08-25,2,B
+EMP-280,Leo Villanueva,Rafael Mendoza,Business Analysis,2026-08-25,3,C
+EMP-280,Leo Villanueva,Rafael Mendoza,Business Analysis,2026-08-25,4,C
+EMP-280,Leo Villanueva,Rafael Mendoza,Business Analysis,2026-08-25,5,C
+EMP-280,Leo Villanueva,Rafael Mendoza,Business Analysis,2026-08-25,6,C
+EMP-281,Andre Castro,Marco Reyes,Engineering & Data,2026-09-03,1,C
+EMP-281,Andre Castro,Marco Reyes,Engineering & Data,2026-09-03,2,C
+EMP-281,Andre Castro,Marco Reyes,Engineering & Data,2026-09-03,3,D
+EMP-281,Andre Castro,Marco Reyes,Engineering & Data,2026-09-03,4,A
+EMP-281,Andre Castro,Marco Reyes,Engineering & Data,2026-09-03,5,C
+EMP-281,Andre Castro,Marco Reyes,Engineering & Data,2026-09-03,6,A
+EMP-282,Gavin Chua,David Santos,Business Analysis,2026-06-05,1,B
+EMP-282,Gavin Chua,David Santos,Business Analysis,2026-06-05,2,B
+EMP-282,Gavin Chua,David Santos,Business Analysis,2026-06-05,3,A
+EMP-282,Gavin Chua,David Santos,Business Analysis,2026-06-05,4,B
+EMP-282,Gavin Chua,David Santos,Business Analysis,2026-06-05,5,C
+EMP-282,Gavin Chua,David Santos,Business Analysis,2026-06-05,6,D
+EMP-283,Vincent Dizon,Elena Cruz,Business Analysis,2026-09-27,1,A
+EMP-283,Vincent Dizon,Elena Cruz,Business Analysis,2026-09-27,2,D
+EMP-283,Vincent Dizon,Elena Cruz,Business Analysis,2026-09-27,3,B
+EMP-283,Vincent Dizon,Elena Cruz,Business Analysis,2026-09-27,4,B
+EMP-283,Vincent Dizon,Elena Cruz,Business Analysis,2026-09-27,5,B
+EMP-283,Vincent Dizon,Elena Cruz,Business Analysis,2026-09-27,6,A
+EMP-284,Mikaela Lim,Clarissa Tan,Engineering & Data,2026-08-23,1,C
+EMP-284,Mikaela Lim,Clarissa Tan,Engineering & Data,2026-08-23,2,A
+EMP-284,Mikaela Lim,Clarissa Tan,Engineering & Data,2026-08-23,3,B
+EMP-284,Mikaela Lim,Clarissa Tan,Engineering & Data,2026-08-23,4,B
+EMP-284,Mikaela Lim,Clarissa Tan,Engineering & Data,2026-08-23,5,D
+EMP-284,Mikaela Lim,Clarissa Tan,Engineering & Data,2026-08-23,6,D
+EMP-285,Rafael Garcia,Marco Reyes,Product & Strategy,2026-06-21,1,D
+EMP-285,Rafael Garcia,Marco Reyes,Product & Strategy,2026-06-21,2,A
+EMP-285,Rafael Garcia,Marco Reyes,Product & Strategy,2026-06-21,3,A
+EMP-285,Rafael Garcia,Marco Reyes,Product & Strategy,2026-06-21,4,C
+EMP-285,Rafael Garcia,Marco Reyes,Product & Strategy,2026-06-21,5,B
+EMP-285,Rafael Garcia,Marco Reyes,Product & Strategy,2026-06-21,6,A
+EMP-286,Bea Dela Cruz,Gabriel Navarro,Product & Strategy,2026-08-24,1,A
+EMP-286,Bea Dela Cruz,Gabriel Navarro,Product & Strategy,2026-08-24,2,B
+EMP-286,Bea Dela Cruz,Gabriel Navarro,Product & Strategy,2026-08-24,3,B
+EMP-286,Bea Dela Cruz,Gabriel Navarro,Product & Strategy,2026-08-24,4,B
+EMP-286,Bea Dela Cruz,Gabriel Navarro,Product & Strategy,2026-08-24,5,D
+EMP-286,Bea Dela Cruz,Gabriel Navarro,Product & Strategy,2026-08-24,6,A
+EMP-287,Ivan Aquino,Clarissa Tan,Product & Strategy,2026-09-24,1,D
+EMP-287,Ivan Aquino,Clarissa Tan,Product & Strategy,2026-09-24,2,D
+EMP-287,Ivan Aquino,Clarissa Tan,Product & Strategy,2026-09-24,3,D
+EMP-287,Ivan Aquino,Clarissa Tan,Product & Strategy,2026-09-24,4,B
+EMP-287,Ivan Aquino,Clarissa Tan,Product & Strategy,2026-09-24,5,A
+EMP-287,Ivan Aquino,Clarissa Tan,Product & Strategy,2026-09-24,6,A
+EMP-288,Jillian Garcia,Kevin Ong,Operations & Automation,2026-06-24,1,D
+EMP-288,Jillian Garcia,Kevin Ong,Operations & Automation,2026-06-24,2,B
+EMP-288,Jillian Garcia,Kevin Ong,Operations & Automation,2026-06-24,3,B
+EMP-288,Jillian Garcia,Kevin Ong,Operations & Automation,2026-06-24,4,C
+EMP-288,Jillian Garcia,Kevin Ong,Operations & Automation,2026-06-24,5,C
+EMP-288,Jillian Garcia,Kevin Ong,Operations & Automation,2026-06-24,6,C
+EMP-289,Danica Castro,David Santos,Operations & Automation,2026-06-26,1,B
+EMP-289,Danica Castro,David Santos,Operations & Automation,2026-06-26,2,A
+EMP-289,Danica Castro,David Santos,Operations & Automation,2026-06-26,3,D
+EMP-289,Danica Castro,David Santos,Operations & Automation,2026-06-26,4,C
+EMP-289,Danica Castro,David Santos,Operations & Automation,2026-06-26,5,C
+EMP-289,Danica Castro,David Santos,Operations & Automation,2026-06-26,6,A
+EMP-290,Gavin Soriano,Hannah Torres,Product & Strategy,2026-09-19,1,D
+EMP-290,Gavin Soriano,Hannah Torres,Product & Strategy,2026-09-19,2,D
+EMP-290,Gavin Soriano,Hannah Torres,Product & Strategy,2026-09-19,3,A
+EMP-290,Gavin Soriano,Hannah Torres,Product & Strategy,2026-09-19,4,B
+EMP-290,Gavin Soriano,Hannah Torres,Product & Strategy,2026-09-19,5,B
+EMP-290,Gavin Soriano,Hannah Torres,Product & Strategy,2026-09-19,6,B
+EMP-291,Patricia Pangilinan,Elena Cruz,Product & Strategy,2026-06-16,1,D
+EMP-291,Patricia Pangilinan,Elena Cruz,Product & Strategy,2026-06-16,2,B
+EMP-291,Patricia Pangilinan,Elena Cruz,Product & Strategy,2026-06-16,3,B
+EMP-291,Patricia Pangilinan,Elena Cruz,Product & Strategy,2026-06-16,4,C
+EMP-291,Patricia Pangilinan,Elena Cruz,Product & Strategy,2026-06-16,5,A
+EMP-291,Patricia Pangilinan,Elena Cruz,Product & Strategy,2026-06-16,6,C
+EMP-292,Alden Valdez,Hannah Torres,Business Analysis,2026-06-23,1,B
+EMP-292,Alden Valdez,Hannah Torres,Business Analysis,2026-06-23,2,A
+EMP-292,Alden Valdez,Hannah Torres,Business Analysis,2026-06-23,3,B
+EMP-292,Alden Valdez,Hannah Torres,Business Analysis,2026-06-23,4,D
+EMP-292,Alden Valdez,Hannah Torres,Business Analysis,2026-06-23,5,B
+EMP-292,Alden Valdez,Hannah Torres,Business Analysis,2026-06-23,6,C
+EMP-293,Mikaela Aquino,Patricia Lim,Business Analysis,2026-07-21,1,A
+EMP-293,Mikaela Aquino,Patricia Lim,Business Analysis,2026-07-21,2,A
+EMP-293,Mikaela Aquino,Patricia Lim,Business Analysis,2026-07-21,3,B
+EMP-293,Mikaela Aquino,Patricia Lim,Business Analysis,2026-07-21,4,D
+EMP-293,Mikaela Aquino,Patricia Lim,Business Analysis,2026-07-21,5,B
+EMP-293,Mikaela Aquino,Patricia Lim,Business Analysis,2026-07-21,6,A
+EMP-294,Ivan Cortez,Hannah Torres,Business Analysis,2026-06-11,1,B
+EMP-294,Ivan Cortez,Hannah Torres,Business Analysis,2026-06-11,2,D
+EMP-294,Ivan Cortez,Hannah Torres,Business Analysis,2026-06-11,3,D
+EMP-294,Ivan Cortez,Hannah Torres,Business Analysis,2026-06-11,4,C
+EMP-294,Ivan Cortez,Hannah Torres,Business Analysis,2026-06-11,5,C
+EMP-294,Ivan Cortez,Hannah Torres,Business Analysis,2026-06-11,6,A
+EMP-295,Joshua Villanueva,David Santos,Business Analysis,2026-08-08,1,C
+EMP-295,Joshua Villanueva,David Santos,Business Analysis,2026-08-08,2,A
+EMP-295,Joshua Villanueva,David Santos,Business Analysis,2026-08-08,3,C
+EMP-295,Joshua Villanueva,David Santos,Business Analysis,2026-08-08,4,D
+EMP-295,Joshua Villanueva,David Santos,Business Analysis,2026-08-08,5,C
+EMP-295,Joshua Villanueva,David Santos,Business Analysis,2026-08-08,6,A
+EMP-296,Danica Sy,Elena Cruz,Product & Strategy,2026-07-27,1,B
+EMP-296,Danica Sy,Elena Cruz,Product & Strategy,2026-07-27,2,B
+EMP-296,Danica Sy,Elena Cruz,Product & Strategy,2026-07-27,3,B
+EMP-296,Danica Sy,Elena Cruz,Product & Strategy,2026-07-27,4,B
+EMP-296,Danica Sy,Elena Cruz,Product & Strategy,2026-07-27,5,D
+EMP-296,Danica Sy,Elena Cruz,Product & Strategy,2026-07-27,6,C
+EMP-297,Adrian Bautista,Patricia Lim,Operations & Automation,2026-09-28,1,B
+EMP-297,Adrian Bautista,Patricia Lim,Operations & Automation,2026-09-28,2,C
+EMP-297,Adrian Bautista,Patricia Lim,Operations & Automation,2026-09-28,3,B
+EMP-297,Adrian Bautista,Patricia Lim,Operations & Automation,2026-09-28,4,B
+EMP-297,Adrian Bautista,Patricia Lim,Operations & Automation,2026-09-28,5,C
+EMP-297,Adrian Bautista,Patricia Lim,Operations & Automation,2026-09-28,6,B
+EMP-298,Gavin Chua,Rafael Mendoza,Business Analysis,2026-09-24,1,B
+EMP-298,Gavin Chua,Rafael Mendoza,Business Analysis,2026-09-24,2,D
+EMP-298,Gavin Chua,Rafael Mendoza,Business Analysis,2026-09-24,3,B
+EMP-298,Gavin Chua,Rafael Mendoza,Business Analysis,2026-09-24,4,A
+EMP-298,Gavin Chua,Rafael Mendoza,Business Analysis,2026-09-24,5,A
+EMP-298,Gavin Chua,Rafael Mendoza,Business Analysis,2026-09-24,6,A
+EMP-299,Paolo Torres,Rafael Mendoza,Engineering & Data,2026-06-21,1,D
+EMP-299,Paolo Torres,Rafael Mendoza,Engineering & Data,2026-06-21,2,C
+EMP-299,Paolo Torres,Rafael Mendoza,Engineering & Data,2026-06-21,3,C
+EMP-299,Paolo Torres,Rafael Mendoza,Engineering & Data,2026-06-21,4,C
+EMP-299,Paolo Torres,Rafael Mendoza,Engineering & Data,2026-06-21,5,B
+EMP-299,Paolo Torres,Rafael Mendoza,Engineering & Data,2026-06-21,6,B
+EMP-300,Ramon Flores,Marco Reyes,Operations & Automation,2026-08-05,1,D
+EMP-300,Ramon Flores,Marco Reyes,Operations & Automation,2026-08-05,2,B
+EMP-300,Ramon Flores,Marco Reyes,Operations & Automation,2026-08-05,3,B
+EMP-300,Ramon Flores,Marco Reyes,Operations & Automation,2026-08-05,4,C
+EMP-300,Ramon Flores,Marco Reyes,Operations & Automation,2026-08-05,5,B
+EMP-300,Ramon Flores,Marco Reyes,Operations & Automation,2026-08-05,6,A
+EMP-301,Denise Ong,Gabriel Navarro,Operations & Automation,2026-08-01,1,C
+EMP-301,Denise Ong,Gabriel Navarro,Operations & Automation,2026-08-01,2,B
+EMP-301,Denise Ong,Gabriel Navarro,Operations & Automation,2026-08-01,3,C
+EMP-301,Denise Ong,Gabriel Navarro,Operations & Automation,2026-08-01,4,D
+EMP-301,Denise Ong,Gabriel Navarro,Operations & Automation,2026-08-01,5,B
+EMP-301,Denise Ong,Gabriel Navarro,Operations & Automation,2026-08-01,6,A
+EMP-302,Camille Pangilinan,Clarissa Tan,Operations & Automation,2026-07-24,1,A
+EMP-302,Camille Pangilinan,Clarissa Tan,Operations & Automation,2026-07-24,2,C
+EMP-302,Camille Pangilinan,Clarissa Tan,Operations & Automation,2026-07-24,3,A
+EMP-302,Camille Pangilinan,Clarissa Tan,Operations & Automation,2026-07-24,4,B
+EMP-302,Camille Pangilinan,Clarissa Tan,Operations & Automation,2026-07-24,5,A
+EMP-302,Camille Pangilinan,Clarissa Tan,Operations & Automation,2026-07-24,6,A
+EMP-303,Adrian Bautista,Bianca Villanueva,Operations & Automation,2026-06-27,1,D
+EMP-303,Adrian Bautista,Bianca Villanueva,Operations & Automation,2026-06-27,2,B
+EMP-303,Adrian Bautista,Bianca Villanueva,Operations & Automation,2026-06-27,3,A
+EMP-303,Adrian Bautista,Bianca Villanueva,Operations & Automation,2026-06-27,4,A
+EMP-303,Adrian Bautista,Bianca Villanueva,Operations & Automation,2026-06-27,5,B
+EMP-303,Adrian Bautista,Bianca Villanueva,Operations & Automation,2026-06-27,6,C
+EMP-304,Bea Rivera,David Santos,Engineering & Data,2026-07-29,1,A
+EMP-304,Bea Rivera,David Santos,Engineering & Data,2026-07-29,2,C
+EMP-304,Bea Rivera,David Santos,Engineering & Data,2026-07-29,3,D
+EMP-304,Bea Rivera,David Santos,Engineering & Data,2026-07-29,4,D
+EMP-304,Bea Rivera,David Santos,Engineering & Data,2026-07-29,5,C
+EMP-304,Bea Rivera,David Santos,Engineering & Data,2026-07-29,6,C
+EMP-305,Katrina Chua,Clarissa Tan,Business Analysis,2026-09-10,1,C
+EMP-305,Katrina Chua,Clarissa Tan,Business Analysis,2026-09-10,2,C
+EMP-305,Katrina Chua,Clarissa Tan,Business Analysis,2026-09-10,3,A
+EMP-305,Katrina Chua,Clarissa Tan,Business Analysis,2026-09-10,4,D
+EMP-305,Katrina Chua,Clarissa Tan,Business Analysis,2026-09-10,5,A
+EMP-305,Katrina Chua,Clarissa Tan,Business Analysis,2026-09-10,6,A
+EMP-306,Bea Cruz,Bianca Villanueva,Engineering & Data,2026-08-17,1,C
+EMP-306,Bea Cruz,Bianca Villanueva,Engineering & Data,2026-08-17,2,A
+EMP-306,Bea Cruz,Bianca Villanueva,Engineering & Data,2026-08-17,3,A
+EMP-306,Bea Cruz,Bianca Villanueva,Engineering & Data,2026-08-17,4,D
+EMP-306,Bea Cruz,Bianca Villanueva,Engineering & Data,2026-08-17,5,A
+EMP-306,Bea Cruz,Bianca Villanueva,Engineering & Data,2026-08-17,6,D
+EMP-307,Gabriel Cortez,Elena Cruz,Business Analysis,2026-07-13,1,C
+EMP-307,Gabriel Cortez,Elena Cruz,Business Analysis,2026-07-13,2,D
+EMP-307,Gabriel Cortez,Elena Cruz,Business Analysis,2026-07-13,3,A
+EMP-307,Gabriel Cortez,Elena Cruz,Business Analysis,2026-07-13,4,B
+EMP-307,Gabriel Cortez,Elena Cruz,Business Analysis,2026-07-13,5,C
+EMP-307,Gabriel Cortez,Elena Cruz,Business Analysis,2026-07-13,6,B
+EMP-308,Joshua Pangilinan,Patricia Lim,Operations & Automation,2026-06-26,1,C
+EMP-308,Joshua Pangilinan,Patricia Lim,Operations & Automation,2026-06-26,2,B
+EMP-308,Joshua Pangilinan,Patricia Lim,Operations & Automation,2026-06-26,3,B
+EMP-308,Joshua Pangilinan,Patricia Lim,Operations & Automation,2026-06-26,4,A
+EMP-308,Joshua Pangilinan,Patricia Lim,Operations & Automation,2026-06-26,5,C
+EMP-308,Joshua Pangilinan,Patricia Lim,Operations & Automation,2026-06-26,6,B
+EMP-309,Gavin Villanueva,Rafael Mendoza,Operations & Automation,2026-07-18,1,D
+EMP-309,Gavin Villanueva,Rafael Mendoza,Operations & Automation,2026-07-18,2,A
+EMP-309,Gavin Villanueva,Rafael Mendoza,Operations & Automation,2026-07-18,3,D
+EMP-309,Gavin Villanueva,Rafael Mendoza,Operations & Automation,2026-07-18,4,D
+EMP-309,Gavin Villanueva,Rafael Mendoza,Operations & Automation,2026-07-18,5,A
+EMP-309,Gavin Villanueva,Rafael Mendoza,Operations & Automation,2026-07-18,6,D
+EMP-310,Gavin Cortez,David Santos,Product & Strategy,2026-08-22,1,D
+EMP-310,Gavin Cortez,David Santos,Product & Strategy,2026-08-22,2,A
+EMP-310,Gavin Cortez,David Santos,Product & Strategy,2026-08-22,3,B
+EMP-310,Gavin Cortez,David Santos,Product & Strategy,2026-08-22,4,D
+EMP-310,Gavin Cortez,David Santos,Product & Strategy,2026-08-22,5,C
+EMP-310,Gavin Cortez,David Santos,Product & Strategy,2026-08-22,6,A
+EMP-311,Gabriel Rivera,Patricia Lim,Engineering & Data,2026-09-12,1,C
+EMP-311,Gabriel Rivera,Patricia Lim,Engineering & Data,2026-09-12,2,B
+EMP-311,Gabriel Rivera,Patricia Lim,Engineering & Data,2026-09-12,3,B
+EMP-311,Gabriel Rivera,Patricia Lim,Engineering & Data,2026-09-12,4,B
+EMP-311,Gabriel Rivera,Patricia Lim,Engineering & Data,2026-09-12,5,C
+EMP-311,Gabriel Rivera,Patricia Lim,Engineering & Data,2026-09-12,6,C
+EMP-312,Adrian Garcia,David Santos,Engineering & Data,2026-08-07,1,B
+EMP-312,Adrian Garcia,David Santos,Engineering & Data,2026-08-07,2,D
+EMP-312,Adrian Garcia,David Santos,Engineering & Data,2026-08-07,3,D
+EMP-312,Adrian Garcia,David Santos,Engineering & Data,2026-08-07,4,C
+EMP-312,Adrian Garcia,David Santos,Engineering & Data,2026-08-07,5,C
+EMP-312,Adrian Garcia,David Santos,Engineering & Data,2026-08-07,6,C
+EMP-313,Leo Castro,Gabriel Navarro,Engineering & Data,2026-09-09,1,A
+EMP-313,Leo Castro,Gabriel Navarro,Engineering & Data,2026-09-09,2,B
+EMP-313,Leo Castro,Gabriel Navarro,Engineering & Data,2026-09-09,3,A
+EMP-313,Leo Castro,Gabriel Navarro,Engineering & Data,2026-09-09,4,B
+EMP-313,Leo Castro,Gabriel Navarro,Engineering & Data,2026-09-09,5,B
+EMP-313,Leo Castro,Gabriel Navarro,Engineering & Data,2026-09-09,6,B
+EMP-314,Celine Magno,Hannah Torres,Engineering & Data,2026-07-07,1,B
+EMP-314,Celine Magno,Hannah Torres,Engineering & Data,2026-07-07,2,A
+EMP-314,Celine Magno,Hannah Torres,Engineering & Data,2026-07-07,3,B
+EMP-314,Celine Magno,Hannah Torres,Engineering & Data,2026-07-07,4,B
+EMP-314,Celine Magno,Hannah Torres,Engineering & Data,2026-07-07,5,C
+EMP-314,Celine Magno,Hannah Torres,Engineering & Data,2026-07-07,6,A
+EMP-315,Patricia Magno,Elena Cruz,Engineering & Data,2026-08-07,1,A
+EMP-315,Patricia Magno,Elena Cruz,Engineering & Data,2026-08-07,2,B
+EMP-315,Patricia Magno,Elena Cruz,Engineering & Data,2026-08-07,3,C
+EMP-315,Patricia Magno,Elena Cruz,Engineering & Data,2026-08-07,4,C
+EMP-315,Patricia Magno,Elena Cruz,Engineering & Data,2026-08-07,5,C
+EMP-315,Patricia Magno,Elena Cruz,Engineering & Data,2026-08-07,6,A
+EMP-316,Hannah Mercado,Rafael Mendoza,Operations & Automation,2026-06-12,1,B
+EMP-316,Hannah Mercado,Rafael Mendoza,Operations & Automation,2026-06-12,2,D
+EMP-316,Hannah Mercado,Rafael Mendoza,Operations & Automation,2026-06-12,3,B
+EMP-316,Hannah Mercado,Rafael Mendoza,Operations & Automation,2026-06-12,4,D
+EMP-316,Hannah Mercado,Rafael Mendoza,Operations & Automation,2026-06-12,5,C
+EMP-316,Hannah Mercado,Rafael Mendoza,Operations & Automation,2026-06-12,6,C
+EMP-317,Bea Chua,Marco Reyes,Business Analysis,2026-07-31,1,A
+EMP-317,Bea Chua,Marco Reyes,Business Analysis,2026-07-31,2,A
+EMP-317,Bea Chua,Marco Reyes,Business Analysis,2026-07-31,3,D
+EMP-317,Bea Chua,Marco Reyes,Business Analysis,2026-07-31,4,A
+EMP-317,Bea Chua,Marco Reyes,Business Analysis,2026-07-31,5,A
+EMP-317,Bea Chua,Marco Reyes,Business Analysis,2026-07-31,6,D
+EMP-318,Alyssa Mercado,Patricia Lim,Business Analysis,2026-07-03,1,D
+EMP-318,Alyssa Mercado,Patricia Lim,Business Analysis,2026-07-03,2,D
+EMP-318,Alyssa Mercado,Patricia Lim,Business Analysis,2026-07-03,3,C
+EMP-318,Alyssa Mercado,Patricia Lim,Business Analysis,2026-07-03,4,C
+EMP-318,Alyssa Mercado,Patricia Lim,Business Analysis,2026-07-03,5,D
+EMP-318,Alyssa Mercado,Patricia Lim,Business Analysis,2026-07-03,6,C
+EMP-319,Marco Mercado,Bianca Villanueva,Engineering & Data,2026-09-04,1,A
+EMP-319,Marco Mercado,Bianca Villanueva,Engineering & Data,2026-09-04,2,C
+EMP-319,Marco Mercado,Bianca Villanueva,Engineering & Data,2026-09-04,3,B
+EMP-319,Marco Mercado,Bianca Villanueva,Engineering & Data,2026-09-04,4,D
+EMP-319,Marco Mercado,Bianca Villanueva,Engineering & Data,2026-09-04,5,D
+EMP-319,Marco Mercado,Bianca Villanueva,Engineering & Data,2026-09-04,6,B
+EMP-320,Clarisse Reyes,Marco Reyes,Operations & Automation,2026-07-25,1,C
+EMP-320,Clarisse Reyes,Marco Reyes,Operations & Automation,2026-07-25,2,C
+EMP-320,Clarisse Reyes,Marco Reyes,Operations & Automation,2026-07-25,3,B
+EMP-320,Clarisse Reyes,Marco Reyes,Operations & Automation,2026-07-25,4,A
+EMP-320,Clarisse Reyes,Marco Reyes,Operations & Automation,2026-07-25,5,B
+EMP-320,Clarisse Reyes,Marco Reyes,Operations & Automation,2026-07-25,6,D
+EMP-321,Marco Chua,Bianca Villanueva,Engineering & Data,2026-07-04,1,D
+EMP-321,Marco Chua,Bianca Villanueva,Engineering & Data,2026-07-04,2,B
+EMP-321,Marco Chua,Bianca Villanueva,Engineering & Data,2026-07-04,3,B
+EMP-321,Marco Chua,Bianca Villanueva,Engineering & Data,2026-07-04,4,B
+EMP-321,Marco Chua,Bianca Villanueva,Engineering & Data,2026-07-04,5,B
+EMP-321,Marco Chua,Bianca Villanueva,Engineering & Data,2026-07-04,6,A
+EMP-322,Gabriel Reyes,Rafael Mendoza,Business Analysis,2026-06-11,1,A
+EMP-322,Gabriel Reyes,Rafael Mendoza,Business Analysis,2026-06-11,2,D
+EMP-322,Gabriel Reyes,Rafael Mendoza,Business Analysis,2026-06-11,3,D
+EMP-322,Gabriel Reyes,Rafael Mendoza,Business Analysis,2026-06-11,4,A
+EMP-322,Gabriel Reyes,Rafael Mendoza,Business Analysis,2026-06-11,5,B
+EMP-322,Gabriel Reyes,Rafael Mendoza,Business Analysis,2026-06-11,6,A
+EMP-323,Jerome Mercado,Hannah Torres,Operations & Automation,2026-06-25,1,A
+EMP-323,Jerome Mercado,Hannah Torres,Operations & Automation,2026-06-25,2,A
+EMP-323,Jerome Mercado,Hannah Torres,Operations & Automation,2026-06-25,3,B
+EMP-323,Jerome Mercado,Hannah Torres,Operations & Automation,2026-06-25,4,C
+EMP-323,Jerome Mercado,Hannah Torres,Operations & Automation,2026-06-25,5,D
+EMP-323,Jerome Mercado,Hannah Torres,Operations & Automation,2026-06-25,6,D
+EMP-324,Jerome Chua,Elena Cruz,Operations & Automation,2026-09-05,1,B
+EMP-324,Jerome Chua,Elena Cruz,Operations & Automation,2026-09-05,2,C
+EMP-324,Jerome Chua,Elena Cruz,Operations & Automation,2026-09-05,3,D
+EMP-324,Jerome Chua,Elena Cruz,Operations & Automation,2026-09-05,4,A
+EMP-324,Jerome Chua,Elena Cruz,Operations & Automation,2026-09-05,5,A
+EMP-324,Jerome Chua,Elena Cruz,Operations & Automation,2026-09-05,6,B
+EMP-325,Celine Castro,Clarissa Tan,Business Analysis,2026-07-29,1,B
+EMP-325,Celine Castro,Clarissa Tan,Business Analysis,2026-07-29,2,C
+EMP-325,Celine Castro,Clarissa Tan,Business Analysis,2026-07-29,3,B
+EMP-325,Celine Castro,Clarissa Tan,Business Analysis,2026-07-29,4,D
+EMP-325,Celine Castro,Clarissa Tan,Business Analysis,2026-07-29,5,D
+EMP-325,Celine Castro,Clarissa Tan,Business Analysis,2026-07-29,6,A
+EMP-326,Vincent Bautista,Gabriel Navarro,Product & Strategy,2026-08-07,1,B
+EMP-326,Vincent Bautista,Gabriel Navarro,Product & Strategy,2026-08-07,2,B
+EMP-326,Vincent Bautista,Gabriel Navarro,Product & Strategy,2026-08-07,3,D
+EMP-326,Vincent Bautista,Gabriel Navarro,Product & Strategy,2026-08-07,4,A
+EMP-326,Vincent Bautista,Gabriel Navarro,Product & Strategy,2026-08-07,5,C
+EMP-326,Vincent Bautista,Gabriel Navarro,Product & Strategy,2026-08-07,6,D
+EMP-327,Daniel Villanueva,Bianca Villanueva,Operations & Automation,2026-06-25,1,A
+EMP-327,Daniel Villanueva,Bianca Villanueva,Operations & Automation,2026-06-25,2,B
+EMP-327,Daniel Villanueva,Bianca Villanueva,Operations & Automation,2026-06-25,3,C
+EMP-327,Daniel Villanueva,Bianca Villanueva,Operations & Automation,2026-06-25,4,C
+EMP-327,Daniel Villanueva,Bianca Villanueva,Operations & Automation,2026-06-25,5,B
+EMP-327,Daniel Villanueva,Bianca Villanueva,Operations & Automation,2026-06-25,6,D
+EMP-328,Daniel Cortez,Elena Cruz,Product & Strategy,2026-06-04,1,A
+EMP-328,Daniel Cortez,Elena Cruz,Product & Strategy,2026-06-04,2,B
+EMP-328,Daniel Cortez,Elena Cruz,Product & Strategy,2026-06-04,3,D
+EMP-328,Daniel Cortez,Elena Cruz,Product & Strategy,2026-06-04,4,C
+EMP-328,Daniel Cortez,Elena Cruz,Product & Strategy,2026-06-04,5,C
+EMP-328,Daniel Cortez,Elena Cruz,Product & Strategy,2026-06-04,6,C
+EMP-329,Jerome Salazar,Bianca Villanueva,Operations & Automation,2026-08-04,1,C
+EMP-329,Jerome Salazar,Bianca Villanueva,Operations & Automation,2026-08-04,2,C
+EMP-329,Jerome Salazar,Bianca Villanueva,Operations & Automation,2026-08-04,3,B
+EMP-329,Jerome Salazar,Bianca Villanueva,Operations & Automation,2026-08-04,4,C
+EMP-329,Jerome Salazar,Bianca Villanueva,Operations & Automation,2026-08-04,5,D
+EMP-329,Jerome Salazar,Bianca Villanueva,Operations & Automation,2026-08-04,6,B
+EMP-330,Katrina Sy,Bianca Villanueva,Operations & Automation,2026-07-03,1,B
+EMP-330,Katrina Sy,Bianca Villanueva,Operations & Automation,2026-07-03,2,D
+EMP-330,Katrina Sy,Bianca Villanueva,Operations & Automation,2026-07-03,3,B
+EMP-330,Katrina Sy,Bianca Villanueva,Operations & Automation,2026-07-03,4,D
+EMP-330,Katrina Sy,Bianca Villanueva,Operations & Automation,2026-07-03,5,A
+EMP-330,Katrina Sy,Bianca Villanueva,Operations & Automation,2026-07-03,6,C
+EMP-331,Miguel Chua,Patricia Lim,Business Analysis,2026-09-25,1,B
+EMP-331,Miguel Chua,Patricia Lim,Business Analysis,2026-09-25,2,D
+EMP-331,Miguel Chua,Patricia Lim,Business Analysis,2026-09-25,3,D
+EMP-331,Miguel Chua,Patricia Lim,Business Analysis,2026-09-25,4,C
+EMP-331,Miguel Chua,Patricia Lim,Business Analysis,2026-09-25,5,C
+EMP-331,Miguel Chua,Patricia Lim,Business Analysis,2026-09-25,6,B
+EMP-332,Katrina Pangilinan,David Santos,Product & Strategy,2026-08-18,1,C
+EMP-332,Katrina Pangilinan,David Santos,Product & Strategy,2026-08-18,2,A
+EMP-332,Katrina Pangilinan,David Santos,Product & Strategy,2026-08-18,3,A
+EMP-332,Katrina Pangilinan,David Santos,Product & Strategy,2026-08-18,4,D
+EMP-332,Katrina Pangilinan,David Santos,Product & Strategy,2026-08-18,5,C
+EMP-332,Katrina Pangilinan,David Santos,Product & Strategy,2026-08-18,6,C
+EMP-333,Gavin Navarro,Bianca Villanueva,Engineering & Data,2026-06-01,1,C
+EMP-333,Gavin Navarro,Bianca Villanueva,Engineering & Data,2026-06-01,2,B
+EMP-333,Gavin Navarro,Bianca Villanueva,Engineering & Data,2026-06-01,3,C
+EMP-333,Gavin Navarro,Bianca Villanueva,Engineering & Data,2026-06-01,4,A
+EMP-333,Gavin Navarro,Bianca Villanueva,Engineering & Data,2026-06-01,5,D
+EMP-333,Gavin Navarro,Bianca Villanueva,Engineering & Data,2026-06-01,6,D
+EMP-334,Patricia Magno,Rafael Mendoza,Operations & Automation,2026-08-08,1,B
+EMP-334,Patricia Magno,Rafael Mendoza,Operations & Automation,2026-08-08,2,B
+EMP-334,Patricia Magno,Rafael Mendoza,Operations & Automation,2026-08-08,3,B
+EMP-334,Patricia Magno,Rafael Mendoza,Operations & Automation,2026-08-08,4,B
+EMP-334,Patricia Magno,Rafael Mendoza,Operations & Automation,2026-08-08,5,B
+EMP-334,Patricia Magno,Rafael Mendoza,Operations & Automation,2026-08-08,6,D
+EMP-335,Danica Ramos,Elena Cruz,Operations & Automation,2026-07-29,1,A
+EMP-335,Danica Ramos,Elena Cruz,Operations & Automation,2026-07-29,2,A
+EMP-335,Danica Ramos,Elena Cruz,Operations & Automation,2026-07-29,3,B
+EMP-335,Danica Ramos,Elena Cruz,Operations & Automation,2026-07-29,4,D
+EMP-335,Danica Ramos,Elena Cruz,Operations & Automation,2026-07-29,5,D
+EMP-335,Danica Ramos,Elena Cruz,Operations & Automation,2026-07-29,6,D
+EMP-336,Miguel Rivera,Rafael Mendoza,Operations & Automation,2026-08-20,1,D
+EMP-336,Miguel Rivera,Rafael Mendoza,Operations & Automation,2026-08-20,2,B
+EMP-336,Miguel Rivera,Rafael Mendoza,Operations & Automation,2026-08-20,3,A
+EMP-336,Miguel Rivera,Rafael Mendoza,Operations & Automation,2026-08-20,4,A
+EMP-336,Miguel Rivera,Rafael Mendoza,Operations & Automation,2026-08-20,5,B
+EMP-336,Miguel Rivera,Rafael Mendoza,Operations & Automation,2026-08-20,6,B
+EMP-337,Carlo Bautista,Hannah Torres,Operations & Automation,2026-06-07,1,A
+EMP-337,Carlo Bautista,Hannah Torres,Operations & Automation,2026-06-07,2,D
+EMP-337,Carlo Bautista,Hannah Torres,Operations & Automation,2026-06-07,3,D
+EMP-337,Carlo Bautista,Hannah Torres,Operations & Automation,2026-06-07,4,A
+EMP-337,Carlo Bautista,Hannah Torres,Operations & Automation,2026-06-07,5,D
+EMP-337,Carlo Bautista,Hannah Torres,Operations & Automation,2026-06-07,6,D
+EMP-338,Alyssa Ong,Elena Cruz,Engineering & Data,2026-07-26,1,C
+EMP-338,Alyssa Ong,Elena Cruz,Engineering & Data,2026-07-26,2,D
+EMP-338,Alyssa Ong,Elena Cruz,Engineering & Data,2026-07-26,3,B
+EMP-338,Alyssa Ong,Elena Cruz,Engineering & Data,2026-07-26,4,C
+EMP-338,Alyssa Ong,Elena Cruz,Engineering & Data,2026-07-26,5,B
+EMP-338,Alyssa Ong,Elena Cruz,Engineering & Data,2026-07-26,6,D
+EMP-339,Bianca Torres,Bianca Villanueva,Business Analysis,2026-06-07,1,A
+EMP-339,Bianca Torres,Bianca Villanueva,Business Analysis,2026-06-07,2,A
+EMP-339,Bianca Torres,Bianca Villanueva,Business Analysis,2026-06-07,3,B
+EMP-339,Bianca Torres,Bianca Villanueva,Business Analysis,2026-06-07,4,C
+EMP-339,Bianca Torres,Bianca Villanueva,Business Analysis,2026-06-07,5,B
+EMP-339,Bianca Torres,Bianca Villanueva,Business Analysis,2026-06-07,6,B
+EMP-340,Ramon Tan,Gabriel Navarro,Engineering & Data,2026-09-20,1,D
+EMP-340,Ramon Tan,Gabriel Navarro,Engineering & Data,2026-09-20,2,A
+EMP-340,Ramon Tan,Gabriel Navarro,Engineering & Data,2026-09-20,3,C
+EMP-340,Ramon Tan,Gabriel Navarro,Engineering & Data,2026-09-20,4,A
+EMP-340,Ramon Tan,Gabriel Navarro,Engineering & Data,2026-09-20,5,B
+EMP-340,Ramon Tan,Gabriel Navarro,Engineering & Data,2026-09-20,6,B
+EMP-341,Enzo Villanueva,David Santos,Operations & Automation,2026-06-29,1,C
+EMP-341,Enzo Villanueva,David Santos,Operations & Automation,2026-06-29,2,B
+EMP-341,Enzo Villanueva,David Santos,Operations & Automation,2026-06-29,3,A
+EMP-341,Enzo Villanueva,David Santos,Operations & Automation,2026-06-29,4,B
+EMP-341,Enzo Villanueva,David Santos,Operations & Automation,2026-06-29,5,D
+EMP-341,Enzo Villanueva,David Santos,Operations & Automation,2026-06-29,6,C
+EMP-342,Hannah Mendoza,Elena Cruz,Engineering & Data,2026-08-22,1,A
+EMP-342,Hannah Mendoza,Elena Cruz,Engineering & Data,2026-08-22,2,C
+EMP-342,Hannah Mendoza,Elena Cruz,Engineering & Data,2026-08-22,3,D
+EMP-342,Hannah Mendoza,Elena Cruz,Engineering & Data,2026-08-22,4,C
+EMP-342,Hannah Mendoza,Elena Cruz,Engineering & Data,2026-08-22,5,A
+EMP-342,Hannah Mendoza,Elena Cruz,Engineering & Data,2026-08-22,6,B
+EMP-343,Carlo Cortez,Patricia Lim,Business Analysis,2026-06-23,1,A
+EMP-343,Carlo Cortez,Patricia Lim,Business Analysis,2026-06-23,2,B
+EMP-343,Carlo Cortez,Patricia Lim,Business Analysis,2026-06-23,3,C
+EMP-343,Carlo Cortez,Patricia Lim,Business Analysis,2026-06-23,4,A
+EMP-343,Carlo Cortez,Patricia Lim,Business Analysis,2026-06-23,5,A
+EMP-343,Carlo Cortez,Patricia Lim,Business Analysis,2026-06-23,6,C
+EMP-344,Clarisse Gonzales,Patricia Lim,Business Analysis,2026-08-17,1,A
+EMP-344,Clarisse Gonzales,Patricia Lim,Business Analysis,2026-08-17,2,C
+EMP-344,Clarisse Gonzales,Patricia Lim,Business Analysis,2026-08-17,3,B
+EMP-344,Clarisse Gonzales,Patricia Lim,Business Analysis,2026-08-17,4,C
+EMP-344,Clarisse Gonzales,Patricia Lim,Business Analysis,2026-08-17,5,D
+EMP-344,Clarisse Gonzales,Patricia Lim,Business Analysis,2026-08-17,6,C
+EMP-345,Clarisse Cruz,Marco Reyes,Business Analysis,2026-07-29,1,A
+EMP-345,Clarisse Cruz,Marco Reyes,Business Analysis,2026-07-29,2,C
+EMP-345,Clarisse Cruz,Marco Reyes,Business Analysis,2026-07-29,3,B
+EMP-345,Clarisse Cruz,Marco Reyes,Business Analysis,2026-07-29,4,B
+EMP-345,Clarisse Cruz,Marco Reyes,Business Analysis,2026-07-29,5,B
+EMP-345,Clarisse Cruz,Marco Reyes,Business Analysis,2026-07-29,6,B
+EMP-346,Alyssa Sy,Marco Reyes,Business Analysis,2026-09-16,1,B
+EMP-346,Alyssa Sy,Marco Reyes,Business Analysis,2026-09-16,2,B
+EMP-346,Alyssa Sy,Marco Reyes,Business Analysis,2026-09-16,3,B
+EMP-346,Alyssa Sy,Marco Reyes,Business Analysis,2026-09-16,4,A
+EMP-346,Alyssa Sy,Marco Reyes,Business Analysis,2026-09-16,5,D
+EMP-346,Alyssa Sy,Marco Reyes,Business Analysis,2026-09-16,6,B
+EMP-347,Nicole Tan,Bianca Villanueva,Engineering & Data,2026-07-30,1,C
+EMP-347,Nicole Tan,Bianca Villanueva,Engineering & Data,2026-07-30,2,B
+EMP-347,Nicole Tan,Bianca Villanueva,Engineering & Data,2026-07-30,3,D
+EMP-347,Nicole Tan,Bianca Villanueva,Engineering & Data,2026-07-30,4,D
+EMP-347,Nicole Tan,Bianca Villanueva,Engineering & Data,2026-07-30,5,C
+EMP-347,Nicole Tan,Bianca Villanueva,Engineering & Data,2026-07-30,6,D
+EMP-348,Hannah Soriano,Patricia Lim,Engineering & Data,2026-09-02,1,C
+EMP-348,Hannah Soriano,Patricia Lim,Engineering & Data,2026-09-02,2,C
+EMP-348,Hannah Soriano,Patricia Lim,Engineering & Data,2026-09-02,3,B
+EMP-348,Hannah Soriano,Patricia Lim,Engineering & Data,2026-09-02,4,C
+EMP-348,Hannah Soriano,Patricia Lim,Engineering & Data,2026-09-02,5,D
+EMP-348,Hannah Soriano,Patricia Lim,Engineering & Data,2026-09-02,6,C
+EMP-349,Tanya Villanueva,Marco Reyes,Business Analysis,2026-09-10,1,C
+EMP-349,Tanya Villanueva,Marco Reyes,Business Analysis,2026-09-10,2,A
+EMP-349,Tanya Villanueva,Marco Reyes,Business Analysis,2026-09-10,3,D
+EMP-349,Tanya Villanueva,Marco Reyes,Business Analysis,2026-09-10,4,A
+EMP-349,Tanya Villanueva,Marco Reyes,Business Analysis,2026-09-10,5,B
+EMP-349,Tanya Villanueva,Marco Reyes,Business Analysis,2026-09-10,6,D
+EMP-350,Daniel Gonzales,Clarissa Tan,Engineering & Data,2026-06-05,1,D
+EMP-350,Daniel Gonzales,Clarissa Tan,Engineering & Data,2026-06-05,2,A
+EMP-350,Daniel Gonzales,Clarissa Tan,Engineering & Data,2026-06-05,3,A
+EMP-350,Daniel Gonzales,Clarissa Tan,Engineering & Data,2026-06-05,4,B
+EMP-350,Daniel Gonzales,Clarissa Tan,Engineering & Data,2026-06-05,5,B
+EMP-350,Daniel Gonzales,Clarissa Tan,Engineering & Data,2026-06-05,6,C
+EMP-351,Clarisse Cruz,Hannah Torres,Engineering & Data,2026-08-09,1,C
+EMP-351,Clarisse Cruz,Hannah Torres,Engineering & Data,2026-08-09,2,C
+EMP-351,Clarisse Cruz,Hannah Torres,Engineering & Data,2026-08-09,3,B
+EMP-351,Clarisse Cruz,Hannah Torres,Engineering & Data,2026-08-09,4,A
+EMP-351,Clarisse Cruz,Hannah Torres,Engineering & Data,2026-08-09,5,A
+EMP-351,Clarisse Cruz,Hannah Torres,Engineering & Data,2026-08-09,6,A
+EMP-352,Ramon Ramos,Marco Reyes,Engineering & Data,2026-08-28,1,A
+EMP-352,Ramon Ramos,Marco Reyes,Engineering & Data,2026-08-28,2,D
+EMP-352,Ramon Ramos,Marco Reyes,Engineering & Data,2026-08-28,3,D
+EMP-352,Ramon Ramos,Marco Reyes,Engineering & Data,2026-08-28,4,B
+EMP-352,Ramon Ramos,Marco Reyes,Engineering & Data,2026-08-28,5,A
+EMP-352,Ramon Ramos,Marco Reyes,Engineering & Data,2026-08-28,6,B
+EMP-353,Katrina Torres,Rafael Mendoza,Business Analysis,2026-06-08,1,B
+EMP-353,Katrina Torres,Rafael Mendoza,Business Analysis,2026-06-08,2,C
+EMP-353,Katrina Torres,Rafael Mendoza,Business Analysis,2026-06-08,3,B
+EMP-353,Katrina Torres,Rafael Mendoza,Business Analysis,2026-06-08,4,C
+EMP-353,Katrina Torres,Rafael Mendoza,Business Analysis,2026-06-08,5,C
+EMP-353,Katrina Torres,Rafael Mendoza,Business Analysis,2026-06-08,6,A
+EMP-354,Celine Reyes,Patricia Lim,Operations & Automation,2026-08-07,1,C
+EMP-354,Celine Reyes,Patricia Lim,Operations & Automation,2026-08-07,2,A
+EMP-354,Celine Reyes,Patricia Lim,Operations & Automation,2026-08-07,3,C
+EMP-354,Celine Reyes,Patricia Lim,Operations & Automation,2026-08-07,4,B
+EMP-354,Celine Reyes,Patricia Lim,Operations & Automation,2026-08-07,5,C
+EMP-354,Celine Reyes,Patricia Lim,Operations & Automation,2026-08-07,6,B
+EMP-355,Camille Bautista,Elena Cruz,Operations & Automation,2026-08-25,1,A
+EMP-355,Camille Bautista,Elena Cruz,Operations & Automation,2026-08-25,2,D
+EMP-355,Camille Bautista,Elena Cruz,Operations & Automation,2026-08-25,3,A
+EMP-355,Camille Bautista,Elena Cruz,Operations & Automation,2026-08-25,4,D
+EMP-355,Camille Bautista,Elena Cruz,Operations & Automation,2026-08-25,5,C
+EMP-355,Camille Bautista,Elena Cruz,Operations & Automation,2026-08-25,6,D
+EMP-356,Hannah Navarro,Bianca Villanueva,Business Analysis,2026-08-26,1,A
+EMP-356,Hannah Navarro,Bianca Villanueva,Business Analysis,2026-08-26,2,C
+EMP-356,Hannah Navarro,Bianca Villanueva,Business Analysis,2026-08-26,3,A
+EMP-356,Hannah Navarro,Bianca Villanueva,Business Analysis,2026-08-26,4,B
+EMP-356,Hannah Navarro,Bianca Villanueva,Business Analysis,2026-08-26,5,C
+EMP-356,Hannah Navarro,Bianca Villanueva,Business Analysis,2026-08-26,6,A
+EMP-357,Rafael Ong,David Santos,Business Analysis,2026-08-26,1,A
+EMP-357,Rafael Ong,David Santos,Business Analysis,2026-08-26,2,B
+EMP-357,Rafael Ong,David Santos,Business Analysis,2026-08-26,3,A
+EMP-357,Rafael Ong,David Santos,Business Analysis,2026-08-26,4,B
+EMP-357,Rafael Ong,David Santos,Business Analysis,2026-08-26,5,A
+EMP-357,Rafael Ong,David Santos,Business Analysis,2026-08-26,6,C
+EMP-358,Sofia Magno,Rafael Mendoza,Operations & Automation,2026-08-26,1,A
+EMP-358,Sofia Magno,Rafael Mendoza,Operations & Automation,2026-08-26,2,C
+EMP-358,Sofia Magno,Rafael Mendoza,Operations & Automation,2026-08-26,3,C
+EMP-358,Sofia Magno,Rafael Mendoza,Operations & Automation,2026-08-26,4,A
+EMP-358,Sofia Magno,Rafael Mendoza,Operations & Automation,2026-08-26,5,D
+EMP-358,Sofia Magno,Rafael Mendoza,Operations & Automation,2026-08-26,6,A
+EMP-359,Miguel Dela Cruz,David Santos,Product & Strategy,2026-08-31,1,A
+EMP-359,Miguel Dela Cruz,David Santos,Product & Strategy,2026-08-31,2,C
+EMP-359,Miguel Dela Cruz,David Santos,Product & Strategy,2026-08-31,3,B
+EMP-359,Miguel Dela Cruz,David Santos,Product & Strategy,2026-08-31,4,D
+EMP-359,Miguel Dela Cruz,David Santos,Product & Strategy,2026-08-31,5,D
+EMP-359,Miguel Dela Cruz,David Santos,Product & Strategy,2026-08-31,6,D
+EMP-360,Rhea Dela Cruz,Patricia Lim,Engineering & Data,2026-08-09,1,D
+EMP-360,Rhea Dela Cruz,Patricia Lim,Engineering & Data,2026-08-09,2,C
+EMP-360,Rhea Dela Cruz,Patricia Lim,Engineering & Data,2026-08-09,3,B
+EMP-360,Rhea Dela Cruz,Patricia Lim,Engineering & Data,2026-08-09,4,A
+EMP-360,Rhea Dela Cruz,Patricia Lim,Engineering & Data,2026-08-09,5,D
+EMP-360,Rhea Dela Cruz,Patricia Lim,Engineering & Data,2026-08-09,6,C
+EMP-361,Celine Dizon,Marco Reyes,Business Analysis,2026-07-17,1,C
+EMP-361,Celine Dizon,Marco Reyes,Business Analysis,2026-07-17,2,C
+EMP-361,Celine Dizon,Marco Reyes,Business Analysis,2026-07-17,3,D
+EMP-361,Celine Dizon,Marco Reyes,Business Analysis,2026-07-17,4,D
+EMP-361,Celine Dizon,Marco Reyes,Business Analysis,2026-07-17,5,B
+EMP-361,Celine Dizon,Marco Reyes,Business Analysis,2026-07-17,6,A
+EMP-362,Leo Torres,Kevin Ong,Product & Strategy,2026-08-06,1,D
+EMP-362,Leo Torres,Kevin Ong,Product & Strategy,2026-08-06,2,D
+EMP-362,Leo Torres,Kevin Ong,Product & Strategy,2026-08-06,3,B
+EMP-362,Leo Torres,Kevin Ong,Product & Strategy,2026-08-06,4,C
+EMP-362,Leo Torres,Kevin Ong,Product & Strategy,2026-08-06,5,D
+EMP-362,Leo Torres,Kevin Ong,Product & Strategy,2026-08-06,6,C
+EMP-363,Jillian Lim,Gabriel Navarro,Engineering & Data,2026-07-26,1,D
+EMP-363,Jillian Lim,Gabriel Navarro,Engineering & Data,2026-07-26,2,A
+EMP-363,Jillian Lim,Gabriel Navarro,Engineering & Data,2026-07-26,3,B
+EMP-363,Jillian Lim,Gabriel Navarro,Engineering & Data,2026-07-26,4,D
+EMP-363,Jillian Lim,Gabriel Navarro,Engineering & Data,2026-07-26,5,B
+EMP-363,Jillian Lim,Gabriel Navarro,Engineering & Data,2026-07-26,6,A
+EMP-364,Ivan Salazar,Elena Cruz,Engineering & Data,2026-08-06,1,C
+EMP-364,Ivan Salazar,Elena Cruz,Engineering & Data,2026-08-06,2,D
+EMP-364,Ivan Salazar,Elena Cruz,Engineering & Data,2026-08-06,3,B
+EMP-364,Ivan Salazar,Elena Cruz,Engineering & Data,2026-08-06,4,B
+EMP-364,Ivan Salazar,Elena Cruz,Engineering & Data,2026-08-06,5,A
+EMP-364,Ivan Salazar,Elena Cruz,Engineering & Data,2026-08-06,6,A
+EMP-365,Katrina Lim,Bianca Villanueva,Operations & Automation,2026-07-23,1,D
+EMP-365,Katrina Lim,Bianca Villanueva,Operations & Automation,2026-07-23,2,D
+EMP-365,Katrina Lim,Bianca Villanueva,Operations & Automation,2026-07-23,3,A
+EMP-365,Katrina Lim,Bianca Villanueva,Operations & Automation,2026-07-23,4,C
+EMP-365,Katrina Lim,Bianca Villanueva,Operations & Automation,2026-07-23,5,A
+EMP-365,Katrina Lim,Bianca Villanueva,Operations & Automation,2026-07-23,6,C
+EMP-366,Nathan Dela Cruz,Clarissa Tan,Operations & Automation,2026-09-19,1,A
+EMP-366,Nathan Dela Cruz,Clarissa Tan,Operations & Automation,2026-09-19,2,D
+EMP-366,Nathan Dela Cruz,Clarissa Tan,Operations & Automation,2026-09-19,3,B
+EMP-366,Nathan Dela Cruz,Clarissa Tan,Operations & Automation,2026-09-19,4,A
+EMP-366,Nathan Dela Cruz,Clarissa Tan,Operations & Automation,2026-09-19,5,C
+EMP-366,Nathan Dela Cruz,Clarissa Tan,Operations & Automation,2026-09-19,6,D
+EMP-367,Rafael Cortez,Elena Cruz,Business Analysis,2026-07-30,1,C
+EMP-367,Rafael Cortez,Elena Cruz,Business Analysis,2026-07-30,2,B
+EMP-367,Rafael Cortez,Elena Cruz,Business Analysis,2026-07-30,3,A
+EMP-367,Rafael Cortez,Elena Cruz,Business Analysis,2026-07-30,4,D
+EMP-367,Rafael Cortez,Elena Cruz,Business Analysis,2026-07-30,5,B
+EMP-367,Rafael Cortez,Elena Cruz,Business Analysis,2026-07-30,6,C
+EMP-368,Clarisse Dizon,Bianca Villanueva,Business Analysis,2026-06-02,1,C
+EMP-368,Clarisse Dizon,Bianca Villanueva,Business Analysis,2026-06-02,2,B
+EMP-368,Clarisse Dizon,Bianca Villanueva,Business Analysis,2026-06-02,3,D
+EMP-368,Clarisse Dizon,Bianca Villanueva,Business Analysis,2026-06-02,4,D
+EMP-368,Clarisse Dizon,Bianca Villanueva,Business Analysis,2026-06-02,5,D
+EMP-368,Clarisse Dizon,Bianca Villanueva,Business Analysis,2026-06-02,6,C
+EMP-369,Joshua Lim,Marco Reyes,Operations & Automation,2026-06-01,1,B
+EMP-369,Joshua Lim,Marco Reyes,Operations & Automation,2026-06-01,2,C
+EMP-369,Joshua Lim,Marco Reyes,Operations & Automation,2026-06-01,3,B
+EMP-369,Joshua Lim,Marco Reyes,Operations & Automation,2026-06-01,4,D
+EMP-369,Joshua Lim,Marco Reyes,Operations & Automation,2026-06-01,5,C
+EMP-369,Joshua Lim,Marco Reyes,Operations & Automation,2026-06-01,6,B
+EMP-370,Adrian Bautista,Marco Reyes,Operations & Automation,2026-07-12,1,C
+EMP-370,Adrian Bautista,Marco Reyes,Operations & Automation,2026-07-12,2,C
+EMP-370,Adrian Bautista,Marco Reyes,Operations & Automation,2026-07-12,3,A
+EMP-370,Adrian Bautista,Marco Reyes,Operations & Automation,2026-07-12,4,A
+EMP-370,Adrian Bautista,Marco Reyes,Operations & Automation,2026-07-12,5,C
+EMP-370,Adrian Bautista,Marco Reyes,Operations & Automation,2026-07-12,6,A
+EMP-371,Gabriel Garcia,Marco Reyes,Business Analysis,2026-08-14,1,B
+EMP-371,Gabriel Garcia,Marco Reyes,Business Analysis,2026-08-14,2,D
+EMP-371,Gabriel Garcia,Marco Reyes,Business Analysis,2026-08-14,3,D
+EMP-371,Gabriel Garcia,Marco Reyes,Business Analysis,2026-08-14,4,D
+EMP-371,Gabriel Garcia,Marco Reyes,Business Analysis,2026-08-14,5,A
+EMP-371,Gabriel Garcia,Marco Reyes,Business Analysis,2026-08-14,6,D
+EMP-372,Jillian Dela Cruz,Kevin Ong,Product & Strategy,2026-09-23,1,C
+EMP-372,Jillian Dela Cruz,Kevin Ong,Product & Strategy,2026-09-23,2,D
+EMP-372,Jillian Dela Cruz,Kevin Ong,Product & Strategy,2026-09-23,3,A
+EMP-372,Jillian Dela Cruz,Kevin Ong,Product & Strategy,2026-09-23,4,A
+EMP-372,Jillian Dela Cruz,Kevin Ong,Product & Strategy,2026-09-23,5,C
+EMP-372,Jillian Dela Cruz,Kevin Ong,Product & Strategy,2026-09-23,6,D
+EMP-373,Janine Garcia,Gabriel Navarro,Product & Strategy,2026-09-13,1,C
+EMP-373,Janine Garcia,Gabriel Navarro,Product & Strategy,2026-09-13,2,C
+EMP-373,Janine Garcia,Gabriel Navarro,Product & Strategy,2026-09-13,3,B
+EMP-373,Janine Garcia,Gabriel Navarro,Product & Strategy,2026-09-13,4,C
+EMP-373,Janine Garcia,Gabriel Navarro,Product & Strategy,2026-09-13,5,B
+EMP-373,Janine Garcia,Gabriel Navarro,Product & Strategy,2026-09-13,6,D
+EMP-374,Andre Valdez,Kevin Ong,Product & Strategy,2026-09-18,1,C
+EMP-374,Andre Valdez,Kevin Ong,Product & Strategy,2026-09-18,2,C
+EMP-374,Andre Valdez,Kevin Ong,Product & Strategy,2026-09-18,3,C
+EMP-374,Andre Valdez,Kevin Ong,Product & Strategy,2026-09-18,4,D
+EMP-374,Andre Valdez,Kevin Ong,Product & Strategy,2026-09-18,5,C
+EMP-374,Andre Valdez,Kevin Ong,Product & Strategy,2026-09-18,6,C
+EMP-375,Vincent Rivera,Elena Cruz,Product & Strategy,2026-08-02,1,C
+EMP-375,Vincent Rivera,Elena Cruz,Product & Strategy,2026-08-02,2,C
+EMP-375,Vincent Rivera,Elena Cruz,Product & Strategy,2026-08-02,3,B
+EMP-375,Vincent Rivera,Elena Cruz,Product & Strategy,2026-08-02,4,A
+EMP-375,Vincent Rivera,Elena Cruz,Product & Strategy,2026-08-02,5,D
+EMP-375,Vincent Rivera,Elena Cruz,Product & Strategy,2026-08-02,6,B
+EMP-376,Kevin Ramos,Kevin Ong,Operations & Automation,2026-08-09,1,D
+EMP-376,Kevin Ramos,Kevin Ong,Operations & Automation,2026-08-09,2,D
+EMP-376,Kevin Ramos,Kevin Ong,Operations & Automation,2026-08-09,3,D
+EMP-376,Kevin Ramos,Kevin Ong,Operations & Automation,2026-08-09,4,C
+EMP-376,Kevin Ramos,Kevin Ong,Operations & Automation,2026-08-09,5,D
+EMP-376,Kevin Ramos,Kevin Ong,Operations & Automation,2026-08-09,6,A
+EMP-377,Joshua Castillo,Elena Cruz,Engineering & Data,2026-08-11,1,D
+EMP-377,Joshua Castillo,Elena Cruz,Engineering & Data,2026-08-11,2,C
+EMP-377,Joshua Castillo,Elena Cruz,Engineering & Data,2026-08-11,3,D
+EMP-377,Joshua Castillo,Elena Cruz,Engineering & Data,2026-08-11,4,B
+EMP-377,Joshua Castillo,Elena Cruz,Engineering & Data,2026-08-11,5,A
+EMP-377,Joshua Castillo,Elena Cruz,Engineering & Data,2026-08-11,6,C
+EMP-378,Hannah Mercado,Hannah Torres,Operations & Automation,2026-06-02,1,C
+EMP-378,Hannah Mercado,Hannah Torres,Operations & Automation,2026-06-02,2,D
+EMP-378,Hannah Mercado,Hannah Torres,Operations & Automation,2026-06-02,3,B
+EMP-378,Hannah Mercado,Hannah Torres,Operations & Automation,2026-06-02,4,A
+EMP-378,Hannah Mercado,Hannah Torres,Operations & Automation,2026-06-02,5,B
+EMP-378,Hannah Mercado,Hannah Torres,Operations & Automation,2026-06-02,6,D
+EMP-379,Nicole Flores,Bianca Villanueva,Engineering & Data,2026-08-07,1,D
+EMP-379,Nicole Flores,Bianca Villanueva,Engineering & Data,2026-08-07,2,D
+EMP-379,Nicole Flores,Bianca Villanueva,Engineering & Data,2026-08-07,3,B
+EMP-379,Nicole Flores,Bianca Villanueva,Engineering & Data,2026-08-07,4,B
+EMP-379,Nicole Flores,Bianca Villanueva,Engineering & Data,2026-08-07,5,A
+EMP-379,Nicole Flores,Bianca Villanueva,Engineering & Data,2026-08-07,6,B
+EMP-380,Paolo Villanueva,Kevin Ong,Engineering & Data,2026-08-13,1,C
+EMP-380,Paolo Villanueva,Kevin Ong,Engineering & Data,2026-08-13,2,A
+EMP-380,Paolo Villanueva,Kevin Ong,Engineering & Data,2026-08-13,3,D
+EMP-380,Paolo Villanueva,Kevin Ong,Engineering & Data,2026-08-13,4,A
+EMP-380,Paolo Villanueva,Kevin Ong,Engineering & Data,2026-08-13,5,A
+EMP-380,Paolo Villanueva,Kevin Ong,Engineering & Data,2026-08-13,6,D
+EMP-381,Miguel Lim,David Santos,Business Analysis,2026-06-06,1,C
+EMP-381,Miguel Lim,David Santos,Business Analysis,2026-06-06,2,B
+EMP-381,Miguel Lim,David Santos,Business Analysis,2026-06-06,3,D
+EMP-381,Miguel Lim,David Santos,Business Analysis,2026-06-06,4,B
+EMP-381,Miguel Lim,David Santos,Business Analysis,2026-06-06,5,D
+EMP-381,Miguel Lim,David Santos,Business Analysis,2026-06-06,6,A
+EMP-382,Janine Tan,Hannah Torres,Operations & Automation,2026-08-22,1,A
+EMP-382,Janine Tan,Hannah Torres,Operations & Automation,2026-08-22,2,D
+EMP-382,Janine Tan,Hannah Torres,Operations & Automation,2026-08-22,3,D
+EMP-382,Janine Tan,Hannah Torres,Operations & Automation,2026-08-22,4,A
+EMP-382,Janine Tan,Hannah Torres,Operations & Automation,2026-08-22,5,A
+EMP-382,Janine Tan,Hannah Torres,Operations & Automation,2026-08-22,6,A
+EMP-383,Hannah Garcia,Bianca Villanueva,Product & Strategy,2026-07-08,1,C
+EMP-383,Hannah Garcia,Bianca Villanueva,Product & Strategy,2026-07-08,2,C
+EMP-383,Hannah Garcia,Bianca Villanueva,Product & Strategy,2026-07-08,3,D
+EMP-383,Hannah Garcia,Bianca Villanueva,Product & Strategy,2026-07-08,4,C
+EMP-383,Hannah Garcia,Bianca Villanueva,Product & Strategy,2026-07-08,5,A
+EMP-383,Hannah Garcia,Bianca Villanueva,Product & Strategy,2026-07-08,6,A
+EMP-384,Carlo Magno,Clarissa Tan,Engineering & Data,2026-06-05,1,A
+EMP-384,Carlo Magno,Clarissa Tan,Engineering & Data,2026-06-05,2,C
+EMP-384,Carlo Magno,Clarissa Tan,Engineering & Data,2026-06-05,3,A
+EMP-384,Carlo Magno,Clarissa Tan,Engineering & Data,2026-06-05,4,D
+EMP-384,Carlo Magno,Clarissa Tan,Engineering & Data,2026-06-05,5,D
+EMP-384,Carlo Magno,Clarissa Tan,Engineering & Data,2026-06-05,6,D
+EMP-385,Leo Rivera,Marco Reyes,Operations & Automation,2026-08-03,1,B
+EMP-385,Leo Rivera,Marco Reyes,Operations & Automation,2026-08-03,2,B
+EMP-385,Leo Rivera,Marco Reyes,Operations & Automation,2026-08-03,3,C
+EMP-385,Leo Rivera,Marco Reyes,Operations & Automation,2026-08-03,4,B
+EMP-385,Leo Rivera,Marco Reyes,Operations & Automation,2026-08-03,5,C
+EMP-385,Leo Rivera,Marco Reyes,Operations & Automation,2026-08-03,6,C
+EMP-386,Bianca Rivera,Marco Reyes,Engineering & Data,2026-09-24,1,D
+EMP-386,Bianca Rivera,Marco Reyes,Engineering & Data,2026-09-24,2,C
+EMP-386,Bianca Rivera,Marco Reyes,Engineering & Data,2026-09-24,3,A
+EMP-386,Bianca Rivera,Marco Reyes,Engineering & Data,2026-09-24,4,A
+EMP-386,Bianca Rivera,Marco Reyes,Engineering & Data,2026-09-24,5,D
+EMP-386,Bianca Rivera,Marco Reyes,Engineering & Data,2026-09-24,6,B
+EMP-387,Nicole Navarro,Rafael Mendoza,Engineering & Data,2026-08-17,1,C
+EMP-387,Nicole Navarro,Rafael Mendoza,Engineering & Data,2026-08-17,2,A
+EMP-387,Nicole Navarro,Rafael Mendoza,Engineering & Data,2026-08-17,3,D
+EMP-387,Nicole Navarro,Rafael Mendoza,Engineering & Data,2026-08-17,4,C
+EMP-387,Nicole Navarro,Rafael Mendoza,Engineering & Data,2026-08-17,5,C
+EMP-387,Nicole Navarro,Rafael Mendoza,Engineering & Data,2026-08-17,6,D
+EMP-388,Rhea Mercado,Elena Cruz,Engineering & Data,2026-07-22,1,D
+EMP-388,Rhea Mercado,Elena Cruz,Engineering & Data,2026-07-22,2,B
+EMP-388,Rhea Mercado,Elena Cruz,Engineering & Data,2026-07-22,3,D
+EMP-388,Rhea Mercado,Elena Cruz,Engineering & Data,2026-07-22,4,B
+EMP-388,Rhea Mercado,Elena Cruz,Engineering & Data,2026-07-22,5,A
+EMP-388,Rhea Mercado,Elena Cruz,Engineering & Data,2026-07-22,6,A
+EMP-389,Denise Chua,Hannah Torres,Business Analysis,2026-06-05,1,B
+EMP-389,Denise Chua,Hannah Torres,Business Analysis,2026-06-05,2,A
+EMP-389,Denise Chua,Hannah Torres,Business Analysis,2026-06-05,3,A
+EMP-389,Denise Chua,Hannah Torres,Business Analysis,2026-06-05,4,D
+EMP-389,Denise Chua,Hannah Torres,Business Analysis,2026-06-05,5,C
+EMP-389,Denise Chua,Hannah Torres,Business Analysis,2026-06-05,6,C
+EMP-390,Sofia Lim,Gabriel Navarro,Business Analysis,2026-08-10,1,B
+EMP-390,Sofia Lim,Gabriel Navarro,Business Analysis,2026-08-10,2,D
+EMP-390,Sofia Lim,Gabriel Navarro,Business Analysis,2026-08-10,3,A
+EMP-390,Sofia Lim,Gabriel Navarro,Business Analysis,2026-08-10,4,D
+EMP-390,Sofia Lim,Gabriel Navarro,Business Analysis,2026-08-10,5,B
+EMP-390,Sofia Lim,Gabriel Navarro,Business Analysis,2026-08-10,6,C
+EMP-391,Bianca Ramos,Clarissa Tan,Product & Strategy,2026-08-30,1,B
+EMP-391,Bianca Ramos,Clarissa Tan,Product & Strategy,2026-08-30,2,C
+EMP-391,Bianca Ramos,Clarissa Tan,Product & Strategy,2026-08-30,3,A
+EMP-391,Bianca Ramos,Clarissa Tan,Product & Strategy,2026-08-30,4,C
+EMP-391,Bianca Ramos,Clarissa Tan,Product & Strategy,2026-08-30,5,A
+EMP-391,Bianca Ramos,Clarissa Tan,Product & Strategy,2026-08-30,6,C
+EMP-392,Vincent Pangilinan,Kevin Ong,Operations & Automation,2026-08-28,1,A
+EMP-392,Vincent Pangilinan,Kevin Ong,Operations & Automation,2026-08-28,2,C
+EMP-392,Vincent Pangilinan,Kevin Ong,Operations & Automation,2026-08-28,3,A
+EMP-392,Vincent Pangilinan,Kevin Ong,Operations & Automation,2026-08-28,4,B
+EMP-392,Vincent Pangilinan,Kevin Ong,Operations & Automation,2026-08-28,5,D
+EMP-392,Vincent Pangilinan,Kevin Ong,Operations & Automation,2026-08-28,6,D
+EMP-393,Alyssa Bautista,Patricia Lim,Engineering & Data,2026-08-25,1,D
+EMP-393,Alyssa Bautista,Patricia Lim,Engineering & Data,2026-08-25,2,A
+EMP-393,Alyssa Bautista,Patricia Lim,Engineering & Data,2026-08-25,3,A
+EMP-393,Alyssa Bautista,Patricia Lim,Engineering & Data,2026-08-25,4,C
+EMP-393,Alyssa Bautista,Patricia Lim,Engineering & Data,2026-08-25,5,B
+EMP-393,Alyssa Bautista,Patricia Lim,Engineering & Data,2026-08-25,6,C
+EMP-394,Andre Cortez,Bianca Villanueva,Business Analysis,2026-09-10,1,C
+EMP-394,Andre Cortez,Bianca Villanueva,Business Analysis,2026-09-10,2,A
+EMP-394,Andre Cortez,Bianca Villanueva,Business Analysis,2026-09-10,3,D
+EMP-394,Andre Cortez,Bianca Villanueva,Business Analysis,2026-09-10,4,B
+EMP-394,Andre Cortez,Bianca Villanueva,Business Analysis,2026-09-10,5,D
+EMP-394,Andre Cortez,Bianca Villanueva,Business Analysis,2026-09-10,6,A
+EMP-395,Vincent Dizon,Bianca Villanueva,Engineering & Data,2026-06-06,1,D
+EMP-395,Vincent Dizon,Bianca Villanueva,Engineering & Data,2026-06-06,2,A
+EMP-395,Vincent Dizon,Bianca Villanueva,Engineering & Data,2026-06-06,3,C
+EMP-395,Vincent Dizon,Bianca Villanueva,Engineering & Data,2026-06-06,4,D
+EMP-395,Vincent Dizon,Bianca Villanueva,Engineering & Data,2026-06-06,5,D
+EMP-395,Vincent Dizon,Bianca Villanueva,Engineering & Data,2026-06-06,6,D
+EMP-396,Rhea Ramos,Gabriel Navarro,Operations & Automation,2026-06-03,1,D
+EMP-396,Rhea Ramos,Gabriel Navarro,Operations & Automation,2026-06-03,2,A
+EMP-396,Rhea Ramos,Gabriel Navarro,Operations & Automation,2026-06-03,3,A
+EMP-396,Rhea Ramos,Gabriel Navarro,Operations & Automation,2026-06-03,4,D
+EMP-396,Rhea Ramos,Gabriel Navarro,Operations & Automation,2026-06-03,5,D
+EMP-396,Rhea Ramos,Gabriel Navarro,Operations & Automation,2026-06-03,6,A
+EMP-397,Patricia Sy,Bianca Villanueva,Product & Strategy,2026-06-04,1,C
+EMP-397,Patricia Sy,Bianca Villanueva,Product & Strategy,2026-06-04,2,C
+EMP-397,Patricia Sy,Bianca Villanueva,Product & Strategy,2026-06-04,3,B
+EMP-397,Patricia Sy,Bianca Villanueva,Product & Strategy,2026-06-04,4,A
+EMP-397,Patricia Sy,Bianca Villanueva,Product & Strategy,2026-06-04,5,C
+EMP-397,Patricia Sy,Bianca Villanueva,Product & Strategy,2026-06-04,6,B
+EMP-398,Gavin Chua,Kevin Ong,Engineering & Data,2026-08-15,1,D
+EMP-398,Gavin Chua,Kevin Ong,Engineering & Data,2026-08-15,2,C
+EMP-398,Gavin Chua,Kevin Ong,Engineering & Data,2026-08-15,3,D
+EMP-398,Gavin Chua,Kevin Ong,Engineering & Data,2026-08-15,4,B
+EMP-398,Gavin Chua,Kevin Ong,Engineering & Data,2026-08-15,5,D
+EMP-398,Gavin Chua,Kevin Ong,Engineering & Data,2026-08-15,6,D
+EMP-399,Bianca Soriano,Gabriel Navarro,Engineering & Data,2026-07-23,1,C
+EMP-399,Bianca Soriano,Gabriel Navarro,Engineering & Data,2026-07-23,2,C
+EMP-399,Bianca Soriano,Gabriel Navarro,Engineering & Data,2026-07-23,3,A
+EMP-399,Bianca Soriano,Gabriel Navarro,Engineering & Data,2026-07-23,4,A
+EMP-399,Bianca Soriano,Gabriel Navarro,Engineering & Data,2026-07-23,5,B
+EMP-399,Bianca Soriano,Gabriel Navarro,Engineering & Data,2026-07-23,6,C
+EMP-400,Nicole Magno,Gabriel Navarro,Engineering & Data,2026-07-14,1,B
+EMP-400,Nicole Magno,Gabriel Navarro,Engineering & Data,2026-07-14,2,B
+EMP-400,Nicole Magno,Gabriel Navarro,Engineering & Data,2026-07-14,3,B
+EMP-400,Nicole Magno,Gabriel Navarro,Engineering & Data,2026-07-14,4,D
+EMP-400,Nicole Magno,Gabriel Navarro,Engineering & Data,2026-07-14,5,C
+EMP-400,Nicole Magno,Gabriel Navarro,Engineering & Data,2026-07-14,6,D
+EMP-401,Rafael Navarro,Marco Reyes,Business Analysis,2026-09-07,1,A
+EMP-401,Rafael Navarro,Marco Reyes,Business Analysis,2026-09-07,2,A
+EMP-401,Rafael Navarro,Marco Reyes,Business Analysis,2026-09-07,3,B
+EMP-401,Rafael Navarro,Marco Reyes,Business Analysis,2026-09-07,4,D
+EMP-401,Rafael Navarro,Marco Reyes,Business Analysis,2026-09-07,5,D
+EMP-401,Rafael Navarro,Marco Reyes,Business Analysis,2026-09-07,6,D
+EMP-402,Adrian Garcia,David Santos,Product & Strategy,2026-06-16,1,C
+EMP-402,Adrian Garcia,David Santos,Product & Strategy,2026-06-16,2,B
+EMP-402,Adrian Garcia,David Santos,Product & Strategy,2026-06-16,3,B
+EMP-402,Adrian Garcia,David Santos,Product & Strategy,2026-06-16,4,B
+EMP-402,Adrian Garcia,David Santos,Product & Strategy,2026-06-16,5,A
+EMP-402,Adrian Garcia,David Santos,Product & Strategy,2026-06-16,6,B
+EMP-403,Marco Castillo,David Santos,Engineering & Data,2026-06-24,1,C
+EMP-403,Marco Castillo,David Santos,Engineering & Data,2026-06-24,2,B
+EMP-403,Marco Castillo,David Santos,Engineering & Data,2026-06-24,3,B
+EMP-403,Marco Castillo,David Santos,Engineering & Data,2026-06-24,4,D
+EMP-403,Marco Castillo,David Santos,Engineering & Data,2026-06-24,5,B
+EMP-403,Marco Castillo,David Santos,Engineering & Data,2026-06-24,6,D
+EMP-404,Camille Santos,Marco Reyes,Operations & Automation,2026-08-06,1,A
+EMP-404,Camille Santos,Marco Reyes,Operations & Automation,2026-08-06,2,C
+EMP-404,Camille Santos,Marco Reyes,Operations & Automation,2026-08-06,3,D
+EMP-404,Camille Santos,Marco Reyes,Operations & Automation,2026-08-06,4,D
+EMP-404,Camille Santos,Marco Reyes,Operations & Automation,2026-08-06,5,B
+EMP-404,Camille Santos,Marco Reyes,Operations & Automation,2026-08-06,6,A
+EMP-405,Frances Ong,Elena Cruz,Business Analysis,2026-08-12,1,A
+EMP-405,Frances Ong,Elena Cruz,Business Analysis,2026-08-12,2,B
+EMP-405,Frances Ong,Elena Cruz,Business Analysis,2026-08-12,3,D
+EMP-405,Frances Ong,Elena Cruz,Business Analysis,2026-08-12,4,D
+EMP-405,Frances Ong,Elena Cruz,Business Analysis,2026-08-12,5,C
+EMP-405,Frances Ong,Elena Cruz,Business Analysis,2026-08-12,6,C
+EMP-406,Denise Mercado,Kevin Ong,Engineering & Data,2026-07-21,1,D
+EMP-406,Denise Mercado,Kevin Ong,Engineering & Data,2026-07-21,2,A
+EMP-406,Denise Mercado,Kevin Ong,Engineering & Data,2026-07-21,3,B
+EMP-406,Denise Mercado,Kevin Ong,Engineering & Data,2026-07-21,4,D
+EMP-406,Denise Mercado,Kevin Ong,Engineering & Data,2026-07-21,5,A
+EMP-406,Denise Mercado,Kevin Ong,Engineering & Data,2026-07-21,6,D
+EMP-407,Bianca Mendoza,Kevin Ong,Business Analysis,2026-06-28,1,C
+EMP-407,Bianca Mendoza,Kevin Ong,Business Analysis,2026-06-28,2,A
+EMP-407,Bianca Mendoza,Kevin Ong,Business Analysis,2026-06-28,3,B
+EMP-407,Bianca Mendoza,Kevin Ong,Business Analysis,2026-06-28,4,B
+EMP-407,Bianca Mendoza,Kevin Ong,Business Analysis,2026-06-28,5,B
+EMP-407,Bianca Mendoza,Kevin Ong,Business Analysis,2026-06-28,6,C
+EMP-408,Clarisse Mendoza,Rafael Mendoza,Engineering & Data,2026-08-01,1,D
+EMP-408,Clarisse Mendoza,Rafael Mendoza,Engineering & Data,2026-08-01,2,B
+EMP-408,Clarisse Mendoza,Rafael Mendoza,Engineering & Data,2026-08-01,3,B
+EMP-408,Clarisse Mendoza,Rafael Mendoza,Engineering & Data,2026-08-01,4,C
+EMP-408,Clarisse Mendoza,Rafael Mendoza,Engineering & Data,2026-08-01,5,C
+EMP-408,Clarisse Mendoza,Rafael Mendoza,Engineering & Data,2026-08-01,6,B
+EMP-409,Rhea Magno,Kevin Ong,Business Analysis,2026-09-21,1,B
+EMP-409,Rhea Magno,Kevin Ong,Business Analysis,2026-09-21,2,A
+EMP-409,Rhea Magno,Kevin Ong,Business Analysis,2026-09-21,3,A
+EMP-409,Rhea Magno,Kevin Ong,Business Analysis,2026-09-21,4,D
+EMP-409,Rhea Magno,Kevin Ong,Business Analysis,2026-09-21,5,A
+EMP-409,Rhea Magno,Kevin Ong,Business Analysis,2026-09-21,6,A
+EMP-410,Denise Flores,Rafael Mendoza,Engineering & Data,2026-06-24,1,C
+EMP-410,Denise Flores,Rafael Mendoza,Engineering & Data,2026-06-24,2,C
+EMP-410,Denise Flores,Rafael Mendoza,Engineering & Data,2026-06-24,3,B
+EMP-410,Denise Flores,Rafael Mendoza,Engineering & Data,2026-06-24,4,A
+EMP-410,Denise Flores,Rafael Mendoza,Engineering & Data,2026-06-24,5,D
+EMP-410,Denise Flores,Rafael Mendoza,Engineering & Data,2026-06-24,6,A
+EMP-411,Andre Flores,Bianca Villanueva,Operations & Automation,2026-09-06,1,D
+EMP-411,Andre Flores,Bianca Villanueva,Operations & Automation,2026-09-06,2,C
+EMP-411,Andre Flores,Bianca Villanueva,Operations & Automation,2026-09-06,3,A
+EMP-411,Andre Flores,Bianca Villanueva,Operations & Automation,2026-09-06,4,A
+EMP-411,Andre Flores,Bianca Villanueva,Operations & Automation,2026-09-06,5,C
+EMP-411,Andre Flores,Bianca Villanueva,Operations & Automation,2026-09-06,6,C
+EMP-412,Gabriel Torres,Kevin Ong,Engineering & Data,2026-08-25,1,C
+EMP-412,Gabriel Torres,Kevin Ong,Engineering & Data,2026-08-25,2,A
+EMP-412,Gabriel Torres,Kevin Ong,Engineering & Data,2026-08-25,3,D
+EMP-412,Gabriel Torres,Kevin Ong,Engineering & Data,2026-08-25,4,A
+EMP-412,Gabriel Torres,Kevin Ong,Engineering & Data,2026-08-25,5,B
+EMP-412,Gabriel Torres,Kevin Ong,Engineering & Data,2026-08-25,6,B
+EMP-413,Sofia Flores,Bianca Villanueva,Business Analysis,2026-06-13,1,C
+EMP-413,Sofia Flores,Bianca Villanueva,Business Analysis,2026-06-13,2,B
+EMP-413,Sofia Flores,Bianca Villanueva,Business Analysis,2026-06-13,3,D
+EMP-413,Sofia Flores,Bianca Villanueva,Business Analysis,2026-06-13,4,D
+EMP-413,Sofia Flores,Bianca Villanueva,Business Analysis,2026-06-13,5,D
+EMP-413,Sofia Flores,Bianca Villanueva,Business Analysis,2026-06-13,6,D
+EMP-414,Joshua Dela Cruz,Kevin Ong,Engineering & Data,2026-07-13,1,D
+EMP-414,Joshua Dela Cruz,Kevin Ong,Engineering & Data,2026-07-13,2,A
+EMP-414,Joshua Dela Cruz,Kevin Ong,Engineering & Data,2026-07-13,3,D
+EMP-414,Joshua Dela Cruz,Kevin Ong,Engineering & Data,2026-07-13,4,A
+EMP-414,Joshua Dela Cruz,Kevin Ong,Engineering & Data,2026-07-13,5,A
+EMP-414,Joshua Dela Cruz,Kevin Ong,Engineering & Data,2026-07-13,6,D
+EMP-415,Nathan Garcia,Patricia Lim,Business Analysis,2026-07-12,1,C
+EMP-415,Nathan Garcia,Patricia Lim,Business Analysis,2026-07-12,2,A
+EMP-415,Nathan Garcia,Patricia Lim,Business Analysis,2026-07-12,3,B
+EMP-415,Nathan Garcia,Patricia Lim,Business Analysis,2026-07-12,4,B
+EMP-415,Nathan Garcia,Patricia Lim,Business Analysis,2026-07-12,5,D
+EMP-415,Nathan Garcia,Patricia Lim,Business Analysis,2026-07-12,6,C
+EMP-416,Ramon Tan,Patricia Lim,Operations & Automation,2026-09-02,1,A
+EMP-416,Ramon Tan,Patricia Lim,Operations & Automation,2026-09-02,2,D
+EMP-416,Ramon Tan,Patricia Lim,Operations & Automation,2026-09-02,3,B
+EMP-416,Ramon Tan,Patricia Lim,Operations & Automation,2026-09-02,4,C
+EMP-416,Ramon Tan,Patricia Lim,Operations & Automation,2026-09-02,5,D
+EMP-416,Ramon Tan,Patricia Lim,Operations & Automation,2026-09-02,6,B
+EMP-417,Ramon Soriano,Clarissa Tan,Operations & Automation,2026-09-08,1,A
+EMP-417,Ramon Soriano,Clarissa Tan,Operations & Automation,2026-09-08,2,D
+EMP-417,Ramon Soriano,Clarissa Tan,Operations & Automation,2026-09-08,3,C
+EMP-417,Ramon Soriano,Clarissa Tan,Operations & Automation,2026-09-08,4,C
+EMP-417,Ramon Soriano,Clarissa Tan,Operations & Automation,2026-09-08,5,C
+EMP-417,Ramon Soriano,Clarissa Tan,Operations & Automation,2026-09-08,6,A
+EMP-418,Enzo Magno,Patricia Lim,Business Analysis,2026-07-29,1,D
+EMP-418,Enzo Magno,Patricia Lim,Business Analysis,2026-07-29,2,B
+EMP-418,Enzo Magno,Patricia Lim,Business Analysis,2026-07-29,3,D
+EMP-418,Enzo Magno,Patricia Lim,Business Analysis,2026-07-29,4,A
+EMP-418,Enzo Magno,Patricia Lim,Business Analysis,2026-07-29,5,C
+EMP-418,Enzo Magno,Patricia Lim,Business Analysis,2026-07-29,6,D
+EMP-419,Paolo Villanueva,Gabriel Navarro,Engineering & Data,2026-09-21,1,B
+EMP-419,Paolo Villanueva,Gabriel Navarro,Engineering & Data,2026-09-21,2,A
+EMP-419,Paolo Villanueva,Gabriel Navarro,Engineering & Data,2026-09-21,3,D
+EMP-419,Paolo Villanueva,Gabriel Navarro,Engineering & Data,2026-09-21,4,B
+EMP-419,Paolo Villanueva,Gabriel Navarro,Engineering & Data,2026-09-21,5,C
+EMP-419,Paolo Villanueva,Gabriel Navarro,Engineering & Data,2026-09-21,6,D
+EMP-420,Nicole Pangilinan,Marco Reyes,Engineering & Data,2026-09-06,1,A
+EMP-420,Nicole Pangilinan,Marco Reyes,Engineering & Data,2026-09-06,2,D
+EMP-420,Nicole Pangilinan,Marco Reyes,Engineering & Data,2026-09-06,3,D
+EMP-420,Nicole Pangilinan,Marco Reyes,Engineering & Data,2026-09-06,4,D
+EMP-420,Nicole Pangilinan,Marco Reyes,Engineering & Data,2026-09-06,5,B
+EMP-420,Nicole Pangilinan,Marco Reyes,Engineering & Data,2026-09-06,6,D
