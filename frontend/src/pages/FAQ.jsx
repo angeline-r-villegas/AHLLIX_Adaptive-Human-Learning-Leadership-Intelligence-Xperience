@@ -9,8 +9,9 @@ export default function FAQ({ persona }) {
       ]
     : [
         ['How should manager views be used?', 'Use these synthetic workbook inputs as descriptive summaries and conversation prompts, not as employee rankings or employment decisions.'],
-        ['What does manager effectiveness represent?', 'It is the average manager_effectiveness_score_5pt recorded in the workbook on a 1–5 scale. It is descriptive and is not a validated employment measure.'],
-        ['How are blank readiness and role-fit fields handled?', 'Blank ML target fields stay unassessed. The app does not infer role readiness, role fit, skill gaps, or recommended actions.'],
+        ['What does manager effectiveness represent?', 'It is the average recorded Manager_Score from the synthetic workbook, on a 0–4 scale. It is descriptive and is not a validated employment measure.'],
+        ['Are notebook model results used to score employees?', 'No. The notebooks report cross-validation and fairness-audit results for a synthetic cohort. Their fold models are evaluation artifacts, not deployed predictors; the app does not serve employee-level model scores.'],
+        ['What do the readiness labels represent?', 'They are source labels used to evaluate research models at cohort level. They are not a personal verdict, job-fit result, or recommendation.'],
         ['What does an employee avatar style mean?', 'Avatar images are selected by MBTI type for display only. They are not validated traits and should not be used for employment decisions.'],
       ]
 

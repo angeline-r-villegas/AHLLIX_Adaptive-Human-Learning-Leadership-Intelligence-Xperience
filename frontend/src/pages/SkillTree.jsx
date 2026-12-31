@@ -7,7 +7,7 @@ function RadarChart({ pillars }) {
 
   return (
     <div className="radar">
-      <svg viewBox="0 0 300 300" role="img" aria-label="Skill readiness radar chart">
+      <svg viewBox="0 0 300 300" role="img" aria-label="Profile indicators radar chart">
         {[48, 96, 144, 192].map((radius) => (
           <circle key={radius} cx="150" cy="150" r={radius / 2} fill="none" stroke="#e6eadf" />
         ))}

@@ -5,16 +5,16 @@ export default function ManagerConsole({ manager }) {
         <div>
           <div className="eyebrow"><span /> MANAGER CONSOLE</div>
           <h1>Lead the development journey</h1>
-          <p>Explore descriptive assessment inputs. Blank ML target fields are not inferred.</p>
+          <p>Explore descriptive assessment inputs across the synthetic v4 cohort.</p>
         </div>
-        <div className="profile-level"><span>{manager.managerEffectiveness.toFixed(2)} / 5</span><small>AVERAGE MANAGER SCORE</small></div>
+        <div className="profile-level"><span>{manager.managerEffectiveness.toFixed(2)} / 4</span><small>AVERAGE MANAGER RATING</small></div>
       </section>
 
       <section className="console-grid">
         <article className="profile-panel heatmap-panel">
           <div className="panel-heading">
             <div><div className="section-kicker">SKILL ASSESSMENTS</div><h2>Scores by department</h2></div>
-            <span className="panel-tag">Average input scores · 0–100</span>
+            <span className="panel-tag">Assessment averages · 0–100</span>
           </div>
           <div className="department-score-list">
             {manager.skillHeatmap.map((row) => (
@@ -27,7 +27,7 @@ export default function ManagerConsole({ manager }) {
                     <strong>{row.technicalSkills}</strong>
                   </span>
                   <span>
-                    Compliance
+                    Mortgage AI
                     <i><b style={{ width: `${row.mortgageCompliance}%` }} /></i>
                     <strong>{row.mortgageCompliance}</strong>
                   </span>
@@ -39,11 +39,11 @@ export default function ManagerConsole({ manager }) {
 
         <article className="profile-panel eos-panel">
           <div className="section-kicker">MANAGER ASSESSMENT</div>
-          <div className="score-ring" style={{ '--score': `${manager.managerEffectiveness / 5 * 360}deg` }}>
-            <span>{manager.managerEffectiveness.toFixed(2)}<small>/5</small></span>
+          <div className="score-ring" style={{ '--score': `${manager.managerEffectiveness / 4 * 360}deg` }}>
+            <span>{manager.managerEffectiveness.toFixed(2)}<small>/4</small></span>
           </div>
           <h2>Observed average</h2>
-          <p>Average manager-effectiveness score from the synthetic workbook input; descriptive only.</p>
+          <p>Average recorded manager rating on the workbook’s 0–4 scale; descriptive only.</p>
         </article>
       </section>
 
@@ -57,7 +57,7 @@ export default function ManagerConsole({ manager }) {
             <article key={summary.name}>
               <strong>{summary.name}</strong>
               <span>{summary.employeeCount} employees</span>
-              <span>{summary.effectiveness.toFixed(2)} / 5 manager score</span>
+              <span>{summary.effectiveness.toFixed(2)} / 4 manager rating</span>
               <span>{summary.eosFavorability.toFixed(1)}% calibration agreement</span>
             </article>
           ))}

@@ -287,11 +287,17 @@ export default function App() {
                 />
               )}
               {managerPage === 'Character sheet' && (
-                <ManagerCharacterSheet employees={data.employees} />
+                <ManagerCharacterSheet
+                  employees={data.employees}
+                  initialProfile={data.employee}
+                />
               )}
               {managerPage === 'Manager console' && <ManagerConsole manager={data.manager} />}
               {managerPage === 'Executive dashboard' && (
-                <ExecutiveDashboard manager={data.manager} />
+                <ExecutiveDashboard
+                  manager={data.manager}
+                  analytics={data.analytics}
+                />
               )}
               {managerPage === 'FAQs' && <FAQ persona="manager" />}
             </>

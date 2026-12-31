@@ -86,13 +86,13 @@ export default function AssessmentInterpretations({ profile }) {
   const lowestPillar = lowestScore(profile.pillars)
   const technicalScores = [
     ...results.technicalSkills,
-    { label: 'Mortgage compliance', value: profile.mortgageCompliance, maximum: 100 },
+    { label: 'Mortgage AI task rating', value: profile.mortgageCompliance, maximum: 100 },
   ]
   const topTechnical = highestScore(technicalScores)
   const lowTechnical = lowestScore(technicalScores)
   const gritFacet = highestScore(results.gritDimensions)
   const topManagerIndicator = highestScore(
-    results.managerExperience.filter((score) => score.maximum === 5),
+    results.managerExperience.filter((score) => score.maximum === 4),
   )
   const managerFavorability = results.managerExperience.find(
     (score) => score.label === 'Calibration agreement',
@@ -116,7 +116,7 @@ export default function AssessmentInterpretations({ profile }) {
       <div className="assessment-card-list">
         <AssessmentCard
           number="01"
-          title="Technical & compliance skills"
+          title="Technical skills & mortgage AI tasks"
           summary={`Highest recorded: ${topTechnical.label} · ${formatAssessmentScore(topTechnical.value)}%`}
           interpretation={`Among the technical and compliance assessment inputs, ${topTechnical.label} is highest and ${lowTechnical.label} is lowest for this profile. The workbook provides no validated pass mark or role benchmark, so use these differences as optional learning discussion points, not as a judgment of overall ability.`}
         >
@@ -153,21 +153,24 @@ export default function AssessmentInterpretations({ profile }) {
 
         <AssessmentCard
           number="05"
-          title="StrengthsFinder"
-          summary={`Top themes: ${profile.strengths.slice(0, 3).join(' · ')}`}
-          interpretation="The workbook lists these five themes and reports scores across four domains. Treat them as possible ways to describe preferred activities—not objective capability ratings or a complete picture of this employee."
+          title="Strength signals"
+          summary={`Recorded signal: ${profile.strengths.slice(0, 3).join(' · ')}`}
+          interpretation="The workbook includes a shared strengths signal and coded questionnaire responses; the coded options are not decoded into individual StrengthsFinder themes. Treat the recorded signal only as a conversation prompt, not an objective capability rating."
         >
           <ol className="assessment-strengths">
             {profile.strengths.map((strength) => <li key={strength}>{strength}</li>)}
           </ol>
-          <AssessmentScores scores={results.strengthDomains} compareValues />
+          <p className="assessment-context">
+            The notebook's manager-calibration section scores appear under
+            manager experience below.
+          </p>
         </AssessmentCard>
 
         <AssessmentCard
           number="06"
-          title="Future-of-work skills"
+          title="Future-of-work skill indicators"
           summary={`Highest recorded: ${topPillar.name} · Lowest: ${lowestPillar.name}`}
-          interpretation={`These four 1–5 scores are assessment inputs. ${topPillar.name} is highest and ${lowestPillar.name} is lowest within this profile; this comparison is not a readiness verdict. The composite and self-assessed average below are workbook fields, not validated predictions.`}
+          interpretation={`These four indicators are derived from assessment inputs and rescaled to a common 0–5 display range. ${topPillar.name} is highest and ${lowestPillar.name} is lowest within this profile; this is not the notebook readiness target or a readiness verdict.`}
         >
           <AssessmentScores
             scores={profile.pillars.map((pillar) => ({
@@ -180,8 +183,8 @@ export default function AssessmentInterpretations({ profile }) {
           <div className="assessment-composite-scores">
             <AssessmentScores
               scores={[
-                { label: 'Profile composite', value: profile.composite, maximum: 5 },
-                { label: 'Self-assessed average', value: profile.selfAssessedAverage, maximum: 5 },
+                { label: 'Profile snapshot', value: profile.composite, maximum: 5 },
+                { label: 'Average self-rating', value: profile.selfAssessedAverage, maximum: 4 },
               ]}
             />
           </div>
@@ -190,8 +193,8 @@ export default function AssessmentInterpretations({ profile }) {
         <AssessmentCard
           number="07"
           title="Manager experience"
-          summary={`Manager indicator: ${formatAssessmentScore(topManagerIndicator.value)} / 5 · Calibration agreement: ${formatAssessmentScore(managerFavorability.value)}%`}
-          interpretation="These synthetic responses describe recorded perceptions of manager experience. They are not independently verified ratings of a manager or employee and should only prompt contextual, human-led conversations—not rankings or employment decisions."
+          summary={`Manager indicator: ${formatAssessmentScore(topManagerIndicator.value)} / 4 · Calibration agreement: ${formatAssessmentScore(managerFavorability.value)}%`}
+          interpretation="These synthetic responses summarize manager ratings and manager/self calibration agreement on the workbook scale. They are descriptive conversation prompts, not independently validated ratings or employment decisions."
         >
           <AssessmentScores scores={results.managerExperience} compareValues />
         </AssessmentCard>

@@ -1,11 +1,15 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import AnimeAvatar from '../components/AnimeAvatar.jsx'
 import CharacterSheet from './CharacterSheet.jsx'
 
-export default function ManagerCharacterSheet({ employees }) {
+export default function ManagerCharacterSheet({ employees, initialProfile }) {
   const [query, setQuery] = useState('')
   const [managerName, setManagerName] = useState('')
-  const [selectedEmployeeId, setSelectedEmployeeId] = useState('')
+  const [selectedEmployeeId, setSelectedEmployeeId] = useState(initialProfile.id)
+  const [selectedProfile, setSelectedProfile] = useState(initialProfile)
+  const [profileLoading, setProfileLoading] = useState(false)
+  const [profileError, setProfileError] = useState('')
+  const profileRequestId = useRef(0)
   const managers = [...new Set(employees.map((employee) => employee.manager))]
     .filter(Boolean)
     .sort((left, right) => left.localeCompare(right))
@@ -22,7 +26,34 @@ export default function ManagerCharacterSheet({ employees }) {
   })
   const selectedEmployee = filteredEmployees.find(
     (employee) => employee.id === selectedEmployeeId,
-  ) || filteredEmployees[0]
+  )
+
+  const selectEmployee = async (employeeId) => {
+    setSelectedEmployeeId(employeeId)
+    setProfileError('')
+    if (employeeId === selectedProfile.id) {
+      profileRequestId.current += 1
+      setProfileLoading(false)
+      return
+    }
+    const requestId = profileRequestId.current + 1
+    profileRequestId.current = requestId
+    setProfileLoading(true)
+    try {
+      const response = await fetch(`/api/profile/${encodeURIComponent(employeeId)}`)
+      if (!response.ok) throw new Error(`API returned ${response.status}`)
+      const profile = await response.json()
+      if (requestId === profileRequestId.current) setSelectedProfile(profile)
+    } catch (reason) {
+      if (requestId === profileRequestId.current) {
+        setProfileError(
+          reason instanceof Error ? reason.message : 'Could not load employee profile',
+        )
+      }
+    } finally {
+      if (requestId === profileRequestId.current) setProfileLoading(false)
+    }
+  }
 
   return (
     <section className="manager-character-workspace">
@@ -62,17 +93,19 @@ export default function ManagerCharacterSheet({ employees }) {
               className={`employee-directory-item ${selectedEmployee?.id === employee.id ? 'selected' : ''}`}
               type="button"
               aria-pressed={selectedEmployee?.id === employee.id}
-              onClick={() => setSelectedEmployeeId(employee.id)}
+              onClick={() => selectEmployee(employee.id)}
             >
               <span className="employee-directory-avatar">
-                <AnimeAvatar mbti={employee.mbti} />
+                {employee.mbti
+                  ? <AnimeAvatar mbti={employee.mbti} />
+                  : employee.name.charAt(0)}
               </span>
               <span className="employee-directory-copy">
                 <strong>{employee.name}</strong>
                 <small>{employee.role}</small>
                 <small>Manager · {employee.manager}</small>
               </span>
-              <span className="employee-directory-mbti">{employee.mbti}</span>
+              <span className="employee-directory-level">{employee.level}</span>
             </button>
           ))}
           {filteredEmployees.length === 0 && (
@@ -81,9 +114,23 @@ export default function ManagerCharacterSheet({ employees }) {
         </div>
       </aside>
 
-      {selectedEmployee ? (
+      {selectedEmployee && selectedProfile.id === selectedEmployee.id ? (
         <div className="manager-character-profile">
-          <CharacterSheet profile={selectedEmployee} />
+          <CharacterSheet profile={selectedProfile} />
+        </div>
+      ) : selectedEmployee ? (
+        <div className="directory-empty-panel" role={profileError ? 'alert' : 'status'}>
+          <span className="section-kicker">
+            {profileError ? 'PROFILE ERROR' : profileLoading ? 'LOADING PROFILE' : 'PROFILE'}
+          </span>
+          <h2>{profileError ? 'Profile unavailable' : 'Loading employee profile…'}</h2>
+          {profileError && <p>{profileError}</p>}
+        </div>
+      ) : filteredEmployees.length ? (
+        <div className="directory-empty-panel" role="status">
+          <span className="section-kicker">SELECT A PROFILE</span>
+          <h2>Choose an employee</h2>
+          <p>Select a person from the filtered roster to load their full assessment profile.</p>
         </div>
       ) : (
         <div className="directory-empty-panel">

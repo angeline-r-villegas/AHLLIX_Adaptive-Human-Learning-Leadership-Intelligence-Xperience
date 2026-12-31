@@ -2,8 +2,15 @@
 
 ## Local start
 
+Install the project dependencies from the repository root:
+
 ```powershell
 python -m pip install -r requirements.txt
+```
+
+Start the API in one terminal:
+
+```powershell
 python backend\main.py
 ```
 
@@ -17,24 +24,13 @@ npm run dev
 
 The Vite proxy sends `/api` requests to `127.0.0.1:8000`.
 
-## Model API
+## API
 
-- `GET /api/health`
-- `GET /api/model`
-- `POST /api/predict`
-
-Example:
-
-```json
-{
-  "Target_Score": 3,
-  "Self_Score": 2,
-  "Section": "Section A: Technical & Engineering",
-  "Competency": "SQL & Data Literacy",
-  "Track": "Developer",
-  "Department": "Engineering & Data"
-}
-```
+- `GET /api/health` reports API health.
+- `GET /api/experience` returns the v4 cohort profiles, manager summaries, and notebook evaluation/audit artifacts.
+- `GET /api/overview` returns aggregate workforce summaries.
+- `GET /api/model` returns the Step 4 manifest and Step 5 ethics audit with `status: evaluation_only`.
+- `POST /api/predict` returns `410 Gone`. The saved notebook models are fold-specific cross-validation artifacts, not production predictors.
 
 ## Docker option
 
@@ -45,15 +41,16 @@ docker build -t ahllix-api .
 docker run --rm -p 8000:8000 ahllix-api
 ```
 
+The image includes the v4 source data and the Step 4/5 JSON evaluation summaries. It does not include the fold-specific model binaries.
+
 ## Reproducibility
 
-Use the project virtual environment, run both notebooks top to bottom, and retain notebook outputs and model metadata. The selected artifact and JSON metadata are under `models/`.
+Run both notebooks from top to bottom. Step 3 writes processed tables to `notebooks/data/processed/`; Step 4 writes the run manifest to `notebooks/data/models_v4/`; Step 5 writes the ethics audit to `notebooks/data/audit_v5/`.
 
 ## MLOps controls
 
-- Experiment metadata: notebook metrics and JSON model card.
-- Monitoring: API latency, input validation failures, prediction distribution, data drift.
+- Model reporting: show only cohort-level cross-validation metrics and audit summaries.
+- No employee-level prediction endpoint or deployment-ready model is currently provided.
 - Access: local development only; add authentication and authorization before hosting.
-- Versioning: tag the data, notebook commit, artifact checksum, and code release together.
-- Rollback: retain the prior joblib artifact and metadata; switch through a configured model path.
+- Versioning: tag the data, notebook revision, evaluation artifacts, and code release together.
 - CI: run backend tests and frontend lint/build on every change.

@@ -27,7 +27,7 @@ export default function CharacterSheet({
         </div>
         <div className="profile-level">
           <span>{profile.composite.toFixed(1)}</span>
-          <small>PROFILE COMPOSITE · 1–5</small>
+          <small>PROFILE SNAPSHOT · 0–5</small>
         </div>
       </section>
 
@@ -51,7 +51,7 @@ export default function CharacterSheet({
             <div className="detail-row">
               <span><small>Department</small><strong>{profile.department}</strong></span>
               <span><small>Tenure</small><strong>{typeof profile.tenure === 'number' ? `${profile.tenure} yrs` : profile.tenure}</strong></span>
-              <span><small>Role readiness</small><strong>{profile.readiness}</strong></span>
+              <span><small>Mortgage AI mode</small><strong>{profile.readiness}</strong></span>
               {!employeeView && (
                 <span><small>Manager</small><strong>{profile.manager}</strong></span>
               )}
@@ -77,7 +77,7 @@ export default function CharacterSheet({
             <Trait label="Grit" value={`${profile.grit.toFixed(2)} / 5`} note="Persistence" tone="amber" />
             <Trait label="Love language" value={profile.loveLanguages[0]} note="Primary" tone="lilac" />
             <Trait label="Technical skills" value={`${profile.technicalSkills} / 100`} note="Assessment input" tone="blue" />
-            <Trait label="Mortgage compliance" value={`${profile.mortgageCompliance} / 100`} note="Assessment input" tone="sage" />
+            <Trait label="Mortgage AI task rating" value={`${profile.mortgageCompliance} / 100`} note="Manager assessment input" tone="sage" />
           </div>
         </article>
       </section>

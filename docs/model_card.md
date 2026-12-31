@@ -1,34 +1,38 @@
-# Model Card: Future-of-Work Composite Regressor
+# Model Card: v4 Notebook Evaluation
 
 ## Intended use
 
-Educational local demonstration for comparing future-of-work assessment inputs and model behaviour. It is not approved for employment decisions.
+Research and educational reporting on a synthetic 420-record cohort. The dashboard displays cohort-level out-of-fold evaluation results and audit findings. It is not an employee-scoring or employment-decision system.
 
-## Model
+## Model tasks and selected candidates
 
-- Task: regression
-- Target: `Manager_Score`, 1–4
-- Candidates: Ridge, Random Forest, Extra Trees, Gradient Boosting
-- Selection: smallest holdout RMSE, ties by MAE
-- Validation: employee-disjoint 75/25 train/holdout split and five-fold grouped cross-validation
-- Random seed: 42
-- Artifact: `models/manager_calibration_baseline.joblib`
-- Metrics: `models/manager_calibration_baseline.json`
+Step 4 compared classifiers for `Calibration_Risk_Label` and `High_Readiness_Label`, and regressors for `Readiness_Composite_Score`. The selected `X_core` candidates were:
 
-## Features
+| Target | Champion | OOF metric snapshot |
+| --- | --- | --- |
+| `Calibration_Risk_Label` | HistGBM | PR-AUC 0.0820, ROC-AUC 0.4813, calibrated Brier 0.0623 |
+| `High_Readiness_Label` | RandomForest | PR-AUC 0.2622, ROC-AUC 0.8946, calibrated Brier 0.0215 |
+| `Readiness_Composite_Score` | Ridge | RMSE 0.4146, MAE 0.3252, R² 0.6085 |
 
-Target score, employee self-score, section, competency, track, and department.
+The classification champions were selected using a composite of PR-AUC, ROC-AUC, fold-threshold macro F1, and calibrated Brier score. The regression champion was selected by the notebook's RMSE-based comparison.
 
-The manager-minus-self delta is not an input because it is directly derived from the target and is excluded to prevent target leakage.
+## Validation and limitations
 
-## Excluded fields
+- The notebook uses five outer folds and three-fold inner model selection on synthetic data.
+- There are 28 positive calibration-risk labels and 11 high-readiness labels in 420 records; rare labels make results threshold-sensitive.
+- The calibration-risk champion has weak out-of-fold discrimination and a mean train-to-validation PR-AUC gap of 0.4698. Its audited confusion counts include 318 false positives.
+- The fairness audit flags department and tenure groups for mitigation. The source cohort does not provide protected demographic attributes, so this audit does not establish demographic fairness.
+- The cohort is synthetic and has no external validation. Metrics are not evidence of real-world performance or causality.
 
-The target components are not used to infer blank ML target fields. Employee identity, readiness, role-fit, role transformation, attrition, promotion, and other downstream outcomes are excluded.
+## Features and artifacts
 
-## Limitations
+The notebook compares 44 core features with sensitivity and Top-K ablations. The primary `X_core` feature set excludes psychometric supporting-layer variables. `X_sensitivity` is a separate research ablation only; neither it nor any fold model is deployed for individual scoring.
 
-Synthetic data, small sample, no protected attributes, no external validation, possible assessment bias, and no evidence of real-world causality.
+The JSON run manifest and ethics audit are stored under `notebooks/data/models_v4/` and `notebooks/data/audit_v5/`. Saved fold models are cross-validation artifacts, not models fitted for deployment.
 
 ## Responsible-use controls
 
-Descriptive UI, human review, no automated decisions, no ranking, local-only access, monitoring, versioned artifact, and rollback.
+- The API does not serve individual model scores; `POST /api/predict` is retired.
+- The interface identifies cohort labels as source data and distinguishes them from model predictions.
+- Keep use descriptive and human-led. Do not rank employees or use these results for hiring, promotion, performance management, or access to development.
+- Re-evaluate data quality, external validity, calibration, and group impacts before considering any operational use.
