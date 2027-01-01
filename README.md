@@ -68,7 +68,7 @@ AHLLIX/
 |-- demo/
 |   `-- README.md               # Demo video link and walkthrough description
 |-- docs/
-|   |-- final_report.md         # Final capstone report
+|   |-- AHLLIX Final Technical Report.pdf
 |   |-- model_card.md           # Model scope, use, evaluation, and limitations
 |   |-- bias_and_fairness.md    # Fairness metrics and mitigation findings
 |   |-- data_dictionary.csv     # Source data field documentation
@@ -269,7 +269,7 @@ The Docker image serves the API only. Run the frontend separately with Vite.
 
 ### Capstone reports
 
-- [Final report](docs/final_report.md) - end-to-end capstone findings, methodology, results, limitations, and recommendations
+- [AHLLIX Final Technical Report](<docs/AHLLIX Final Technical Report.pdf>) - updated capstone methodology, technical results, evaluation, limitations, and recommendations
 - [Model card](docs/model_card.md) - model purpose, data, intended use, evaluation, and limitations
 - [Bias and fairness analysis](docs/bias_and_fairness.md) - subgroup metrics, disparity findings, and mitigation actions
 - [Generative AI use statement](docs/genai_use.md) - disclosure of generative-AI assistance used in the project
