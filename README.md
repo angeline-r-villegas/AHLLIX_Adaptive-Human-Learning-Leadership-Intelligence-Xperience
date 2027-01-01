@@ -8,6 +8,8 @@ The project uses a synthetic 420-employee, multi-industry cohort for learning an
 
 **Frontend access:** Start the application with the instructions below, then open **http://localhost:5173** in a browser.
 
+**Demo video:** [Watch the AHLLIX full-stack capstone walkthrough](https://app.screencast.com/3Mh52h0BaNEJ2).
+
 ## Capstone scope
 
 - 420 synthetic employees and 12 managers
@@ -39,7 +41,8 @@ The completed repository also includes the remaining capstone communication and 
 8. **Optional deployment and MLOps**
    - Local full-stack deployment with a React frontend and Python API
    - Deployment and security guidance in the deployment guide
-   - Cloud deployment, CI/CD, monitoring, and demo media remain future operational enhancements
+   - Cloud deployment, CI/CD, and monitoring remain future operational enhancements
+   - The completed full-stack demo is available at [Screencast](https://app.screencast.com/3Mh52h0BaNEJ2)
 9. **Optional generative AI**
    - A written generative-AI use statement documents project assistance
    - Optional demo examples and LLM-enhanced features are not used for employment decisions
@@ -55,6 +58,8 @@ AHLLIX/
 |   |-- raw/                    # Active application CSV and Excel sources
 |   |   `-- archive/            # Legacy source files retained for reference
 |   `-- processed/              # Processed application data
+|-- demo/
+|   `-- README.md               # Demo video link and walkthrough description
 |-- docs/
 |   |-- final_report.md         # Final capstone report
 |   |-- model_card.md           # Model scope, use, evaluation, and limitations
@@ -249,6 +254,11 @@ docker run --rm -p 127.0.0.1:8000:8000 ahllix-api
 The Docker image serves the API only. Run the frontend separately with Vite.
 
 ## Documentation
+
+### Demo
+
+- [Full-stack demo walkthrough](https://app.screencast.com/3Mh52h0BaNEJ2) - live application demonstration and capstone walkthrough
+- [Demo folder](demo/README.md) - local README containing the Screencast demo link
 
 ### Capstone reports
 
