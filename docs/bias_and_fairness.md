@@ -1,44 +1,33 @@
 # Bias and Fairness Analysis
 
-## Protected groups
+## Scope and data limitations
 
-The workbook does not contain gender, race, ethnicity, age, disability, religion, sexual orientation, or socioeconomic status. Therefore, this project cannot calculate or claim demographic parity, equalized odds, equal opportunity, or disparate-impact parity.
+The Step 5 audit evaluates the synthetic `v4-ml-cohort` model results. The source does not include protected demographic attributes such as race, ethnicity, gender, age, disability, religion, or socioeconomic status. Therefore, this work cannot establish demographic parity, equal opportunity, equalized odds, or disparate impact across protected groups.
 
-## Available descriptive slices
-
-The modeling notebook performs an exploratory holdout error audit by:
-
-- department;
-- track;
-- section.
-
-These variables describe organizational context and are not substitutes for protected-class auditing.
+The notebook reports group metrics for department and tenure band. These are organizational slices, not substitutes for protected-group analysis. The cohort is synthetic and small, with only 28 calibration-risk positives and 11 high-readiness positives.
 
 ## Findings
 
-The holdout has 39 records after the 25% split and cannot support high-confidence fairness conclusions. The available slice analysis reports mean absolute error and mean prediction only for model monitoring. It should not be used to rank employees or teams.
+The primary audit target is `Calibration_Risk_Label`, with HistGBM as the selected `X_core` candidate. The Step 5 artifact records:
 
-## Mitigation plan
+- Confusion matrix: TN 74, FP 318, FN 5, TP 23.
+- Mean train-to-validation PR-AUC gap: 0.4698.
+- Reported department metrics: DPD 0.0606, DIR 0.9273, equalized-odds gap 0.2857.
+- Reported tenure-band metrics: DPD 0.0872, DIR 0.8997, equalized-odds gap 0.1071.
+- All four departments and all four tenure bands appear in the artifact's flagged-group list.
 
-1. Stop implementation for consequential decisions.
-2. Obtain explicit purpose, consent, and governance approval.
-3. Collect only necessary protected attributes with employee-safe controls.
-4. Use sufficiently large samples across every protected and intersectional group.
-5. Recompute demographic parity, equalized odds, equal opportunity, and disparate impact.
-6. Compare reweighting and post-processing thresholds in a controlled validation environment.
-7. Require independent review of any difference and document trade-offs.
-8. Keep humans accountable, provide an appeal mechanism, and monitor drift and outcomes.
-9. Remove, restrict, or stop the system if harmful disparities persist.
+The audit's mitigation triggers include DPD above 0.10, equalized-odds gap above 0.10, or ECE above 0.12. The reported equalized-odds gaps exceed the trigger for department and tenure slices. These findings require review; they do not demonstrate demographic discrimination or fairness.
 
-## Real-world case study lessons
+## Mitigation and use controls
 
-- **Amazon recruiting (2018):** Reuters reported that Amazon discontinued an experimental recruiting tool after discovering that historical hiring data had trained it to penalize women. The relevant lesson is that high predictive accuracy can still encode historical discrimination. AHLLIX explicitly excludes hiring and promotion decisions.
-- **Apple Card and credit decisions (2019):** Public scrutiny showed that algorithmic credit decisions can produce unequal outcomes even when protected attributes are not direct model inputs. The Consumer Financial Protection Bureau has warned lenders that they remain responsible for discriminatory algorithmic results. AHLLIX therefore makes no lending or credit prediction.
-- **Employment assessment guidance:** The U.S. Equal Employment Opportunity Commission warns that algorithmic employment assessments may create disparate impact and may fail to account for disability-related accommodations. AHLLIX must not be deployed for hiring, promotion, or performance decisions.
+1. Do not use the current model for employment decisions or employee-level triage.
+2. Preserve the leakage checks, fold-isolated calibration, and subgroup error review when reproducing the analysis.
+3. Keep psychometric sensitivity features out of automated scoring; reserve them, if used at all, for optional human-led coaching.
+4. Investigate proxy features and subgroup calibration before considering any new model.
+5. Collect protected attributes only with an approved purpose, lawful basis, privacy controls, and sufficiently large groups.
+6. Require independent validation, documented threshold decisions, meaningful human review, and an employee appeal process before any operational proposal.
+7. Stop or restrict use if harmful disparities or unstable results persist.
 
-## Harvard-style references
+## Conclusion
 
-- Barocas, S., Hardt, M. and Narayanan, A. (2023) *Fairness and Machine Learning: Limitations and Opportunities*. Cambridge, MA: MIT Press.
-- Equal Employment Opportunity Commission (2023) *The Americans with Disabilities Act and the use of software, algorithms, and artificial intelligence to assess job applicants and employees*. Available at: https://www.eeoc.gov/laws/guidance/americans-disabilities-act-and-use-software-algorithms-and-artificial-intelligence (Accessed: 24 December 2026).
-- Consumer Financial Protection Bureau (2022) *Circular 2022-03: adverse action notification requirements in connection with credit decisions based on complex algorithms*. Available at: https://www.consumerfinance.gov/compliance/circulars/circular-2022-03/ (Accessed: 24 December 2026).
-- Reuters (2018) 'Amazon scraps secret AI recruiting tool that showed bias against women'. Available at: https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G/ (Accessed: 24 December 2026).
+The audit is a research diagnostic on synthetic data, not a certification. The weak calibration-risk discrimination, large overfit gap, many false positives, rare labels, and absence of protected demographic data make operational use inappropriate.

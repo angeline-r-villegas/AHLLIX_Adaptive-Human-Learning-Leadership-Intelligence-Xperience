@@ -51,12 +51,12 @@
         "OOF_ROC_AUC": 0.894643254056457,
         "OOF_Macro_F1_FoldThr": 0.679477395524894,
         "OOF_Macro_F1_MeanThr": 0.66924793279958,
-        "OOF_Brier_Raw": 0.038900284709168974,
+        "OOF_Brier_Raw": 0.03890028470916898,
         "OOF_Brier_Cal": 0.021459005033217304,
-        "OOF_ECE_Cal": 0.02035751253448433,
-        "OOF_LogLoss_Cal": 0.08227891257751982,
+        "OOF_ECE_Cal": 0.020357512534484326,
+        "OOF_LogLoss_Cal": 0.08227891257751983,
         "Mean_Threshold": 0.1262222233023253,
-        "Std_Threshold": 0.0540770340644046,
+        "Std_Threshold": 0.054077034064404644,
         "score_components": 0.85,
         "Macro_F1_Used": 0.679477395524894
       }

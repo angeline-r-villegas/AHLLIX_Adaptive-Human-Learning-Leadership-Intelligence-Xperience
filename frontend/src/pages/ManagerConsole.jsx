@@ -27,7 +27,7 @@ export default function ManagerConsole({ manager }) {
                     <strong>{row.technicalSkills}</strong>
                   </span>
                   <span>
-                    Mortgage AI
+                    Mortgage AI task rating
                     <i><b style={{ width: `${row.mortgageCompliance}%` }} /></i>
                     <strong>{row.mortgageCompliance}</strong>
                   </span>

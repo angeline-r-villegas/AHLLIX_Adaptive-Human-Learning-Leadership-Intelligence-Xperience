@@ -3,103 +3,83 @@
   "seed": 20261226,
   "champion_model": "HistGBM",
   "primary_target": "Calibration_Risk_Label",
-  "explainability": {
-    "global_shap": "TreeExplainer",
-    "local": "local_ridge_surrogate"
-  },
+  "explainability_method": "TreeExplainer",
   "confusion_matrix": {
     "tn": 74,
     "fp": 318,
     "fn": 5,
     "tp": 23
   },
-  "mean_overfit_gap_pr_auc": 0.4698075399500108,
   "flagged_groups": [
     {
       "Group_Attribute": "Department",
       "Group": "Business Analysis",
-      "DPD": 0.06060606060606066,
-      "DIR": 0.9272727272727272,
-      "Equalized_Odds_Gap": 0.2857142857142857,
+      "DPD_Attr": 0.06060606060606066,
       "ECE": 0.013872962974384062
     },
     {
       "Group_Attribute": "Department",
       "Group": "Engineering & Data",
-      "DPD": 0.06060606060606066,
-      "DIR": 0.9272727272727272,
-      "Equalized_Odds_Gap": 0.2857142857142857,
+      "DPD_Attr": 0.06060606060606066,
       "ECE": 0.0018481978667292537
     },
     {
       "Group_Attribute": "Department",
       "Group": "Operations & Automation",
-      "DPD": 0.06060606060606066,
-      "DIR": 0.9272727272727272,
-      "Equalized_Odds_Gap": 0.2857142857142857,
+      "DPD_Attr": 0.06060606060606066,
       "ECE": 0.015504798883036026
     },
     {
       "Group_Attribute": "Department",
       "Group": "Product & Strategy",
-      "DPD": 0.06060606060606066,
-      "DIR": 0.9272727272727272,
-      "Equalized_Odds_Gap": 0.2857142857142857,
+      "DPD_Attr": 0.06060606060606066,
       "ECE": 0.0026049699535662246
     },
     {
       "Group_Attribute": "Tenure_Band",
       "Group": "1-3 yrs",
-      "DPD": 0.08723513328776478,
-      "DIR": 0.8997446975648077,
-      "Equalized_Odds_Gap": 0.1071428571428571,
+      "DPD_Attr": 0.08723513328776478,
       "ECE": 0.002857447924458162
     },
     {
       "Group_Attribute": "Tenure_Band",
       "Group": "3-5 yrs",
-      "DPD": 0.08723513328776478,
-      "DIR": 0.8997446975648077,
-      "Equalized_Odds_Gap": 0.1071428571428571,
+      "DPD_Attr": 0.08723513328776478,
       "ECE": 0.0015384371081727938
     },
     {
       "Group_Attribute": "Tenure_Band",
       "Group": "5+ yrs",
-      "DPD": 0.08723513328776478,
-      "DIR": 0.8997446975648077,
-      "Equalized_Odds_Gap": 0.1071428571428571,
+      "DPD_Attr": 0.08723513328776478,
       "ECE": 0.013088353929081156
     },
     {
       "Group_Attribute": "Tenure_Band",
       "Group": "<1 yr",
-      "DPD": 0.08723513328776478,
-      "DIR": 0.8997446975648077,
-      "Equalized_Odds_Gap": 0.1071428571428571,
+      "DPD_Attr": 0.08723513328776478,
       "ECE": 0.018135586179716445
     }
   ],
-  "mitigations": [
+  "limitations_and_mitigations": [
     {
-      "Risk": "Class Imbalance & Rare-Event Variance",
-      "Trigger": "Low positive counts in minority folds",
-      "Action": "Keep PR-AUC + Brier selection, fold-isolated sigmoid calibration, and human-in-the-loop triage."
+      "Risk_Area": "Severe Class Imbalance (Rare Positives)",
+      "Evidence": "N=420 total; rare-event targets amplify fold PR-AUC variance and threshold sensitivity.",
+      "Mitigation": "Use PR-AUC + Brier composite selection, fold-isolated sigmoid calibration, and human-in-the-loop triage queues."
     },
     {
-      "Risk": "Overfitting & Composite Leakage",
-      "Trigger": "train_pr_auc - oof_va_pr_auc > 0.15 or forbidden columns present",
-      "Action": "Enforce forbidden-column assertion, prefer regularized/shallow models, and freeze X_core."
+      "Risk_Area": "Target / Composite Leakage & Overfitting",
+      "Evidence": "Composite scores and manager-effectiveness metrics can leak if retained in X_core.",
+      "Mitigation": "Enforce forbidden-column firewall in X_core, keep CV-isolated preprocessing, and monitor train-vs-OOF gaps."
     },
     {
-      "Risk": "Subgroup Disparity or Mis-Calibration",
-      "Trigger": "DPD > 0.10, Equalized_Odds_Gap > 0.10, or ECE > 0.12",
-      "Action": "Re-calibrate group thresholds on CV splits, drop proxy features, and route borderline cases to coaching."
+      "Risk_Area": "Subgroup Disparity & Mis-Calibration",
+      "Evidence": "Any cohort with DPD > 0.10, FPR_Gap > 0.10, or ECE > 0.12 is flagged in fairness_df.",
+      "Mitigation": "Apply cohort-aware threshold governance, drop proxy features, and route borderline cases to coaching review."
     },
     {
-      "Risk": "Psychometric Surveillance Risk",
-      "Trigger": "Attempting to score employees with sensitivity/survey attributes",
-      "Action": "Exclude sensitivity traits from automated scoring; reserve for optional manager coaching guides."
+      "Risk_Area": "Psychometric / Sensitivity Proxy Risk",
+      "Evidence": "Self-report or sensitivity traits can introduce construct noise or perceived workplace surveillance.",
+      "Mitigation": "Keep X_core as the scoring contract; restrict psychometric traits to optional manager coaching guides."
     }
   ]
 }

@@ -1,5 +1,6 @@
 import json
 import logging
+import os
 from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -20,7 +21,7 @@ from src.pipeline import (
 )
 
 
-HOST = "127.0.0.1"
+HOST = os.environ.get("AHLLIX_HOST", "127.0.0.1")
 PORT = 8000
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")

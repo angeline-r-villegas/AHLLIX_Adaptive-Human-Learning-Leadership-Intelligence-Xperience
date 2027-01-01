@@ -118,7 +118,7 @@ export default function AssessmentInterpretations({ profile }) {
           number="01"
           title="Technical skills & mortgage AI tasks"
           summary={`Highest recorded: ${topTechnical.label} · ${formatAssessmentScore(topTechnical.value)}%`}
-          interpretation={`Among the technical and compliance assessment inputs, ${topTechnical.label} is highest and ${lowTechnical.label} is lowest for this profile. The workbook provides no validated pass mark or role benchmark, so use these differences as optional learning discussion points, not as a judgment of overall ability.`}
+          interpretation={`Among the technical and mortgage AI task assessment inputs, ${topTechnical.label} is highest and ${lowTechnical.label} is lowest for this profile. The workbook provides no validated pass mark or role benchmark, so use these differences as optional learning discussion points, not as a judgment of overall ability.`}
         >
           <p className="assessment-context">Technology stack: {profile.primaryTechStack || 'Not provided'}</p>
           <AssessmentScores scores={technicalScores} compareValues />

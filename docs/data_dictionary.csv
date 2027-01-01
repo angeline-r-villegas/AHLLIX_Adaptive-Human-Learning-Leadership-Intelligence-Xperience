@@ -1,96 +1,111 @@
 source,column,dtype,missing_count,unique_count,example
-Summary,Synthetic Manager Calibration & Mortgage AI Readiness Inputs (v3),str,2,4,Manager_Name
-Summary,Unnamed: 1,str,5,1,Mgr_Skill_Rows
-Summary,Unnamed: 2,str,5,1,Avg_Abs_Delta_M_minus_S
-Summary,Unnamed: 3,str,5,1,Mortgage_Rows
-Summary,Unnamed: 4,str,5,1,Avg_Mortgage_Gap
-Manager_Calibration,Employee_ID,str,0,12,EMP-001
-Manager_Calibration,Employee_Name,str,0,12,Camille Mendoza
-Manager_Calibration,Manager_Name,str,0,3,Rafael Santos
-Manager_Calibration,Role_Title,str,0,12,Senior Data Engineer
-Manager_Calibration,Department,str,0,4,Engineering & Data
-Manager_Calibration,Track,str,0,2,Developer
-Manager_Calibration,Review_Cycle,str,0,3,Mid-Yr
-Manager_Calibration,Review_Date,str,0,11,2026-11-10
-Manager_Calibration,Evidence_Sources,str,0,8,"PRs,Demos"
-Manager_Calibration,Self_Rating_Attached,str,0,1,Yes
-Manager_Calibration,Section,str,0,3,Section A: Technical & Engineering
-Manager_Calibration,Competency,str,0,13,Programming & Code Quality
-Manager_Calibration,Target_Score,int64,0,4,3
-Manager_Calibration,Self_Score,int64,0,5,2
-Manager_Calibration,Manager_Score,int64,0,5,2
-Manager_Calibration,Delta_Mgr_Minus_Self,int64,0,3,0
-Manager_Calibration,Gap_Flag,str,0,2,OK
-Manager_Calibration,Observed_Evidence_Notes,str,0,12,"Verified via PRs,Demos in Mid-Yr review"
-Mortgage_AI_Readiness,Employee_ID,str,0,12,EMP-001
-Mortgage_AI_Readiness,Employee_Name,str,0,12,Camille Mendoza
-Mortgage_AI_Readiness,Manager_Name,str,0,3,Rafael Santos
-Mortgage_AI_Readiness,Department,str,0,4,Engineering & Data
-Mortgage_AI_Readiness,Mortgage_Role,str,0,3,Mortgage Dev
-Mortgage_AI_Readiness,Scope,str,0,3,Both
-Mortgage_AI_Readiness,Mode_Verdict,str,0,2,Hybrid
-Mortgage_AI_Readiness,Review_Date,str,0,11,2026-11-10
-Mortgage_AI_Readiness,Part,str,0,2,Part 1A: Process Improvement & BA
-Mortgage_AI_Readiness,JD_Responsibility,str,0,12,Current-State Process Mapping & SOPs
-Mortgage_AI_Readiness,Execution_Mode,str,0,3,Hybrid
-Mortgage_AI_Readiness,Future_Owner,str,0,12,AI Agent / BA
-Mortgage_AI_Readiness,Target_Score,int64,0,2,3
-Mortgage_AI_Readiness,Self_Score,int64,0,4,2
-Mortgage_AI_Readiness,Manager_Score,int64,0,5,1
-Mortgage_AI_Readiness,Gap_Target_Minus_Mgr,int64,0,5,2
-Commitments_90D,Employee_ID,str,0,12,EMP-001
-Commitments_90D,Employee_Name,str,0,12,Camille Mendoza
-Commitments_90D,Manager_Name,str,0,3,Rafael Santos
-Commitments_90D,Department,str,0,4,Engineering & Data
-Commitments_90D,Review_Cycle,str,0,3,Mid-Yr
-Commitments_90D,Review_Date,str,0,11,2026-11-10
-Commitments_90D,Top_Strengths_Signals,str,0,1,Consistent delivery & cross-team handoffs
-Commitments_90D,Biggest_Blind_Spots,str,0,1,Calibration variance on edge-case governance
-Commitments_90D,Enablement_Action_90D,str,0,1,Paired architecture review + AI eval lab
-Commitments_90D,Mean_Abs_Mgr_Self_Delta,float64,0,6,0.62
-Commitments_90D,Mean_Mortgage_Gap,float64,0,7,1.0
-raw_grit_responses.csv,Employee_ID,str,0,12,EMP-001
-raw_grit_responses.csv,Employee_Name,str,0,12,Camille Mendoza
-raw_grit_responses.csv,Manager_Name,str,0,3,Rafael Santos
-raw_grit_responses.csv,Department,str,0,4,Engineering & Data
-raw_grit_responses.csv,Assessment_Date,str,0,11,2026-11-10
-raw_grit_responses.csv,Question_Num,int64,0,8,1
-raw_grit_responses.csv,Dimension,str,0,2,Perseverance
-raw_grit_responses.csv,Selected_Option,int64,0,5,2
-raw_love_languages_responses.csv,Employee_ID,str,0,12,EMP-001
-raw_love_languages_responses.csv,Employee_Name,str,0,12,Camille Mendoza
-raw_love_languages_responses.csv,Manager_Name,str,0,3,Rafael Santos
-raw_love_languages_responses.csv,Department,str,0,4,Engineering & Data
-raw_love_languages_responses.csv,Assessment_Date,str,0,11,2026-11-10
-raw_love_languages_responses.csv,Question_Num,int64,0,6,1
-raw_love_languages_responses.csv,Selected_Option,str,0,5,B
-raw_mbti_responses.csv,Employee_ID,str,0,12,EMP-001
-raw_mbti_responses.csv,Employee_Name,str,0,12,Camille Mendoza
-raw_mbti_responses.csv,Manager_Name,str,0,3,Rafael Santos
-raw_mbti_responses.csv,Department,str,0,4,Engineering & Data
-raw_mbti_responses.csv,Assessment_Date,str,0,11,2026-11-10
-raw_mbti_responses.csv,Question_Num,int64,0,8,1
-raw_mbti_responses.csv,Dimension,str,0,4,Energy
-raw_mbti_responses.csv,Selected_Option,str,0,2,B
-raw_mbti_responses.csv,Mapped_Letter,str,0,8,I
-raw_skills_gap_responses.csv,Employee_ID,str,0,12,EMP-001
-raw_skills_gap_responses.csv,Employee_Name,str,0,12,Camille Mendoza
-raw_skills_gap_responses.csv,Manager_Name,str,0,3,Rafael Santos
-raw_skills_gap_responses.csv,Role_Title,str,0,12,Senior Data Engineer
-raw_skills_gap_responses.csv,Department,str,0,4,Engineering & Data
-raw_skills_gap_responses.csv,Track,str,0,2,Developer
-raw_skills_gap_responses.csv,Assessment_Date,str,0,11,2026-11-10
-raw_skills_gap_responses.csv,Competency_Domain,str,0,3,Part 1: Programming & Software
-raw_skills_gap_responses.csv,Skill_Name,str,0,20,Python
-raw_skills_gap_responses.csv,Self_Score_Raw,int64,0,5,3
-raw_skills_gap_responses.csv,Target_Score,int64,0,5,3
-raw_skills_gap_responses.csv,Scenario_1_Choice,str,0,3,B
-raw_skills_gap_responses.csv,Scenario_2_Choice,str,0,2,B
-raw_skills_gap_responses.csv,Scenario_3_Choice,str,0,2,B
-raw_strengthsfinder_responses.csv,Employee_ID,str,0,12,EMP-001
-raw_strengthsfinder_responses.csv,Employee_Name,str,0,12,Camille Mendoza
-raw_strengthsfinder_responses.csv,Manager_Name,str,0,3,Rafael Santos
-raw_strengthsfinder_responses.csv,Department,str,0,4,Engineering & Data
-raw_strengthsfinder_responses.csv,Assessment_Date,str,0,11,2026-11-10
-raw_strengthsfinder_responses.csv,Question_Num,int64,0,6,1
-raw_strengthsfinder_responses.csv,Selected_Option,str,0,4,B
+data/raw/cohort_audit_and_labels-v4.csv,Employee_ID,str,0,420,EMP-001
+data/raw/cohort_audit_and_labels-v4.csv,Tenure_Band,str,0,4,5+ yrs
+data/raw/cohort_audit_and_labels-v4.csv,Job_Grade,str,0,4,Analyst / Assoc
+data/raw/cohort_audit_and_labels-v4.csv,Work_Modality,str,0,3,Onsite
+data/raw/cohort_audit_and_labels-v4.csv,Region_Hub,str,0,4,NCR Manila
+data/raw/cohort_audit_and_labels-v4.csv,Industry_Segment,str,0,5,Banking & Finance
+data/raw/cohort_audit_and_labels-v4.csv,Pilot_Flag,int64,0,2,1
+data/raw/cohort_audit_and_labels-v4.csv,High_Readiness_Label,int64,0,2,0
+data/raw/cohort_audit_and_labels-v4.csv,Calibration_Risk_Label,int64,0,2,0
+data/raw/cohort_audit_and_labels-v4.csv,Readiness_Composite_Score,float64,0,419,2.9035
+data/raw/raw_grit_responses-v4.csv,Employee_ID,str,0,420,EMP-001
+data/raw/raw_grit_responses-v4.csv,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/raw_grit_responses-v4.csv,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/raw_grit_responses-v4.csv,Department,str,0,4,Engineering & Data
+data/raw/raw_grit_responses-v4.csv,Assessment_Date,str,0,152,2026-11-10
+data/raw/raw_grit_responses-v4.csv,Question_Num,int64,0,8,1
+data/raw/raw_grit_responses-v4.csv,Dimension,str,0,2,Perseverance
+data/raw/raw_grit_responses-v4.csv,Selected_Option,int64,0,5,5
+data/raw/raw_love_languages_responses-v4.csv,Employee_ID,str,0,420,EMP-001
+data/raw/raw_love_languages_responses-v4.csv,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/raw_love_languages_responses-v4.csv,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/raw_love_languages_responses-v4.csv,Department,str,0,4,Engineering & Data
+data/raw/raw_love_languages_responses-v4.csv,Assessment_Date,str,0,152,2026-11-10
+data/raw/raw_love_languages_responses-v4.csv,Question_Num,int64,0,6,1
+data/raw/raw_love_languages_responses-v4.csv,Selected_Option,str,0,5,B
+data/raw/raw_mbti_responses-v4.csv,Employee_ID,str,0,420,EMP-001
+data/raw/raw_mbti_responses-v4.csv,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/raw_mbti_responses-v4.csv,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/raw_mbti_responses-v4.csv,Department,str,0,4,Engineering & Data
+data/raw/raw_mbti_responses-v4.csv,Assessment_Date,str,0,152,2026-11-10
+data/raw/raw_mbti_responses-v4.csv,Question_Num,int64,0,8,1
+data/raw/raw_mbti_responses-v4.csv,Dimension,str,0,4,Energy
+data/raw/raw_mbti_responses-v4.csv,Selected_Option,str,0,2,B
+data/raw/raw_mbti_responses-v4.csv,Mapped_Letter,str,0,8,I
+data/raw/raw_skills_gap_responses-v4.csv,Employee_ID,str,0,420,EMP-001
+data/raw/raw_skills_gap_responses-v4.csv,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/raw_skills_gap_responses-v4.csv,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/raw_skills_gap_responses-v4.csv,Role_Title,str,0,13,BI & Analytics Engineer
+data/raw/raw_skills_gap_responses-v4.csv,Department,str,0,4,Engineering & Data
+data/raw/raw_skills_gap_responses-v4.csv,Track,str,0,2,Developer
+data/raw/raw_skills_gap_responses-v4.csv,Industry_Segment,str,0,5,Banking & Finance
+data/raw/raw_skills_gap_responses-v4.csv,Pilot_Flag,int64,0,2,1
+data/raw/raw_skills_gap_responses-v4.csv,Assessment_Date,str,0,152,2026-11-10
+data/raw/raw_skills_gap_responses-v4.csv,Competency_Domain,str,0,3,Part 1: Programming & Software
+data/raw/raw_skills_gap_responses-v4.csv,Skill_Name,str,0,20,APIs & JSON / Webhooks
+data/raw/raw_skills_gap_responses-v4.csv,Self_Score_Raw,int64,0,5,3
+data/raw/raw_skills_gap_responses-v4.csv,Target_Score,int64,0,2,3
+data/raw/raw_skills_gap_responses-v4.csv,Scenario_1_Choice,str,0,2,B
+data/raw/raw_skills_gap_responses-v4.csv,Scenario_2_Choice,str,0,2,B
+data/raw/raw_skills_gap_responses-v4.csv,Scenario_3_Choice,str,0,2,B
+data/raw/raw_strengthsfinder_responses-v4.csv,Employee_ID,str,0,420,EMP-001
+data/raw/raw_strengthsfinder_responses-v4.csv,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/raw_strengthsfinder_responses-v4.csv,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/raw_strengthsfinder_responses-v4.csv,Department,str,0,4,Engineering & Data
+data/raw/raw_strengthsfinder_responses-v4.csv,Assessment_Date,str,0,152,2026-11-10
+data/raw/raw_strengthsfinder_responses-v4.csv,Question_Num,int64,0,6,1
+data/raw/raw_strengthsfinder_responses-v4.csv,Selected_Option,str,0,4,A
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Summary,Metric,str,0,5,Cohort Size (n)
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Summary,Value,object,0,5,420
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Employee_ID,str,0,420,EMP-001
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Role_Title,str,0,13,BI & Analytics Engineer
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Department,str,0,4,Engineering & Data
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Track,str,0,2,Developer
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Industry_Segment,str,0,5,Banking & Finance
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Pilot_Flag,int64,0,2,1
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Review_Cycle,str,0,1,Q4-2026
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Review_Date,str,0,152,2026-11-10
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Evidence_Sources,str,0,1,Evidence+360
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Self_Rating_Attached,str,0,1,Yes
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Section,str,0,4,Section A: Technical & Engineering
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Competency,str,0,13,Programming & Code Quality
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Target_Score,int64,0,3,3
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Self_Score,int64,0,5,3
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Manager_Score,int64,0,5,4
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Delta_Mgr_Minus_Self,int64,0,5,1
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Gap_Flag,str,0,3,Moderate Gap
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Manager_Calibration,Observed_Evidence_Notes,str,0,13,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Employee_ID,str,0,420,EMP-001
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Department,str,0,4,Engineering & Data
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Industry_Segment,str,0,5,Banking & Finance
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Pilot_Flag,int64,0,2,1
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Mortgage_Role,str,0,3,Mortgage Dev
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Scope,str,0,3,Servicing
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Mode_Verdict,str,0,3,Hybrid
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Review_Date,str,0,152,2026-11-10
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Part,str,0,2,Part 1A: Process Improvement & BA
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,JD_Responsibility,str,0,12,Current-State Process Mapping & SOPs
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Execution_Mode,str,0,3,Hybrid
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Future_Owner,str,0,8,AI Agent / BA
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Target_Score,int64,0,2,3
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Self_Score,int64,0,5,4
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Manager_Score,int64,0,5,3
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Mortgage_AI_Readiness,Gap_Target_Minus_Mgr,int64,0,6,0
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Employee_ID,str,0,420,EMP-001
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Employee_Name,str,0,366,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Manager_Name,str,0,12,[synthetic value omitted]
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Department,str,0,4,Engineering & Data
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Industry_Segment,str,0,5,Banking & Finance
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Pilot_Flag,int64,0,2,1
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Review_Cycle,str,0,1,Q4-2026
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Review_Date,str,0,152,2026-11-10
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Top_Strengths_Signals,str,0,1,Achiever / Learner
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Biggest_Blind_Spots,str,0,1,Calibration Delta
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Enablement_Action_90D,str,0,2,Cross-Functional Stretch Sprint
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Mean_Abs_Mgr_Self_Delta,float64,0,12,0.231
+data/raw/synthetic_manager_mortgage_inputs_v4-v4.xlsx#Commitments_90D,Mean_Mortgage_Gap,float64,0,41,0.167
