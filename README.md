@@ -27,6 +27,23 @@ The consolidated notebook, [`notebooks/AHLLIX_Capstone.ipynb`](notebooks/AHLLIX_
 4. Tuned model implementation, calibration, regression, sensitivity analysis, and model comparison
 5. Explainability, fairness auditing, mitigation planning, limitations, and artifact export
 
+The completed repository also includes the remaining capstone communication and delivery steps:
+
+6. **Final presentation and communication**
+   - A technical presentation for technical peers
+   - A business-facing presentation for executives and decision-makers
+   - Recommended presentation length: 8-12 slides per deck
+7. **GitHub publication and reproducible project structure**
+   - Public repository, source code, notebooks, data, model artifacts, documentation, and reproducible setup
+   - Final report and executable full-stack application
+8. **Optional deployment and MLOps**
+   - Local full-stack deployment with a React frontend and Python API
+   - Deployment and security guidance in the deployment guide
+   - Cloud deployment, CI/CD, monitoring, and demo media remain future operational enhancements
+9. **Optional generative AI**
+   - A written generative-AI use statement documents project assistance
+   - Optional demo examples and LLM-enhanced features are not used for employment decisions
+
 ## Repository structure
 
 ```text
@@ -38,7 +55,15 @@ AHLLIX/
 |   |-- raw/                    # Active application CSV and Excel sources
 |   |   `-- archive/            # Legacy source files retained for reference
 |   `-- processed/              # Processed application data
-|-- docs/                       # Capstone reports and presentation sources
+|-- docs/
+|   |-- final_report.md         # Final capstone report
+|   |-- model_card.md           # Model scope, use, evaluation, and limitations
+|   |-- bias_and_fairness.md    # Fairness metrics and mitigation findings
+|   |-- data_dictionary.csv     # Source data field documentation
+|   |-- deployment_guide.md     # Local, Docker, security, and deployment guidance
+|   |-- genai_use.md            # Generative-AI use disclosure
+|   |-- AHLLIX Capstone Technical Presentation.pptx
+|   `-- AHLLIX Capstone Business Presentation.pptx
 |-- frontend/
 |   |-- public/                 # Static images and avatar assets
 |   |-- src/
