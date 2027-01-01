@@ -21,6 +21,13 @@ The project uses a synthetic 420-employee, multi-industry cohort for learning an
 - Data and model seed: `20261226`
 - Schema: `v4-ml-cohort`
 
+## Why synthetic data generated via Gemini AI was chosen
+
+- **No public dataset matches the multi-table schema:** Kaggle, UCI, and public HR/API datasets rarely combine 20-skill self-versus-target ratings, situational scenario choices, 13-item manager calibration deltas, 12-item mortgage AI-readiness task modes, 90-day enablement commitments, and four psychometric instruments under a unified `Employee_ID` key.
+- **Privacy, compliance, and PII protection:** Real HR performance reviews, manager calibration notes, and psychometric responses (MBTI, Grit, StrengthsFinder, and Love Languages) carry confidentiality, labor-law, and Data Privacy Act risks. Gemini-generated synthetic cohort data enables end-to-end modeling without exposing real employees.
+- **Reproducible stress testing and controlled imbalance:** The explicit `random_seed` (`20261226`) and `v4-ml-cohort` schema preserve realistic multi-hub segmentation (NCR Manila 57.1%, Cebu Hub 19.8%, Clark/Pampanga 14.3%, Davao/Regional 8.8%) and Banking and Finance representation (62.1%). The synthetic cohort supports controlled rare-event modeling, including `High_Readiness_Label=1` at 2.6% and `Calibration_Risk_Label=1` at 6.7%.
+- **Methodological caveat and external validation plan:** Synthetic data cannot substitute for real-world generalization on its own. Class imbalance and composite-score relationships require strict leakage checks, stratified cross-validation, PR-AUC/Brier calibration, and future validation using appropriately governed de-identified enterprise pilot data.
+
 The consolidated notebook, [`notebooks/AHLLIX_Capstone.ipynb`](notebooks/AHLLIX_Capstone.ipynb), covers Steps 1-5:
 
 1. Problem understanding and framing
